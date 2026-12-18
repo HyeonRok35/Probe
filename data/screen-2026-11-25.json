@@ -1,0 +1,335 @@
+{
+ "eyebrowDate": "11월 25일 수요일",
+ "checked": "11.25 15:10",
+ "news": [
+  {
+   "id": "huang",
+   "img": "",
+   "tag": "NVDA",
+   "bin": 1,
+   "x": -1,
+   "y": -3,
+   "date": "11.23",
+   "stage": "design",
+   "title": "젠슨 황, 11일 만에 엔비디아 CEO 복귀. 주가 하루 +31.48%",
+   "short": "이사회 만장일치, 종가 $165.05. 다음 날엔 -5.86% 되돌림",
+   "facts": [
+    "11월 23일(미국 시간) 이사회가 <b>만장일치</b>로 황을 CEO로 즉시 복귀시켰습니다. 11월 12일 사임 뒤 11일 만입니다.",
+    "이사회는 미국 정부 고위층의 의견을 들은 뒤 <b>국가안보 위험이 없다</b>고 확신한다고 밝혔습니다. 황 관련 독립 조사는 끝까지 진행하고, 국가안보·수출통제 위원회를 새로 만들었습니다.",
+    "엔비디아는 이날 <b>$165.05(+31.48%)</b>로 마감했고, 다음 날 <b>-5.86%</b> 되돌렸습니다."
+   ],
+   "why": "엔비디아는 삼성·SK하이닉스 HBM의 최대 고객입니다. CEO 공백이 풀리면서 HBM 주문 계획이 흔들릴 위험은 줄었지만, 회계 조사는 그대로 남아 있습니다.",
+   "src": [
+    [
+     "Yahoo Finance",
+     "https://finance.yahoo.com/markets/article/nvidia-soars-25-as-board-reinstates-jensen-huang-as-ceo-chip-stocks-jump-142353537.html"
+    ],
+    [
+     "StockTitan",
+     "https://www.stocktitan.net/articles/stock-market-today-live-november-23-2026"
+    ]
+   ]
+  },
+  {
+   "id": "sec",
+   "img": "",
+   "tag": "NVDA",
+   "bin": 1,
+   "x": 2,
+   "y": -4,
+   "date": "11.20",
+   "stage": "design",
+   "issue": "엔비디아 회계 조사 진행 중. 무엇을 보는지 아직 공개 안 됨",
+   "title": "로이터: SEC가 엔비디아 회계 조사, 주가 하루 -14%",
+   "short": "종가 $125.53, 한 주 -23%로 2008년 이후 최악",
+   "facts": [
+    "로이터가 관계자 두 명을 인용해 <b>SEC가 엔비디아 회계 관행을 조사 중</b>이라고 보도했습니다. 엔비디아는 즉시 답하지 않았고 SEC는 논평을 거부했습니다.",
+    "엔비디아는 11월 20일 <b>$125.53(-14%)</b>로 마감했고, 그 주에 <b>23%</b> 떨어져 2008년 금융위기 이후 최악의 한 주였습니다.",
+    "월가 일부는 엔비디아가 공개를 멈춘 <b>싱가포르 매출</b>(분기 102억 달러, 전체의 22%)을 SEC가 볼 수 있다고 추측합니다."
+   ],
+   "why": "실적 숫자 자체를 의심하는 문제라, 매출 +103% 같은 좋은 실적도 주가를 받쳐 주지 못했습니다. 조사 결과가 나오기 전까지 반도체주 변동성의 원인으로 남습니다.",
+   "src": [
+    [
+     "Reuters (MarketScreener)",
+     "https://www.marketscreener.com/news/nvidia-s-accounting-is-a-focus-of-us-sec-investigation-sources-say-ce785ed3dd8ff526"
+    ],
+    [
+     "Investing.com",
+     "https://au.investing.com/news/stock-market-news/nvidia-shares-fall-115-as-report-of-sec-accounting-probe-adds-to-pressure-4787315"
+    ],
+    [
+     "서울경제",
+     "https://en.sedaily.com/world/2026/11/21/sec-probes-nvidia-accounting-may-eye-omitted-singapore-sales"
+    ]
+   ]
+  },
+  {
+   "id": "ant",
+   "img": "",
+   "tag": "ANT",
+   "bin": 1,
+   "x": -4,
+   "y": -1,
+   "date": "11.19",
+   "stage": "macro",
+   "title": "앤트로픽 나스닥 상장, 공모가 $83·첫 거래 $111.50",
+   "short": "약 813억 달러 규모, 상장 다음 날부터 AI주 동반 급락",
+   "facts": [
+    "공모가는 <b>$83</b>로 희망 범위($70~78)보다 높았고, 약 <b>9억8천만 주, 813억 달러</b> 규모입니다.",
+    "첫 거래는 <b>$111.50(+34%)</b>, 장중 $114.99까지 오른 뒤 $92.72까지 밀렸습니다.",
+    "브로드컴은 앤트로픽에 최대 <b>420억 달러</b>를 빌려주고 공모주 약 10억 달러어치를 사기로 했습니다."
+   ],
+   "why": "AI 모델 회사가 칩을 사는 쪽입니다. 상장 뒤 'AI 투자가 돈이 되느냐'는 의심이 커지면서 엔비디아·브로드컴·메모리주가 같이 흔들렸습니다.",
+   "src": [
+    [
+     "StockTitan",
+     "https://www.stocktitan.net/articles/stock-market-today-live-november-19-2026"
+    ],
+    [
+     "Yahoo Finance",
+     "https://finance.yahoo.com/markets/article/nvidia-amd-and-broadcom-lead-chip-stocks-lower-133658985.html"
+    ]
+   ]
+  },
+  {
+   "id": "gpu",
+   "img": "",
+   "tag": "MU",
+   "bin": 2,
+   "x": 1,
+   "y": 2,
+   "date": "11.22",
+   "stage": "memory",
+   "title": "엔비디아 주가는 반토막인데 H100 대여값은 1년 새 +60%",
+   "short": "마이크론 \"2027년 메모리 공급 더 빠듯\"",
+   "facts": [
+    "Silicon Data H100 대여 지수가 1년 새 약 <b>60%</b> 올라 시간당 약 <b>$3.11</b>입니다.",
+    "코어위브 CEO는 암페어·호퍼 GPU 가격이 전분기보다 <b>30~50%</b> 올랐다고 했습니다.",
+    "마이크론 디보어 사장은 <b>2027년 메모리 공급이 2026년보다 더 빠듯</b>할 것이라고 했습니다. 반대로 마이클 버리는 빅테크가 감가상각 기간을 늘려 비용을 <b>1,760억 달러</b> 덜 잡았다고 주장합니다."
+   ],
+   "why": "주가와 실제 수요가 따로 움직이고 있습니다. '수요는 진짜'와 '회계가 좋아 보이게 한다'는 시각이 부딪히는 지점이라 면접 토론 주제로 좋습니다.",
+   "src": [
+    [
+     "Yahoo Finance",
+     "https://finance.yahoo.com/markets/article/gpu-prices-are-rising-for-nvidias-older-chips-even-as-the-stock-keeps-going-down-chart-of-the-day-123721121.html"
+    ],
+    [
+     "Yahoo Finance (마이크론)",
+     "https://finance.yahoo.com/markets/article/nvidia-amd-micron-pare-gains-leading-up-to-anthropics-first-trade-155941221.html"
+    ]
+   ]
+  },
+  {
+   "id": "china",
+   "img": "",
+   "tag": "TSMC",
+   "bin": 4,
+   "x": 4,
+   "y": 3,
+   "date": "11.20",
+   "stage": "foundry",
+   "issue": "미국 대중국 수출통제 강화. 삼성·TSMC 중국 매출 줄 수 있음",
+   "title": "\"삼성·TSMC, 중국 고객사에 일부 칩 출하 중단\" 외신 보도",
+   "short": "미국 신규 대중국 수출통제 영향, 코스피 -5.21%의 원인 중 하나",
+   "facts": [
+    "미국의 <b>신규 대중국 수출통제</b>로 삼성전자와 TSMC가 중국 고객사에 일부 칩 출하를 멈췄다는 외신 보도가 나왔습니다.",
+    "같은 날 AMD는 중국 관련 의혹을 제기한 <b>공매도 보고서</b>로 장중 최대 11% 빠졌고, AMD는 의혹을 부인했습니다.",
+    "국내 기사가 전한 외신 보도라 원문은 확인하지 못했습니다."
+   ],
+   "why": "파운드리와 메모리 모두 중국 매출 비중이 큽니다. 수출통제가 어디까지 넓어지는지가 내년 실적 전망을 바꿀 수 있습니다.",
+   "src": [
+    [
+     "폴리뉴스",
+     "https://www.polinews.co.kr/news/articleView.html?idxno=748863"
+    ],
+    [
+     "디지털데일리",
+     "https://www.ddaily.co.kr/page/view/2026112016041528880"
+    ]
+   ]
+  },
+  {
+   "id": "kospi",
+   "img": "",
+   "tag": "KOSPI",
+   "bin": 3,
+   "x": -2,
+   "y": 4,
+   "date": "11.24",
+   "stage": "macro",
+   "issue": "외국인 9~10월 45조 순매도. 하이닉스 9거래일 연속 외국인 매도",
+   "title": "코스피 -5.21% → -3.31% → +6.32%, 5,006으로 회복",
+   "short": "삼성전자 189,400원(+6.70%), SK하이닉스 1,158,000원(+6.73%)",
+   "facts": [
+    "11월 20일 <b>-5.21%</b>(4,869.96), 23일 <b>-3.31%</b>(4,708.54)로 이틀 연속 사이드카가 걸렸습니다.",
+    "24일엔 황 복귀 소식에 <b>+6.32%</b>로 5,006.03을 회복했고, 개장 6분 만에 매수 사이드카가 걸렸습니다.",
+    "외국인은 9~10월에만 <b>45조 940억 원</b>을 순매도했습니다(금감원). 24일에도 하이닉스는 <b>9거래일 연속</b> 외국인 순매도였습니다."
+   ],
+   "why": "실적 전망은 계속 올라가는데 주가는 외국인 수급에 따라 크게 흔들립니다. '반도체 업황'과 '반도체 주가'가 다르게 움직이는 실제 예입니다.",
+   "src": [
+    [
+     "남도일보",
+     "https://www.namdonews.com/news/articleView.html?idxno=930305"
+    ],
+    [
+     "비즈워치",
+     "https://news.bizwatch.co.kr/article/market/2026/11/23/0028"
+    ],
+    [
+     "전자신문",
+     "https://www.etnews.com/20261122000065"
+    ]
+   ]
+  },
+  {
+   "id": "export",
+   "img": "https://image.zdnet.co.kr/2026/05/12/bbe6450e94cedff889bf9f10f09de5d1.jpg",
+   "tag": "EXPORT",
+   "bin": 3,
+   "x": 3,
+   "y": -1,
+   "date": "11.01",
+   "stage": "trade",
+   "title": "10월 반도체 수출 564.4억 달러, 1년 새 +259.4%",
+   "short": "전체 수출 1,152.8억 달러, 올해 누적 9,300억 달러",
+   "facts": [
+    "반도체 수출 <b>564억 4천만 달러</b>, 작년 같은 달보다 <b>259.4%</b> 늘었습니다.",
+    "전체 수출 <b>1,152억 8천만 달러</b>(+93.7%), 무역수지 <b>425억 달러</b> 흑자입니다.",
+    "1~10월 누적 수출 <b>9,300억 달러</b>, 사상 첫 연간 1조 달러까지 700억 달러 남았습니다."
+   ],
+   "why": "수출의 절반 가까이가 반도체 한 품목입니다. 면접에서 '한국 경제에서 반도체 비중'을 물으면 이 숫자로 답할 수 있습니다.",
+   "src": [
+    [
+     "지디넷코리아",
+     "https://zdnet.co.kr/view?no=20261101235028"
+    ],
+    [
+     "연합뉴스",
+     "https://www.koreancenter.or.kr/news/articleView.html?idxno=1432880"
+    ]
+   ]
+  }
+ ],
+ "quotes": [
+  [
+   "엔비디아",
+   "$155.38",
+   -5.86,
+   "11/24"
+  ],
+  [
+   "마이크론",
+   "$629.79",
+   -11.01,
+   "11/24"
+  ],
+  [
+   "AMD",
+   "",
+   -8.86,
+   "11/24"
+  ],
+  [
+   "브로드컴",
+   "",
+   -3.98,
+   "11/24"
+  ],
+  [
+   "나스닥100 (QQQ)",
+   "",
+   -1.99,
+   "11/24"
+  ],
+  [
+   "S&P500 (SPY)",
+   "",
+   -0.49,
+   "11/24"
+  ],
+  [
+   "코스피",
+   "5,006.03",
+   6.32,
+   "11/24"
+  ],
+  [
+   "삼성전자",
+   "189,400원",
+   6.7,
+   "11/24"
+  ],
+  [
+   "SK하이닉스",
+   "1,158,000원",
+   6.73,
+   "11/24"
+  ]
+ ],
+ "quoteNote": "미국·한국 모두 11/24 마감.",
+ "quoteSrc": [
+  [
+   "미국 11/24 마감",
+   [
+    [
+     "StockTitan 11/24",
+     "https://www.stocktitan.net/articles/stock-market-today-live-november-24-2026"
+    ]
+   ]
+  ],
+  [
+   "한국 11/24 마감",
+   [
+    [
+     "남도일보 11/24",
+     "https://www.namdonews.com/news/articleView.html?idxno=930305"
+    ],
+    [
+     "파이낸셜뉴스 11/24",
+     "https://www.fnnews.com/news/202611241543501270"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  {
+   "step": "S-010",
+   "title": "코멘토 반도체 패키징 공정 실무 체험 31차",
+   "sub": "온라인 · 16만 원",
+   "when": "2026-11-30T23:59",
+   "label": "11.30 (월) 마감"
+  },
+  {
+   "step": "S-020",
+   "title": "KSIA AI 반도체 장비 데이터 이상탐지 교육",
+   "sub": "무료 · 교육 12.7~11 판교",
+   "when": "2026-11-30T23:59",
+   "label": "11.30 (월) 마감"
+  },
+  {
+   "step": "S-030",
+   "title": "KAIST IDEC 15기 시스템반도체설계 교육",
+   "sub": "14기는 11.14 마감됨 · 공고 나오면 브리핑으로 알림",
+   "when": null,
+   "label": "공고 대기"
+  },
+  {
+   "step": "S-040",
+   "title": "KCS 2027 한국반도체학술대회 학생 참가",
+   "sub": "작년엔 12월 중순 공고, 12.19 마감",
+   "when": null,
+   "label": "공고 대기"
+  },
+  {
+   "step": "S-050",
+   "title": "제27회 대한민국 반도체설계대전",
+   "sub": "공고가 나오면 브리핑으로 바로 알려 드립니다",
+   "when": null,
+   "label": "공고 대기"
+  }
+ ],
+ "reticle": {
+  "quote": "젠슨 황이 물러났다 돌아온 11일 동안 엔비디아 주가는 하루 -14%와 +31%를 오갔지만, 같은 시기 H100 대여 가격은 1년 새 60% 올라 있었습니다. 저는 <mark>주가보다 실제 칩 수요 지표</mark>를 먼저 확인하는 엔지니어가 되겠습니다.",
+  "basis": "근거: 엔비디아 11/20 -14%, 11/23 +31.48% · Silicon Data H100 대여 지수 1년 새 약 +60%(시간당 약 $3.11). 숫자는 외워 두고, 문장은 자기 말로 바꿔 쓰세요."
+ }
+}

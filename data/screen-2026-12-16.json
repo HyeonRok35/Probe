@@ -1,0 +1,377 @@
+{
+ "eyebrowDate": "12월 16일 수요일",
+ "checked": "12.16 07:00",
+ "news": [
+  {
+   "id": "orcl",
+   "tag": "MARKET",
+   "bin": 1,
+   "date": "12.15",
+   "stage": "macro",
+   "title": "오라클 실적 뒤 12/15 주가 +9.9%, 클라우드 인프라 +146%",
+   "short": "2분기 매출 220.9억 달러, 계약 잔고 6,380억 달러",
+   "facts": [
+    "2분기 매출은 <b>220.9억 달러</b>, 조정 주당순이익은 <b>$2.04</b>였습니다.",
+    "클라우드 인프라(OCI) 매출은 <b>100억 달러(+146%)</b>, 앞으로 받을 계약 잔고(RPO)는 <b>6,380억 달러</b>입니다.",
+    "실적 다음 날인 12/15 정규장에서 주가가 <b>9.9%</b> 올랐습니다."
+   ],
+   "why": "오라클은 AI 데이터센터를 크게 짓는 회사입니다. 투자가 이어지면 GPU와 HBM 같은 메모리 수요도 이어집니다.",
+   "src": [
+    [
+     "오라클 발표",
+     "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html"
+    ],
+    [
+     "Vista Partners 12/15",
+     "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+    ]
+   ],
+   "wiki": {
+    "file": "Oracle_headquarters.jpg",
+    "what": "미국 캘리포니아 레드우드쇼어스의 오라클 본사"
+   },
+   "img": "wm/orcl-1af61c.jpg",
+   "photo": {
+    "by": "Peter Kaminski",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oracle_headquarters.jpg",
+    "what": "미국 캘리포니아 레드우드쇼어스의 오라클 본사"
+   }
+  },
+  {
+   "id": "nvlow",
+   "tag": "NVDA",
+   "bin": 1,
+   "date": "12.15",
+   "stage": "design",
+   "issue": "엔비디아 2026년 신저가, 수출 통제 청문회 앞둠",
+   "title": "엔비디아 12/15 -3.6%로 올해 최저… S&P500 -1.30%",
+   "short": "오라클 급등에도 금리 인상 걱정에 기술주 약세",
+   "facts": [
+    "엔비디아는 12/15 <b>약 -3.6%</b>로 2026년 최저가를 다시 썼습니다.",
+    "S&P500은 <b>6,893.46(-1.30%)</b>, 다우는 <b>786포인트(-1.62%)</b>, 나스닥은 <b>23,106.43(-0.87%)</b>로 마감했습니다.",
+    "12/17에는 러트닉 상무장관이 상원 은행위원회에 나가 수출 통제와 중국 칩 우회 문제를 다룰 예정입니다."
+   ],
+   "why": "엔비디아는 삼성·SK하이닉스 HBM의 최대 고객입니다. 대장주가 신저가를 쓰면 한국 메모리주도 함께 눌립니다.",
+   "src": [
+    [
+     "Vista Partners 12/15",
+     "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+    ],
+    [
+     "The Company Chronicle 12/15",
+     "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    ],
+    [
+     "BigGo Finance",
+     "https://finance.biggo.com/news/23194a5d-af5d-420f-83c4-28b485e891da"
+    ]
+   ],
+   "wiki": {
+    "file": "Jensen_Huang_testifying_before_the_COMMITTEE_ON_BANKING,_HOUSING,_AND_URBAN_AFFAIRS_(3_December_2026).jpg",
+    "what": "미국 상원 은행위원회에서 증언하는 젠슨 황 엔비디아 CEO(2026년 12월 3일)"
+   },
+   "img": "wm/nvlow-663a4f.jpg",
+   "photo": {
+    "by": "U.S. Senate COMMITTEE ON BANKING, HOUSING, AND URBAN AFFAIRS",
+    "lic": "Public Domain (PD US Congress)",
+    "page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_testifying_before_the_COMMITTEE_ON_BANKING%2C_HOUSING%2C_AND_URBAN_AFFAIRS_%283_December_2026%29.jpg",
+    "what": "미국 상원 은행위원회에서 증언하는 젠슨 황 엔비디아 CEO(2026년 12월 3일)"
+   }
+  },
+  {
+   "id": "kospi16",
+   "tag": "KOSPI",
+   "bin": 3,
+   "date": "12.15",
+   "stage": "macro",
+   "issue": "외국인 대량 매도, 하이닉스 자사주 매입 거의 끝나 수급 공백",
+   "title": "코스피 -2.36%로 5,010.04… 외국인 2조 8,029억 원 순매도",
+   "short": "삼성전자 171,700원(-2.17%), SK하이닉스 1,155,000원(-3.02%)",
+   "facts": [
+    "코스피는 <b>5,010.04(-2.36%)</b>로 마감했고 장중엔 <b>4,899.99</b>까지 밀렸습니다.",
+    "외국인은 <b>2조 8,029억 원</b>을 팔았고, 개인 <b>1조 6,905억 원</b>, 기관 <b>3,015억 원</b> 순매수였습니다.",
+    "SK하이닉스는 자사주 1,492만 주 매입 계획 중 <b>99.2%(1,480만 주)</b>를 이미 사서, 받쳐 줄 매수가 사라진다는 걱정이 나왔습니다."
+   ],
+   "why": "외국인 매도와 자사주 매입 종료가 겹치면 실적과 상관없이 주가가 크게 흔들릴 수 있습니다.",
+   "src": [
+    [
+     "서울신문 12/15",
+     "https://www.seoul.co.kr/news/economy/securities/2026/12/15/20261215500167"
+    ],
+    [
+     "파이낸셜뉴스 12/15",
+     "https://www.fnnews.com/news/202612151323257496"
+    ]
+   ],
+   "wiki": {
+    "file": "Korea_exchange.JPG",
+    "what": "부산의 옛 한국거래소 건물"
+   },
+   "img": "wm/kospi16-65fb92.jpg",
+   "photo": {
+    "by": "hyolee2",
+    "lic": "CC BY-SA 3.0 / GFDL",
+    "page": "https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG",
+    "what": "부산의 옛 한국거래소 건물"
+   }
+  },
+  {
+   "id": "tsmc10",
+   "tag": "TSMC",
+   "bin": 4,
+   "date": "12.14",
+   "stage": "foundry",
+   "title": "\"TSMC, 성숙 공정 가격 10% 인상 계획\" 보도",
+   "short": "회사는 확인 안 함. 주가는 6개월간 -21%",
+   "facts": [
+    "대만 경제일보가 공급망을 인용해 TSMC가 성숙 공정 가격을 <b>약 10%</b> 올릴 계획이라고 보도했습니다. TSMC는 확인하지 않았습니다.",
+    "TSMC 미국 주식은 6개월간 <b>-21%</b>입니다.",
+    "애널리스트 21명 중 <b>20명이 매수</b> 의견이고, 평균 목표가는 <b>$590.09</b>입니다."
+   ],
+   "why": "파운드리 가격이 오르면 TSMC 수익성이 좋아지고, 삼성 파운드리가 고객을 끌어올 여지도 달라집니다.",
+   "src": [
+    [
+     "24/7 Wall St. 12/14",
+     "https://247wallst.com/investing/2026/12/14/taiwan-semiconductor-is-down-21-in-six-months-despite-a-reported-10-price-hike-plan-what-will-it-take-to-get-tsm-stock-back-to-400/"
+    ]
+   ],
+   "wiki": {
+    "file": "231105-1_TSMC_Fab_21_construction.jpg",
+    "what": "미국 애리조나에 짓고 있던 TSMC 21공장"
+   },
+   "img": "wm/tsmc10-947879.jpg",
+   "photo": {
+    "by": "Hunter Trick (TrickHunter)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:231105-1_TSMC_Fab_21_construction.jpg",
+    "what": "미국 애리조나에 짓고 있던 TSMC 21공장"
+   }
+  },
+  {
+   "id": "mupre",
+   "tag": "MU",
+   "bin": 2,
+   "date": "12.15",
+   "stage": "memory",
+   "issue": "목표가 하향 이어짐, 실적 뒤 큰 변동 예상",
+   "title": "마이크론 12/17 실적 앞두고 서스퀘하나 $2,000→$1,750, 베어드 $1,520 유지",
+   "short": "12/15 장중 약 +3%, 시장 예상 매출 약 620억 달러",
+   "facts": [
+    "서스퀘하나 메디 호세이니는 아시아 출장 뒤 목표가를 <b>$2,000→$1,750</b>으로 낮췄고, '긍정' 의견은 유지했습니다.",
+    "베어드 트리스탄 게라는 '시장수익률 상회'와 <b>$1,520</b>을 유지했습니다. 일반 D램 가격 전망은 낮췄지만 <b>HBM 가격이 더 강할 것</b>으로 봤습니다.",
+    "12/14 종가는 <b>$739.65</b>, 12/17 실적의 시장 예상 매출은 <b>약 620억 달러</b>, 주당순이익은 <b>$38.29</b>입니다."
+   ],
+   "why": "마이크론 실적은 메모리 사이클이 이어지는지 보는 첫 숫자입니다. 삼성전자·SK하이닉스 주가에도 바로 영향을 줍니다.",
+   "src": [
+    [
+     "TheStreet 12/15",
+     "https://www.thestreet.com/investing/stocks/mu-micron-stock-5-star-susquehanna-analyst-mehdi-hosseini-cuts-price-target-before-earnings"
+    ],
+    [
+     "Motley Fool 12/15",
+     "https://fool.com/investing/2026/12/15/why-micron-is-gaining-again"
+    ],
+    [
+     "TipRanks 12/11",
+     "https://www.tipranks.com/news/micron-price-forecast-options-traders-brace-for-a-big-swing-in-mu-stock-after-december-17-earnings"
+    ]
+   ],
+   "img": "wm/mupre-bc622c.jpg",
+   "wiki": {
+    "file": "Micron_Fab_in_Taichung,_Taiwan.jpeg",
+    "what": "대만 타이중의 마이크론 공장"
+   },
+   "photo": {
+    "by": "Thingreenline4546",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Micron_Fab_in_Taichung%2C_Taiwan.jpeg",
+    "what": "대만 타이중의 마이크론 공장"
+   }
+  },
+  {
+   "id": "export",
+   "img": "wm/export-7a751b.jpg",
+   "tag": "EXPORT",
+   "bin": 3,
+   "date": "12.01",
+   "stage": "trade",
+   "title": "11월 수출 1,216억 4,000만 달러, 역대 최대",
+   "short": "반도체가 이끈 수출 호조, 외국인 순매수 이유로 꼽혀",
+   "facts": [
+    "11월 수출액은 <b>1,216억 4,000만 달러</b>로 역대 최대입니다.",
+    "기사는 반도체 수출이 역대 최대 수준이라며 증시 상승 요인으로 꼽았습니다.",
+    "11월 1~20일 반도체 수출은 <b>385억 달러(+294.4%)</b>였습니다."
+   ],
+   "why": "주가는 한 달 새 크게 흔들렸지만 실제로 팔리는 반도체 양은 계속 늘고 있습니다. 업황과 주가가 따로 움직이는 대표 사례입니다.",
+   "src": [
+    [
+     "한양경제",
+     "https://www.hanyangeconomy.com/news/articleView.html?idxno=80054"
+    ],
+    [
+     "이투데이",
+     "https://www.etoday.co.kr/news/view/2654495"
+    ]
+   ],
+   "wiki": {
+    "file": "Korea_busan_pusan_harbour_cargo_container_terminal.JPG",
+    "what": "부산항 컨테이너 터미널"
+   },
+   "photo": {
+    "by": "Martin Pueschel (Eastberliner)",
+    "lic": "CC BY-SA 3.0 / GFDL",
+    "page": "https://commons.wikimedia.org/wiki/File:Korea_busan_pusan_harbour_cargo_container_terminal.JPG",
+    "what": "부산항 컨테이너 터미널"
+   }
+  },
+  {
+   "id": "ppi",
+   "tag": "FED",
+   "bin": 3,
+   "date": "12.15",
+   "stage": "macro",
+   "issue": "근원 물가 높아 1월 금리 인상 가능성 커짐",
+   "title": "미국 11월 근원 생산자물가 +0.4%… 뉴욕연은 윌리엄스 \"물가 너무 높다\"",
+   "short": "전체 생산자물가는 -0.1%(전년 대비 +5.7%), 근원은 전년 대비 +4.9%",
+   "facts": [
+    "11월 전체 생산자물가는 전월 대비 <b>-0.1%</b>(전년 대비 <b>+5.7%</b>)였습니다.",
+    "에너지 등을 뺀 근원 생산자물가는 전월 대비 <b>+0.4%</b>(전년 대비 <b>+4.9%</b>)로 뜨거웠습니다.",
+    "존 윌리엄스 뉴욕연은 총재는 물가가 <b>\"너무 높다\"</b>며 내년에 정책을 <b>추가로 조이는 것이 적절할 것</b>이라고 했습니다."
+   ],
+   "why": "금리가 더 오르면 AI 데이터센터를 빚으로 짓는 부담이 커집니다. 반도체 수요 전망에도 영향을 줍니다.",
+   "src": [
+    [
+     "nacionale 12/15",
+     "https://www.nacionale.com/en/articles/why-is-the-stock-market-down-today-december-15-dow-ppi-nvidia-new-low"
+    ],
+    [
+     "The Company Chronicle 12/15",
+     "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    ]
+   ],
+   "wiki": {
+    "file": "2015_Federal_Reserve_Bank_of_New_York_from_west.jpg",
+    "what": "뉴욕 맨해튼의 뉴욕연방준비은행 건물"
+   },
+   "img": "wm/ppi-da6f04.jpg",
+   "photo": {
+    "by": "Beyond My Ken",
+    "lic": "CC BY-SA 4.0 / GFDL",
+    "page": "https://commons.wikimedia.org/wiki/File:2015_Federal_Reserve_Bank_of_New_York_from_west.jpg",
+    "what": "뉴욕 맨해튼의 뉴욕연방준비은행 건물"
+   }
+  }
+ ],
+ "quotes": [
+  [
+   "S&P500",
+   "6,893.46",
+   -1.3,
+   "12/15"
+  ],
+  [
+   "나스닥",
+   "23,106.43",
+   -0.87,
+   "12/15"
+  ],
+  [
+   "엔비디아",
+   "",
+   -3.6,
+   "12/15"
+  ],
+  [
+   "마이크론",
+   "$739.65",
+   -2.3,
+   "12/14"
+  ],
+  [
+   "브로드컴",
+   "$348.12",
+   -0.8,
+   "12/14"
+  ],
+  [
+   "코스피",
+   "5,010.04",
+   -2.36,
+   "12/15"
+  ],
+  [
+   "삼성전자",
+   "171,700원",
+   -2.17,
+   "12/15"
+  ],
+  [
+   "SK하이닉스",
+   "1,155,000원",
+   -3.02,
+   "12/15"
+  ]
+ ],
+ "quoteNote": "미국 12/15(화) 마감. 엔비디아는 기사마다 종가가 조금 달라 등락률만, 마이크론·브로드컴은 12/14 종가. 한국은 12/15(화) 마감.",
+ "quoteSrc": [
+  [
+   "미국 12/15 마감",
+   [
+    [
+     "Vista Partners",
+     "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+    ],
+    [
+     "The Company Chronicle",
+     "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    ]
+   ]
+  ],
+  [
+   "미국 12/14 마감",
+   [
+    [
+     "NewsLantern",
+     "https://newslantern.com/news/28184/2026-12-15/us-stocks-slide-more-than-1-as-nvidia-hits-18-month-low-and-tech"
+    ]
+   ]
+  ],
+  [
+   "한국 12/15 마감",
+   [
+    [
+     "서울신문",
+     "https://www.seoul.co.kr/news/economy/securities/2026/12/15/20261215500167"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  {
+   "step": "S-030",
+   "title": "KAIST IDEC 15기 시스템반도체설계 교육",
+   "sub": "14기는 11.14 마감됨 · 공고 나오면 브리핑으로 알림",
+   "when": null,
+   "label": "공고 대기"
+  },
+  {
+   "step": "S-040",
+   "title": "KCS 2027 한국반도체학술대회 학생 참가",
+   "sub": "작년엔 12월 중순 공고, 12.19 마감",
+   "when": null,
+   "label": "공고 대기"
+  },
+  {
+   "step": "S-050",
+   "title": "제27회 대한민국 반도체설계대전",
+   "sub": "공고가 나오면 브리핑으로 바로 알려 드립니다",
+   "when": null,
+   "label": "공고 대기"
+  }
+ ],
+ "reticle": {
+  "quote": "하이닉스는 실적과 별개로 자사주 매입이 끝나 가며 수급 공백 우려에 3% 내렸습니다. 저는 기술뿐 아니라 <mark>숫자가 움직이는 구조</mark>까지 이해하는 엔지니어가 되겠습니다.",
+  "basis": "근거: 12/15 코스피 -2.36%, 외국인 2조 8,029억 원 순매도, SK하이닉스 자사주 1,492만 주 중 99.2% 매입 완료, 마이크론 실적 12/17. 숫자는 외워 두고, 문장은 자기 말로 바꿔 쓰세요."
+ }
+}

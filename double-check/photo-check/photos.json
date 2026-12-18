@@ -1,0 +1,106 @@
+{
+ "NVDA": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/960px-NVIDIA_Headquarters.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/0/0f/NVIDIA_Headquarters.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+  "by": "Coolcaesar",
+  "lic": "CC BY-SA 4.0",
+  "what": "미국 캘리포니아주 산타클라라에 위치한 엔비디아 본사 건물"
+ },
+ "AMD": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/AMD_headquarter_20240318.jpg/960px-AMD_headquarter_20240318.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/6/6d/AMD_headquarter_20240318.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:AMD_headquarter_20240318.jpg",
+  "by": "Lijiaxuan",
+  "lic": "CC0 1.0 Universal Public Domain Dedication",
+  "what": "미국 캘리포니아주 샌타클래라에 위치한 AMD 본사 건물 외관"
+ },
+ "DRAM": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/SK_hynix_H5TQ2G63FFR-PBC_20150616.jpg/960px-SK_hynix_H5TQ2G63FFR-PBC_20150616.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/b/bb/SK_hynix_H5TQ2G63FFR-PBC_20150616.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SK_hynix_H5TQ2G63FFR-PBC_20150616.jpg",
+  "by": "Solomon203",
+  "lic": "CC BY-SA 4.0",
+  "what": "SK하이닉스 H5TQ2G63FFR-PBC DDR3 SDRAM 메모리 칩"
+ },
+ "SAMSUNG": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Samsung_headquarters.jpg/960px-Samsung_headquarters.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Samsung_headquarters.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Samsung_headquarters.jpg",
+  "by": "Oskar Alexanderson",
+  "lic": "CC BY-SA 2.0",
+  "what": "서울 강남역 인근 삼성타운(삼성 서초사옥) 빌딩 전경"
+ },
+ "TSMC": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/TSMC_fabs_in_Hsinchu_01.jpg/960px-TSMC_fabs_in_Hsinchu_01.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/e/e7/TSMC_fabs_in_Hsinchu_01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:TSMC_fabs_in_Hsinchu_01.jpg",
+  "by": "曾 成訓",
+  "lic": "CC BY 2.0",
+  "what": "대만 신주과학단지에 위치한 TSMC 반도체 공장 전경"
+ },
+ "FED": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg/960px-Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg",
+  "by": "AgnosticPreachersKid",
+  "lic": "CC BY-SA 3.0",
+  "what": "미국 연방준비제도(Fed) 본부 건물인 매리너 S. 에클스 빌딩 전경"
+ },
+ "MARKET": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/NYSE-floor.jpg/960px-NYSE-floor.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/0/01/NYSE-floor.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:NYSE-floor.jpg",
+  "by": "National Institute of Standards and Technology (NIST) / en:User:Taak (업로더)",
+  "lic": "Public Domain (PD-USGov-NIST)",
+  "what": "뉴욕증권거래소(NYSE) 객장 내 거래 모습"
+ },
+ "KOSPI": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Yeouido2025.jpg/960px-Yeouido2025.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/4/45/Yeouido2025.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yeouido2025.jpg",
+  "by": "Kimhs5400",
+  "lic": "CC BY 4.0",
+  "what": "당산철교 방면에서 촬영한 국회의사당 및 여의도 마천루 전경"
+ },
+ "EXPORT": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Korea_busan_pusan_harbour_cargo_container_terminal.JPG/960px-Korea_busan_pusan_harbour_cargo_container_terminal.JPG",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Korea_busan_pusan_harbour_cargo_container_terminal.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Korea_busan_pusan_harbour_cargo_container_terminal.JPG",
+  "by": "Martin Pueschel (Eastberliner)",
+  "lic": "CC BY-SA 3.0 / GFDL",
+  "what": "부산항 컨테이너 화물 터미널 야경"
+ },
+ "POSTECH": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/GIFT_POSTECH_New_Building.jpg/960px-GIFT_POSTECH_New_Building.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/8/86/GIFT_POSTECH_New_Building.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:GIFT_POSTECH_New_Building.jpg",
+  "by": "Graduate Institute of Ferrous Technology",
+  "lic": "CC BY-SA 3.0",
+  "what": "포스텍(POSTECH) 철강대학원(GIFT) 신축 건물 전경"
+ },
+ "WAFER": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Diffracted_Light_Spectrum_on_Patterned_Silicon_Wafer.jpg/960px-Diffracted_Light_Spectrum_on_Patterned_Silicon_Wafer.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/1/14/Diffracted_Light_Spectrum_on_Patterned_Silicon_Wafer.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Diffracted_Light_Spectrum_on_Patterned_Silicon_Wafer.jpg",
+  "by": "DrHughManning",
+  "lic": "CC BY-SA 4.0",
+  "what": "빛의 회절로 무지개색 스펙트럼이 나타난 패턴 실리콘 웨이퍼"
+ },
+ "NAND": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/SanDisk_SDSA4AH-032G_-_NAND_flash_SDTNNMCHSM-016G-0654.jpg/960px-SanDisk_SDSA4AH-032G_-_NAND_flash_SDTNNMCHSM-016G-0654.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/3/31/SanDisk_SDSA4AH-032G_-_NAND_flash_SDTNNMCHSM-016G-0654.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SanDisk_SDSA4AH-032G_-_NAND_flash_SDTNNMCHSM-016G-0654.jpg",
+  "by": "Raimond Spekking",
+  "lic": "CC BY-SA 4.0",
+  "what": "샌디스크 SSD(SDSA4AH-032G) 기판 위에 실장된 낸드 플래시 메모리 칩"
+ },
+ "MU": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Micron_Fab_in_Taichung%2C_Taiwan.jpeg/960px-Micron_Fab_in_Taichung%2C_Taiwan.jpeg",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Micron_Fab_in_Taichung%2C_Taiwan.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Micron_Fab_in_Taichung%2C_Taiwan.jpeg",
+  "by": "Thingreenline4546",
+  "lic": "CC BY-SA 4.0",
+  "what": "대만 타이중에 위치한 마이크론 반도체 공장 건물"
+ }
+}

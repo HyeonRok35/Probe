@@ -1,0 +1,337 @@
+{
+ "eyebrowDate": "12월 15일 화요일",
+ "checked": "12.15 07:00",
+ "news": [
+  {
+   "id": "orcl",
+   "tag": "MARKET",
+   "bin": 1,
+   "date": "12.15",
+   "stage": "macro",
+   "title": "오라클 2분기 매출 220.9억 달러, 시간외 약 +4%",
+   "short": "클라우드 인프라 매출 +146%, 계약 잔고 6,380억 달러",
+   "facts": [
+    "2분기 매출은 <b>220.9억 달러</b>, 조정 주당순이익은 <b>$2.04</b>였습니다.",
+    "클라우드 인프라(OCI) 매출은 <b>100억 달러(+146%)</b>, 앞으로 받을 계약 잔고(RPO)는 <b>6,380억 달러</b>입니다.",
+    "발표 뒤 시간외 거래에서 주가가 <b>약 4%</b> 올랐습니다."
+   ],
+   "why": "오라클은 AI 데이터센터를 크게 짓는 회사입니다. 투자가 이어지면 GPU와 HBM 같은 메모리 수요도 이어집니다.",
+   "src": [
+    [
+     "오라클 발표",
+     "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html"
+    ],
+    [
+     "Vista Partners 12/14",
+     "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+    ]
+   ],
+   "wiki": {
+    "file": "Oracle_headquarters.jpg",
+    "what": "미국 캘리포니아 레드우드쇼어스의 오라클 본사"
+   },
+   "img": "wm/orcl-1af61c.jpg",
+   "photo": {
+    "by": "Peter Kaminski",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oracle_headquarters.jpg",
+    "what": "미국 캘리포니아 레드우드쇼어스의 오라클 본사"
+   }
+  },
+  {
+   "id": "usdrop",
+   "tag": "NVDA",
+   "bin": 1,
+   "date": "12.15",
+   "stage": "design",
+   "issue": "AI 투자 부담 걱정에 기술주 매도 이어짐",
+   "title": "미국 증시 12/14 하락: S&P500 -1.15%, 반도체지수 -1.1%",
+   "short": "엔비디아 약 -1.8%, 인텔 -3.7%. 댄 아이브스 \"AI 혁명은 계속\"",
+   "facts": [
+    "S&P500은 <b>6,984.58(-1.15%)</b>, 나스닥은 <b>23,308.75(-1.18%)</b>로 마감했습니다.",
+    "필라델피아 반도체지수는 <b>-1.1%</b>, 엔비디아는 <b>약 -1.8%</b>, 인텔은 <b>-3.7%</b>였습니다.",
+    "댄 아이브스는 시장이 반도체 수요가 \"절벽에서 떨어지는\" 상황을 반영하고 있다면서도 <b>\"AI 혁명은 계속된다\"</b>고 했습니다."
+   ],
+   "why": "엔비디아는 삼성·SK하이닉스 HBM의 최대 고객입니다. 미국 반도체주 흐름이 다음 날 한국 반도체주 분위기를 정합니다.",
+   "src": [
+    [
+     "Crypto Briefing 12/14",
+     "https://cryptobriefing.com/nvidia-shares-fall-ai-concerns-wall-street/"
+    ],
+    [
+     "Yahoo Finance 12/14",
+     "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+    ]
+   ],
+   "wiki": {
+    "file": "NASDAQ_stock_market_display.jpg",
+    "what": "나스닥 시세 전광판"
+   },
+   "img": "wm/usdrop-6604e8.jpg",
+   "photo": {
+    "by": "bfishadow on Flickr",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:NASDAQ_stock_market_display.jpg",
+    "what": "나스닥 시세 전광판"
+   }
+  },
+  {
+   "id": "flow2",
+   "tag": "KOSPI",
+   "bin": 3,
+   "date": "12.14",
+   "stage": "macro",
+   "title": "코스피 5,131.24(+1.32%) 반등, 외국인은 삼성 팔고 하이닉스 샀다",
+   "short": "삼성전자 외국인 9,598억 원 순매도, SK하이닉스 1,036억 원 순매수",
+   "facts": [
+    "코스피는 <b>5,131.24(+1.32%)</b>, 코스닥은 <b>734.17(+3.71%)</b>로 마감했습니다.",
+    "삼성전자는 <b>175,500원(-0.23%)</b>, 외국인 <b>9,598억 원 순매도</b>로 이날 외국인 순매도 1위였습니다.",
+    "SK하이닉스는 <b>1,191,000원(+2.23%)</b>, 외국인 <b>1,036억 원 순매수</b>로 순매수 1위였습니다."
+   ],
+   "why": "같은 반도체라도 외국인 돈이 HBM 비중이 큰 회사 쪽으로 옮겨 가는지 보여 줍니다.",
+   "src": [
+    [
+     "서울신문 12/14",
+     "https://www.seoul.co.kr/news/economy/securities/2026/12/14/20261214500235"
+    ],
+    [
+     "스페셜타임스 12/14",
+     "https://www.specialtimes.co.kr/news/articleView.html?idxno=498171"
+    ]
+   ],
+   "wiki": {
+    "file": "SK_Hynix_DDR5_form_factors.jpg",
+    "what": "SK하이닉스 DDR5 메모리 모듈들"
+   },
+   "img": "wm/flow2-9370da.jpg",
+   "photo": {
+    "by": "4300streetcar",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SK_Hynix_DDR5_form_factors.jpg",
+    "what": "SK하이닉스 DDR5 메모리 모듈들"
+   }
+  },
+  {
+   "id": "tsmc10",
+   "tag": "TSMC",
+   "bin": 4,
+   "date": "12.14",
+   "stage": "foundry",
+   "title": "\"TSMC, 성숙 공정 가격 10% 인상 계획\" 보도",
+   "short": "회사는 확인 안 함. 주가는 6개월간 -21%",
+   "facts": [
+    "대만 경제일보가 공급망을 인용해 TSMC가 성숙 공정 가격을 <b>약 10%</b> 올릴 계획이라고 보도했습니다. TSMC는 확인하지 않았습니다.",
+    "TSMC 미국 주식은 6개월간 <b>-21%</b>입니다.",
+    "애널리스트 21명 중 <b>20명이 매수</b> 의견이고, 평균 목표가는 <b>$590.09</b>입니다."
+   ],
+   "why": "파운드리 가격이 오르면 TSMC 수익성이 좋아지고, 삼성 파운드리가 고객을 끌어올 여지도 달라집니다.",
+   "src": [
+    [
+     "24/7 Wall St. 12/14",
+     "https://247wallst.com/investing/2026/12/14/taiwan-semiconductor-is-down-21-in-six-months-despite-a-reported-10-price-hike-plan-what-will-it-take-to-get-tsm-stock-back-to-400/"
+    ]
+   ],
+   "wiki": {
+    "file": "231105-1_TSMC_Fab_21_construction.jpg",
+    "what": "미국 애리조나에 짓고 있던 TSMC 21공장"
+   },
+   "img": "wm/tsmc10-947879.jpg",
+   "photo": {
+    "by": "Hunter Trick (TrickHunter)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:231105-1_TSMC_Fab_21_construction.jpg",
+    "what": "미국 애리조나에 짓고 있던 TSMC 21공장"
+   }
+  },
+  {
+   "id": "mupre",
+   "tag": "MU",
+   "bin": 2,
+   "date": "12.11",
+   "stage": "memory",
+   "issue": "실적 뒤 위아래 13.54% 변동 예상. 목표가 줄하향",
+   "title": "마이크론 12/17 실적 앞두고 도이체·시티·RBC 목표가 $1,000로 하향",
+   "short": "시장 예상 주당순이익 $38.29·매출 618.3억 달러, 매수 의견은 유지",
+   "facts": [
+    "도이체방크 멜리사 웨더스 <b>$1,550→$1,000</b>, 시티 아티프 말릭 <b>$1,300→$1,000</b>, RBC 스리니 파주리 <b>$1,500→$1,000</b>. 셋 다 <b>매수 의견은 유지</b>했습니다.",
+    "시장 예상치는 1분기 주당순이익 <b>$38.29</b>(1년 전 $4.78), 매출 <b>618.3억 달러(+353%)</b>입니다.",
+    "옵션 시장은 실적 발표 뒤 <b>위아래 13.54%</b> 움직임을 반영하고 있습니다.",
+    "애널리스트 의견은 매수 27·보유 2, 평균 목표가는 <b>$1,406</b>입니다. 12/11 종가는 <b>$756.75(+6.62%)</b>였습니다.",
+    "최근 12개월 순이익 증가율은 <b>895.1%</b>로 엔비디아(128.1%)보다 높아 S&P500 이익 성장 1위가 될 수 있다는 분석도 나왔습니다."
+   ],
+   "why": "마이크론 실적은 메모리 사이클이 이어지는지 보는 첫 숫자입니다. 삼성전자·SK하이닉스 주가에도 바로 영향을 줍니다.",
+   "src": [
+    [
+     "TipRanks 12/11",
+     "https://www.tipranks.com/news/micron-price-forecast-options-traders-brace-for-a-big-swing-in-mu-stock-after-december-17-earnings"
+    ],
+    [
+     "시사저널e 12/13",
+     "https://www.sisajournal-e.com/news/articleView.html?idxno=425758"
+    ],
+    [
+     "24/7 Wall St. 12/14",
+     "https://247wallst.com/investing/2026/12/14/micron-could-pass-nvidia-as-the-sp-500s-fastest-profit-grower/"
+    ]
+   ],
+   "img": "wm/mupre-bc622c.jpg",
+   "wiki": {
+    "file": "Micron_Fab_in_Taichung,_Taiwan.jpeg",
+    "what": "대만 타이중의 마이크론 공장"
+   },
+   "photo": {
+    "by": "Thingreenline4546",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Micron_Fab_in_Taichung%2C_Taiwan.jpeg",
+    "what": "대만 타이중의 마이크론 공장"
+   }
+  },
+  {
+   "id": "export",
+   "img": "wm/export-7a751b.jpg",
+   "tag": "EXPORT",
+   "bin": 3,
+   "date": "12.01",
+   "stage": "trade",
+   "title": "11월 수출 1,216억 4,000만 달러, 역대 최대",
+   "short": "반도체가 이끈 수출 호조, 외국인 순매수 이유로 꼽혀",
+   "facts": [
+    "11월 수출액은 <b>1,216억 4,000만 달러</b>로 역대 최대입니다.",
+    "기사는 반도체 수출이 역대 최대 수준이라며 증시 상승 요인으로 꼽았습니다.",
+    "11월 1~20일 반도체 수출은 <b>385억 달러(+294.4%)</b>였습니다."
+   ],
+   "why": "주가는 한 달 새 크게 흔들렸지만 실제로 팔리는 반도체 양은 계속 늘고 있습니다. 업황과 주가가 따로 움직이는 대표 사례입니다.",
+   "src": [
+    [
+     "한양경제",
+     "https://www.hanyangeconomy.com/news/articleView.html?idxno=80054"
+    ],
+    [
+     "이투데이",
+     "https://www.etoday.co.kr/news/view/2654495"
+    ]
+   ],
+   "wiki": {
+    "file": "Korea_busan_pusan_harbour_cargo_container_terminal.JPG",
+    "what": "부산항 컨테이너 터미널"
+   },
+   "photo": {
+    "by": "Martin Pueschel (Eastberliner)",
+    "lic": "CC BY-SA 3.0 / GFDL",
+    "page": "https://commons.wikimedia.org/wiki/File:Korea_busan_pusan_harbour_cargo_container_terminal.JPG",
+    "what": "부산항 컨테이너 터미널"
+   }
+  }
+ ],
+ "quotes": [
+  [
+   "S&P500",
+   "6,984.58",
+   -1.15,
+   "12/14"
+  ],
+  [
+   "나스닥",
+   "23,308.75",
+   -1.18,
+   "12/14"
+  ],
+  [
+   "필라델피아 반도체",
+   "",
+   -1.1,
+   "12/14"
+  ],
+  [
+   "엔비디아",
+   "",
+   -1.8,
+   "12/14"
+  ],
+  [
+   "마이크론",
+   "$756.75",
+   6.62,
+   "12/11"
+  ],
+  [
+   "코스피",
+   "5,131.24",
+   1.32,
+   "12/14"
+  ],
+  [
+   "삼성전자",
+   "175,500원",
+   -0.23,
+   "12/14"
+  ],
+  [
+   "SK하이닉스",
+   "1,191,000원",
+   2.23,
+   "12/14"
+  ]
+ ],
+ "quoteNote": "미국 12/14(월) 마감. 반도체지수·엔비디아는 정확한 종가를 못 찾아 등락률만(엔비디아는 약). 마이크론은 12/11 종가. 한국은 12/14(월) 마감.",
+ "quoteSrc": [
+  [
+   "미국 12/14 마감",
+   [
+    [
+     "Vista Partners",
+     "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+    ],
+    [
+     "Crypto Briefing",
+     "https://cryptobriefing.com/nvidia-shares-fall-ai-concerns-wall-street/"
+    ]
+   ]
+  ],
+  [
+   "마이크론 12/11 마감",
+   [
+    [
+     "TipRanks",
+     "https://www.tipranks.com/news/micron-price-forecast-options-traders-brace-for-a-big-swing-in-mu-stock-after-december-17-earnings"
+    ]
+   ]
+  ],
+  [
+   "한국 12/14 마감",
+   [
+    [
+     "서울신문",
+     "https://www.seoul.co.kr/news/economy/securities/2026/12/14/20261214500235"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  {
+   "step": "S-030",
+   "title": "KAIST IDEC 15기 시스템반도체설계 교육",
+   "sub": "14기는 11.14 마감됨 · 공고 나오면 브리핑으로 알림",
+   "when": null,
+   "label": "공고 대기"
+  },
+  {
+   "step": "S-040",
+   "title": "KCS 2027 한국반도체학술대회 학생 참가",
+   "sub": "작년엔 12월 중순 공고, 12.19 마감",
+   "when": null,
+   "label": "공고 대기"
+  },
+  {
+   "step": "S-050",
+   "title": "제27회 대한민국 반도체설계대전",
+   "sub": "공고가 나오면 브리핑으로 바로 알려 드립니다",
+   "when": null,
+   "label": "공고 대기"
+  }
+ ],
+ "reticle": {
+  "quote": "오라클은 클라우드 인프라 매출이 146% 늘었고 계약 잔고가 6,380억 달러입니다. 저는 고객사의 투자 계획을 읽고 <mark>메모리 수요로 번역</mark>할 줄 아는 엔지니어가 되겠습니다.",
+  "basis": "근거: 오라클 2분기 매출 220.9억 달러, OCI 100억 달러(+146%), RPO 6,380억 달러, 시간외 약 +4%. 숫자는 외워 두고, 문장은 자기 말로 바꿔 쓰세요."
+ }
+}

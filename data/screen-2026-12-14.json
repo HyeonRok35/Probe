@@ -1,0 +1,403 @@
+{
+ "eyebrowDate": "12월 14일 월요일",
+ "checked": "12.14 07:00",
+ "news": [
+  {
+   "id": "avgo",
+   "img": "wm/avgo-f8587c.jpg",
+   "tag": "AMD",
+   "bin": 1,
+   "x": 2,
+   "y": -4,
+   "date": "12.11",
+   "stage": "design",
+   "title": "브로드컴 AI 매출 223억 달러(+245%) 뒤 12/11 약 +8.7%, 씨티 목표가 $515",
+   "short": "12/11 약 $350.80, 고객 보증은 2027 회계연도 말 약 500억 달러로 확대 예정",
+   "facts": [
+    "브로드컴 4분기 매출은 <b>354.4억 달러(+97%)</b>로 시장 예상 348.8억 달러를 넘었고, 조정 주당순이익은 <b>$3.91</b>였습니다.",
+    "AI 반도체 매출은 <b>223억 달러</b>로 1년 새 <b>245%</b> 늘었습니다.",
+    "다음 분기(2027 회계연도 1분기) 매출 전망은 <b>약 387억 달러</b>, AI 매출 전망은 <b>260억 달러</b>입니다.",
+    "주가는 12/11 <b>약 +8.7%</b> 올라 약 <b>$350.80</b>에 마감했습니다. 씨티는 매수·목표가 <b>$515</b>를 유지하며 2027년 최선호 컴퓨팅 반도체로 꼽았습니다.",
+    "두 AI 고객의 장비 임대에 선 보증은 15억 달러에서 2027 회계연도 말 <b>약 500억 달러</b>로 커질 예정입니다."
+   ],
+   "why": "AI 수요가 꺾였다는 걱정이 커진 가운데 나온 첫 대형 실적입니다. 맞춤형 AI 칩(ASIC) 수요가 아직 강하다는 신호여서 HBM을 만드는 국내 메모리에도 의미가 있습니다.",
+   "src": [
+    [
+     "StockAnalysis",
+     "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
+    ],
+    [
+     "FirstFeed 12/11 마감",
+     "https://firstfeednews.com/2026/12/11/market-closing-bell-dec-11-2026/"
+    ],
+    [
+     "Stocktwits(씨티)",
+     "https://stocktwits.com/news-articles/markets/equity/broadcom-could-benefit-from-google-asking-for-more-not-less-citi-says-naming-avgo-stock-its-top-2027-chip-pick/cN5NT5DR9xf"
+    ],
+    [
+     "Stocktwits(보증)",
+     "https://stocktwits.com/news-articles/markets/equity/absolutely-crushes-it-analysts-laud-broadcom-s-beat-and-raise-quarter-50-b-compute-lease-guarantees-draw-attention/cN5ZnoeR9DL"
+    ]
+   ],
+   "issue": "고객 장비 임대 보증 약 500억 달러로 확대 예정",
+   "wiki": {
+    "file": "Broadcom_Headquarters_San_Jose.jpg",
+    "what": "미국 산호세의 브로드컴 본사"
+   },
+   "photo": {
+    "by": "Coolcaesar",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Broadcom_Headquarters_San_Jose.jpg",
+    "what": "미국 산호세의 브로드컴 본사"
+   }
+  },
+  {
+   "id": "mupre",
+   "tag": "MU",
+   "bin": 2,
+   "x": -4,
+   "y": -1,
+   "date": "12.11",
+   "stage": "memory",
+   "issue": "실적 뒤 위아래 13.54% 변동 예상. 목표가 줄하향",
+   "title": "마이크론 12/17 실적 앞두고 도이체·시티·RBC 목표가 $1,000로 하향",
+   "short": "시장 예상 주당순이익 $38.29·매출 618.3억 달러, 매수 의견은 유지",
+   "facts": [
+    "도이체방크 멜리사 웨더스 <b>$1,550→$1,000</b>, 시티 아티프 말릭 <b>$1,300→$1,000</b>, RBC 스리니 파주리 <b>$1,500→$1,000</b>. 셋 다 <b>매수 의견은 유지</b>했습니다.",
+    "시장 예상치는 1분기 주당순이익 <b>$38.29</b>(1년 전 $4.78), 매출 <b>618.3억 달러(+353%)</b>입니다.",
+    "옵션 시장은 실적 발표 뒤 <b>위아래 13.54%</b> 움직임을 반영하고 있습니다.",
+    "애널리스트 의견은 매수 27·보유 2, 평균 목표가는 <b>$1,406</b>입니다. 12/11 종가는 <b>$756.75(+6.62%)</b>였습니다."
+   ],
+   "why": "마이크론 실적은 메모리 사이클이 이어지는지 보는 첫 숫자입니다. 삼성전자·SK하이닉스 주가에도 바로 영향을 줍니다.",
+   "src": [
+    [
+     "TipRanks 12/11",
+     "https://www.tipranks.com/news/micron-price-forecast-options-traders-brace-for-a-big-swing-in-mu-stock-after-december-17-earnings"
+    ],
+    [
+     "시사저널e 12/13",
+     "https://www.sisajournal-e.com/news/articleView.html?idxno=425758"
+    ]
+   ],
+   "img": "wm/mupre-bc622c.jpg",
+   "wiki": {
+    "file": "Micron_Fab_in_Taichung,_Taiwan.jpeg",
+    "what": "대만 타이중의 마이크론 공장"
+   },
+   "photo": {
+    "by": "Thingreenline4546",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Micron_Fab_in_Taichung%2C_Taiwan.jpeg",
+    "what": "대만 타이중의 마이크론 공장"
+   }
+  },
+  {
+   "id": "flow",
+   "tag": "KOSPI",
+   "bin": 4,
+   "x": -2,
+   "y": 4,
+   "date": "12.13",
+   "stage": "macro",
+   "issue": "외국인 매도 집중. G20 미·중 정상회담·미국 PPI 변수",
+   "title": "외국인, 지난주 코스피 5.78조 순매도… 74%가 삼성·하이닉스",
+   "short": "코스피 주간 -3.38%, NH '이번 주 5,000~5,900'",
+   "facts": [
+    "지난주 외국인은 코스피에서 <b>5조7,752억 원</b>을 순매도했고, 그중 <b>4조2,991억 원(74.4%)</b>이 삼성전자·SK하이닉스였습니다.",
+    "코스피는 12/11 <b>-5.36%</b> 내린 <b>5,064.32</b>로 마감해 한 주 동안 <b>-3.38%</b>였습니다. 삼성전자 <b>175,900원(-5.89%)</b>, SK하이닉스 <b>1,165,000원(-8.12%)</b>.",
+    "NH투자증권 나정환 연구원은 이번 주 코스피를 <b>5,000~5,900</b>으로 보며 \"주요 불확실성이 상당 부분 반영됐다\"고 했습니다.",
+    "대신증권 이경민 연구원은 AI 인프라의 걸림돌이 <b>자금 조달에서 전력 공급으로</b> 넓어지고 있다고 봤습니다."
+   ],
+   "why": "반도체 두 종목이 외국인 매도의 대부분을 받았습니다. 외국인 수급이 돌아서는지가 코스피 반등의 열쇠입니다.",
+   "src": [
+    [
+     "시사저널e 12/13",
+     "https://www.sisajournal-e.com/news/articleView.html?idxno=425758"
+    ],
+    [
+     "블루밍비트 12/12",
+     "https://bloomingbit.io/feed/news/126478"
+    ]
+   ],
+   "img": "wm/flow-65fb92.jpg",
+   "wiki": {
+    "file": "Korea_exchange.JPG",
+    "what": "한국거래소 건물"
+   },
+   "photo": {
+    "by": "hyolee2",
+    "lic": "CC BY-SA 3.0 / GFDL",
+    "page": "https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG",
+    "what": "한국거래소 건물"
+   }
+  },
+  {
+   "id": "nvwk",
+   "tag": "NVDA",
+   "bin": 1,
+   "x": -1,
+   "y": -3,
+   "date": "12.13",
+   "stage": "design",
+   "issue": "규제·사업 구조 불확실성으로 매도 이어짐",
+   "title": "엔비디아, 지난주 -8%로 올해 -32%… 베어드 \"일단 비켜서는 중\"",
+   "short": "12/11 종가 $127.53(+1.56%), 2026년 최저점 부근",
+   "facts": [
+    "엔비디아는 지난주 <b>-8%</b>, 올해 들어 <b>-32%</b>를 기록했습니다.",
+    "12/11 종가는 <b>$127.53(+1.56%)</b>입니다.",
+    "베어드 테드 모텐슨 전략가는 사람들이 엔비디아에서 <b>\"그냥 비켜서는 중\"</b>이라고 표현했습니다."
+   ],
+   "why": "엔비디아는 삼성·SK하이닉스 HBM의 최대 고객입니다. 대장주가 흔들리면 반도체 업종 전체 분위기가 바뀝니다.",
+   "src": [
+    [
+     "Yahoo Finance 12/13",
+     "https://finance.yahoo.com/markets/article/just-getting-out-of-the-way-investors-sell-ai-trade-as-nvidia-touches-2026-lows-140000701.html"
+    ]
+   ],
+   "img": "wm/nvwk-cfcfe9.jpg",
+   "wiki": {
+    "file": "Jensen_Huang_at_Computex_Taipei_20160531b.jpg",
+    "what": "컴퓨텍스에서 발표하는 젠슨 황 엔비디아 CEO(2016)"
+   },
+   "photo": {
+    "by": "NVIDIA Taiwan",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_at_Computex_Taipei_20160531b.jpg",
+    "what": "컴퓨텍스에서 발표하는 젠슨 황 엔비디아 CEO(2016)"
+   }
+  },
+  {
+   "id": "fed",
+   "img": "wm/fed-16a55d.jpg",
+   "tag": "FED",
+   "bin": 3,
+   "x": 1,
+   "y": 2,
+   "date": "12.10",
+   "stage": "macro",
+   "issue": "연준이 2027년 추가 인상 전망. 다음 회의 1월 26~27일",
+   "title": "금리 인상 다음 날 미국 증시 급락: 다우 -3.13%, 나스닥 -3.03%",
+   "short": "연준 4.00~4.25%로 인상, 11월 근원 물가 2.9%",
+   "facts": [
+    "연준은 12/9 기준금리를 <b>0.25%p</b> 올려 <b>4.00~4.25%</b>로 만들었습니다(12대 0).",
+    "12/10 발표된 11월 소비자물가는 전월 대비 -0.1%, 1년 전보다 <b>3.7%</b>, 근원 물가는 <b>2.9%</b>였습니다.",
+    "12/10 다우는 <b>49,148.59(-3.13%)</b>, S&P500 7,046.57(-2.91%), 나스닥 23,334.34(-3.03%)로 마감했습니다.",
+    "12/11엔 다우 48,993.88(-0.31%), S&P500 7,066.17(+0.28%), 나스닥 23,587.96(+1.09%)로 마쳤지만 다우·S&P500은 2주 연속 주간 하락입니다. 브렌트유는 약 6% 내렸습니다."
+   ],
+   "why": "금리가 오르면 미래 이익을 크게 반영하는 반도체 같은 성장주의 주가 배수가 눌립니다. 내년 추가 인상 여부가 업종 분위기를 가를 수 있습니다.",
+   "src": [
+    [
+     "Vistap 12/10 마감",
+     "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+    ],
+    [
+     "Techi",
+     "https://www.techi.com/fed-raises-rates-4-25-nvidia-ai-chip-stocks-december-9/"
+    ],
+    [
+     "FirstFeed 12/11 마감",
+     "https://firstfeednews.com/2026/12/11/market-closing-bell-dec-11-2026/"
+    ]
+   ],
+   "wiki": {
+    "file": "The_Entrance_to_the_FOMC_Board_Room.jpg",
+    "what": "미국 연준 FOMC 회의실 입구"
+   },
+   "photo": {
+    "by": "Federal Reserve (Britt Leckman)",
+    "lic": "Public Domain",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Entrance_to_the_FOMC_Board_Room.jpg",
+    "what": "미국 연준 FOMC 회의실 입구"
+   }
+  },
+  {
+   "id": "china",
+   "img": "wm/china-d68860.jpg",
+   "tag": "TSMC",
+   "bin": 4,
+   "x": 4,
+   "y": 3,
+   "date": "11.20",
+   "stage": "foundry",
+   "issue": "미국 대중국 수출통제 강화. 삼성·TSMC 중국 매출 줄 수 있음",
+   "title": "\"삼성·TSMC, 중국 고객사에 일부 칩 출하 중단\" 외신 보도",
+   "short": "미국 신규 대중국 수출통제 영향, 코스피 -5.21%의 원인 중 하나",
+   "facts": [
+    "미국의 <b>신규 대중국 수출통제</b>로 삼성전자와 TSMC가 중국 고객사에 일부 칩 출하를 멈췄다는 외신 보도가 나왔습니다.",
+    "같은 날 AMD는 중국 관련 의혹을 제기한 <b>공매도 보고서</b>로 장중 최대 11% 빠졌고, AMD는 의혹을 부인했습니다.",
+    "국내 기사가 전한 외신 보도라 원문은 확인하지 못했습니다."
+   ],
+   "why": "파운드리와 메모리 모두 중국 매출 비중이 큽니다. 수출통제가 어디까지 넓어지는지가 내년 실적 전망을 바꿀 수 있습니다.",
+   "src": [
+    [
+     "폴리뉴스",
+     "https://www.polinews.co.kr/news/articleView.html?idxno=748863"
+    ],
+    [
+     "디지털데일리",
+     "https://www.ddaily.co.kr/page/view/2026112016041528880"
+    ]
+   ],
+   "wiki": {
+    "file": "Trucks_entering_and_leaving_TSMC_Fab_18_May_2025.jpg",
+    "what": "대만 TSMC 18공장에 드나드는 트럭"
+   },
+   "photo": {
+    "by": "4300streetcar",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trucks_entering_and_leaving_TSMC_Fab_18_May_2025.jpg",
+    "what": "대만 TSMC 18공장에 드나드는 트럭"
+   }
+  },
+  {
+   "id": "export",
+   "img": "wm/export-7a751b.jpg",
+   "tag": "EXPORT",
+   "bin": 3,
+   "x": 3,
+   "y": -1,
+   "date": "12.01",
+   "stage": "trade",
+   "title": "11월 수출 1,216억 4,000만 달러, 역대 최대",
+   "short": "반도체가 이끈 수출 호조, 외국인 순매수 이유로 꼽혀",
+   "facts": [
+    "11월 수출액은 <b>1,216억 4,000만 달러</b>로 역대 최대입니다.",
+    "기사는 반도체 수출이 역대 최대 수준이라며 증시 상승 요인으로 꼽았습니다.",
+    "11월 1~20일 반도체 수출은 <b>385억 달러(+294.4%)</b>였습니다."
+   ],
+   "why": "주가는 한 달 새 크게 흔들렸지만 실제로 팔리는 반도체 양은 계속 늘고 있습니다. 업황과 주가가 따로 움직이는 대표 사례입니다.",
+   "src": [
+    [
+     "한양경제",
+     "https://www.hanyangeconomy.com/news/articleView.html?idxno=80054"
+    ],
+    [
+     "이투데이",
+     "https://www.etoday.co.kr/news/view/2654495"
+    ]
+   ],
+   "wiki": {
+    "file": "Korea_busan_pusan_harbour_cargo_container_terminal.JPG",
+    "what": "부산항 컨테이너 터미널"
+   },
+   "photo": {
+    "by": "Martin Pueschel (Eastberliner)",
+    "lic": "CC BY-SA 3.0 / GFDL",
+    "page": "https://commons.wikimedia.org/wiki/File:Korea_busan_pusan_harbour_cargo_container_terminal.JPG",
+    "what": "부산항 컨테이너 터미널"
+   }
+  }
+ ],
+ "quotes": [
+  [
+   "브로드컴",
+   "",
+   8.72,
+   "12/11"
+  ],
+  [
+   "마이크론",
+   "$756.75",
+   6.62,
+   "12/11"
+  ],
+  [
+   "엔비디아",
+   "$127.53",
+   1.56,
+   "12/11"
+  ],
+  [
+   "필라델피아 반도체",
+   "9,167.84",
+   4.24,
+   "12/11"
+  ],
+  [
+   "S&P500",
+   "7,066.17",
+   0.28,
+   "12/11"
+  ],
+  [
+   "나스닥",
+   "23,587.96",
+   1.09,
+   "12/11"
+  ],
+  [
+   "코스피",
+   "5,064.32",
+   -5.36,
+   "12/11"
+  ],
+  [
+   "삼성전자",
+   "175,900원",
+   -5.89,
+   "12/11"
+  ],
+  [
+   "SK하이닉스",
+   "1,165,000원",
+   -8.12,
+   "12/11"
+  ]
+ ],
+ "quoteNote": "주말이라 새 종가가 없어요. 미국·한국 모두 12/11(금) 마감. 브로드컴은 정확한 종가 미확인이라 등락률만.",
+ "quoteSrc": [
+  [
+   "미국 12/11 마감",
+   [
+    [
+     "Yahoo Finance",
+     "https://finance.yahoo.com/markets/article/just-getting-out-of-the-way-investors-sell-ai-trade-as-nvidia-touches-2026-lows-140000701.html"
+    ],
+    [
+     "시사저널e",
+     "https://www.sisajournal-e.com/news/articleView.html?idxno=425758"
+    ],
+    [
+     "vlsi.kr",
+     "https://www.vlsi.kr/en/weekly-silicon-2026-12-13-en/"
+    ]
+   ]
+  ],
+  [
+   "한국 12/11 마감",
+   [
+    [
+     "시사저널e",
+     "https://www.sisajournal-e.com/news/articleView.html?idxno=425758"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  {
+   "step": "S-030",
+   "title": "KAIST IDEC 15기 시스템반도체설계 교육",
+   "sub": "14기는 11.14 마감됨 · 공고 나오면 브리핑으로 알림",
+   "when": null,
+   "label": "공고 대기"
+  },
+  {
+   "step": "S-040",
+   "title": "KCS 2027 한국반도체학술대회 학생 참가",
+   "sub": "작년엔 12월 중순 공고, 12.19 마감",
+   "when": null,
+   "label": "공고 대기"
+  },
+  {
+   "step": "S-050",
+   "title": "제27회 대한민국 반도체설계대전",
+   "sub": "공고가 나오면 브리핑으로 바로 알려 드립니다",
+   "when": null,
+   "label": "공고 대기"
+  }
+ ],
+ "reticle": {
+  "quote": "마이크론은 목표가가 줄줄이 낮아졌지만 매수 의견은 그대로입니다. 저는 기대치가 바뀌는 흐름을 읽고 <mark>숫자 뒤의 이유</mark>를 먼저 확인하는 엔지니어가 되겠습니다.",
+  "basis": "근거: 도이체·시티·RBC 마이크론 목표가 $1,000로 하향(매수 유지), 시장 예상 매출 618.3억 달러(+353%), 12/17 실적. 숫자는 외워 두고, 문장은 자기 말로 바꿔 쓰세요."
+ }
+}

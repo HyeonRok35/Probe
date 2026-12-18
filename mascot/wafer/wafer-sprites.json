@@ -1,0 +1,22 @@
+{
+"idle": 0,
+"blink": 1,
+"breathe": 2,
+"walk0": 3,
+"walk1": 4,
+"walk2": 5,
+"walk3": 6,
+"lookL": 7,
+"lookR": 8,
+"lookU": 9,
+"happy": 10,
+"jump": 11,
+"surprised": 12,
+"thinking": 13,
+"sleep": 14,
+"sleep2": 15,
+"drag": 16,
+"pet": 17,
+"dizzy": 18,
+"land": 19
+}

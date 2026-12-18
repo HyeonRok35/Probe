@@ -1,0 +1,337 @@
+{
+ "eyebrowDate": "12월 12일 토요일",
+ "checked": "12.12 07:05",
+ "news": [
+  {
+   "id": "kospi",
+   "img": "",
+   "tag": "KOSPI",
+   "bin": 4,
+   "x": -2,
+   "y": 4,
+   "date": "12.11",
+   "stage": "macro",
+   "issue": "외국인 2조6,918억 순매도. 다음 주 오라클 실적·일본 금리·미국 생산자물가",
+   "title": "코스피 12/11 -5.36% 5,064.32, 매도 사이드카 발동",
+   "short": "삼성전자 175,900원(-5.89%), SK하이닉스 1,165,000원(-8.12%)",
+   "facts": [
+    "12월 11일 코스피는 <b>-5.36%</b> 내린 <b>5,064.32</b>로 마감했습니다. 오전 9시 7분쯤 <b>매도 사이드카</b>가 발동됐습니다.",
+    "삼성전자 <b>175,900원(-5.89%)</b>, SK하이닉스 <b>1,165,000원(-8.12%)</b>로 반도체가 하락을 이끌었습니다.",
+    "외국인 <b>2조6,918억 원</b>, 기관 5,392억 원 순매도, 개인은 2조3,549억 원 순매수였습니다.",
+    "신한투자증권 강진혁 연구원은 다음 주 변수로 <b>오라클 실적, 일본은행 금리 인상, 미국 생산자물가</b>를 꼽았습니다."
+   ],
+   "why": "전날 밤 미국 증시가 금리 충격으로 3% 빠진 여파가 그대로 왔습니다. 반도체 비중이 큰 코스피는 미국 기술주 흐름에 크게 흔들립니다.",
+   "src": [
+    [
+     "글로벌이코노믹 12/11",
+     "https://www.g-enews.com/article/Economy/2026/12/202612111549458761923c501012_1"
+    ],
+    [
+     "스페셜타임스 12/11",
+     "https://www.specialtimes.co.kr/news/articleView.html?idxno=497309"
+    ]
+   ]
+  },
+  {
+   "id": "muytd",
+   "img": "",
+   "tag": "MU",
+   "bin": 2,
+   "x": -4,
+   "y": -1,
+   "date": "12.08",
+   "stage": "memory",
+   "title": "마이크론 목표가 잇단 하향: 번스타인 $760, 스티펠 $1,000",
+   "short": "12/7 종가 $678.12(-6.73%), 스티펠은 매수 유지",
+   "facts": [
+    "번스타인은 12/7 마이크론을 <b>'시장수익률'로 하향</b>, 목표가 <b>$1,300→$760</b>. 중국 클라우드 업체 주문 축소를 이유로 들었습니다.",
+    "스티펠 브라이언 친은 12/8 목표가를 <b>$1,500→$1,000</b>으로 낮췄지만 <b>매수 의견은 유지</b>했습니다.",
+    "마이크론은 12/9 반도체지원법 관련 자사주 매입 제한이 끝나며 <b>+11.11%</b>, 12/11에도 <b>+6%</b> 올랐습니다.",
+    "올해 엔비디아는 약 25% 내렸지만 마이크론은 2배 넘게 올라 있었습니다(야후 파이낸스)."
+   ],
+   "why": "올해 가장 많이 오른 메모리주에서 첫 하향이 나왔습니다. 메모리 강세가 AI·중국 수요에 얼마나 기대고 있는지 보여 줍니다.",
+   "src": [
+    [
+     "TipRanks 12/11 마감",
+     "https://www.tipranks.com/news/wall-street-closes-out-losing-week-for-stocks"
+    ],
+    [
+     "TradingKey 12/10",
+     "https://www.tradingkey.com/analysis/stocks/us-stocks/262344655-us-stock-dow-plunges-1500-points-nvidia-cpi-fed-rate-hike-tradingkey"
+    ],
+    [
+     "Yahoo Finance 12/8",
+     "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+    ],
+    [
+     "Chip Dispatch 12/7 마감",
+     "https://chipdispatch.com/articles/chip-index-falls-3-96-as-nvidia-s-late-10-q-and-micron-downgrade-hit"
+    ],
+    [
+     "Yahoo Finance(하향)",
+     "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html"
+    ]
+   ],
+   "issue": "중국 클라우드 업체 주문 축소 우려. 메모리 급등주 변동성 확대"
+  },
+  {
+   "id": "tenq",
+   "img": "",
+   "tag": "NVDA",
+   "bin": 1,
+   "x": -1,
+   "y": -3,
+   "date": "12.10",
+   "stage": "design",
+   "issue": "SEC·법무부·상무부 조사, 대만 출하 벌금 규모 미정",
+   "title": "엔비디아 10-Q 제출: 숫자는 그대로, 위험 요인은 넓게",
+   "short": "12/10 종가 $125.57(-5.46%) / 로젠블랫·웰스파고 목표가 $250",
+   "facts": [
+    "엔비디아는 12/9 오후 4시 41분(현지) <b>10-Q를 기한 안에 제출</b>했고, 매출 1,158억 달러 등 실적 숫자는 <b>하나도 바뀌지 않았습니다</b>.",
+    "공시 통제가 효과적이지 않았다고 인정하고 <b>준법감시책임자</b>를 새로 두겠다고 했습니다. 중국(홍콩 포함) 매출 비중은 <b>9.5%</b>, 보증 노출은 최대 <b>1,180억 달러</b>입니다.",
+    "로젠블랫 케빈 캐시디는 목표가를 $300→<b>$250</b>으로 낮추며 \"신뢰 회복의 첫걸음\"이라 했고, 웰스파고도 매수·$250을 유지했습니다.",
+    "주가는 제출 당일 $132.82(+2.3%)였다가 12/10 <b>$125.57(-5.46%)</b>로 마감했고, 12/11엔 52주 최저 <b>$123.88</b>까지 내려간 뒤 약 2% 반등했습니다."
+   ],
+   "why": "엔비디아는 삼성·SK하이닉스 HBM의 최대 고객입니다. 회사 숫자를 검증하는 장치가 흔들리면 반도체 업종 전체의 변동성이 커집니다.",
+   "src": [
+    [
+     "StockTitan(10-Q)",
+     "https://www.stocktitan.net/articles/nvidia-files-delayed-10-q-december-2026"
+    ],
+    [
+     "TipRanks",
+     "https://www.tipranks.com/news/nvidia-flags-new-risks-in-delayed-10-q-heres-what-analysts-are-saying"
+    ],
+    [
+     "TradingKey 12/10",
+     "https://www.tradingkey.com/analysis/stocks/us-stocks/262344655-us-stock-dow-plunges-1500-points-nvidia-cpi-fed-rate-hike-tradingkey"
+    ],
+    [
+     "TipRanks 12/11 마감",
+     "https://www.tipranks.com/news/wall-street-closes-out-losing-week-for-stocks"
+    ]
+   ]
+  },
+  {
+   "id": "fed",
+   "img": "",
+   "tag": "FED",
+   "bin": 3,
+   "x": 1,
+   "y": 2,
+   "date": "12.10",
+   "stage": "macro",
+   "issue": "연준이 2027년 추가 인상 전망. 다음 회의 1월 26~27일",
+   "title": "금리 인상 다음 날 미국 증시 급락: 다우 -3.13%, 나스닥 -3.03%",
+   "short": "연준 4.00~4.25%로 인상, 11월 근원 물가 2.9%",
+   "facts": [
+    "연준은 12/9 기준금리를 <b>0.25%p</b> 올려 <b>4.00~4.25%</b>로 만들었습니다(12대 0).",
+    "12/10 발표된 11월 소비자물가는 전월 대비 -0.1%, 1년 전보다 <b>3.7%</b>, 근원 물가는 <b>2.9%</b>였습니다.",
+    "12/10 다우는 <b>49,148.59(-3.13%)</b>, S&P500 7,046.57(-2.91%), 나스닥 23,334.34(-3.03%)로 마감했습니다.",
+    "12/11엔 다우 -0.32%, S&P500 +0.28%, 나스닥 +1.09%로 마쳤지만 한 주 동안 다우·S&P500은 약 3% 내렸습니다."
+   ],
+   "why": "금리가 오르면 미래 이익을 크게 반영하는 반도체 같은 성장주의 주가 배수가 눌립니다. 내년 추가 인상 여부가 업종 분위기를 가를 수 있습니다.",
+   "src": [
+    [
+     "Vistap 12/10 마감",
+     "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+    ],
+    [
+     "Techi",
+     "https://www.techi.com/fed-raises-rates-4-25-nvidia-ai-chip-stocks-december-9/"
+    ],
+    [
+     "TipRanks 12/11 마감",
+     "https://www.tipranks.com/news/wall-street-closes-out-losing-week-for-stocks"
+    ]
+   ]
+  },
+  {
+   "id": "avgo",
+   "img": "",
+   "tag": "AMD",
+   "bin": 1,
+   "x": 2,
+   "y": -4,
+   "date": "12.09",
+   "stage": "design",
+   "title": "브로드컴 4분기 AI 매출 223억 달러(+245%), 다음 분기 전망 260억 달러",
+   "short": "매출 354.4억 달러로 예상 상회, 1분기 매출 전망 387억 달러",
+   "facts": [
+    "브로드컴 4분기 매출은 <b>354.4억 달러(+97%)</b>로 시장 예상 348.8억 달러를 넘었고, 조정 주당순이익은 <b>$3.91</b>였습니다.",
+    "AI 반도체 매출은 <b>223억 달러</b>로 1년 새 <b>245%</b> 늘었습니다.",
+    "다음 분기(2027 회계연도 1분기) 매출 전망은 <b>약 387억 달러</b>, AI 매출 전망은 <b>260억 달러</b>입니다.",
+    "혹 탄 CEO는 \"The fundamentals of our AI business continue to be strong\"이라고 했습니다. 주가는 12/9 정규장에서 <b>+1.4%</b>로 마쳤습니다."
+   ],
+   "why": "AI 수요가 꺾였다는 걱정이 커진 가운데 나온 첫 대형 실적입니다. 맞춤형 AI 칩(ASIC) 수요가 아직 강하다는 신호여서 HBM을 만드는 국내 메모리에도 의미가 있습니다.",
+   "src": [
+    [
+     "StockAnalysis",
+     "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
+    ]
+   ]
+  },
+  {
+   "id": "china",
+   "img": "",
+   "tag": "TSMC",
+   "bin": 4,
+   "x": 4,
+   "y": 3,
+   "date": "11.20",
+   "stage": "foundry",
+   "issue": "미국 대중국 수출통제 강화. 삼성·TSMC 중국 매출 줄 수 있음",
+   "title": "\"삼성·TSMC, 중국 고객사에 일부 칩 출하 중단\" 외신 보도",
+   "short": "미국 신규 대중국 수출통제 영향, 코스피 -5.21%의 원인 중 하나",
+   "facts": [
+    "미국의 <b>신규 대중국 수출통제</b>로 삼성전자와 TSMC가 중국 고객사에 일부 칩 출하를 멈췄다는 외신 보도가 나왔습니다.",
+    "같은 날 AMD는 중국 관련 의혹을 제기한 <b>공매도 보고서</b>로 장중 최대 11% 빠졌고, AMD는 의혹을 부인했습니다.",
+    "국내 기사가 전한 외신 보도라 원문은 확인하지 못했습니다."
+   ],
+   "why": "파운드리와 메모리 모두 중국 매출 비중이 큽니다. 수출통제가 어디까지 넓어지는지가 내년 실적 전망을 바꿀 수 있습니다.",
+   "src": [
+    [
+     "폴리뉴스",
+     "https://www.polinews.co.kr/news/articleView.html?idxno=748863"
+    ],
+    [
+     "디지털데일리",
+     "https://www.ddaily.co.kr/page/view/2026112016041528880"
+    ]
+   ]
+  },
+  {
+   "id": "export",
+   "img": "",
+   "tag": "EXPORT",
+   "bin": 3,
+   "x": 3,
+   "y": -1,
+   "date": "12.01",
+   "stage": "trade",
+   "title": "11월 수출 1,216억 4,000만 달러, 역대 최대",
+   "short": "반도체가 이끈 수출 호조, 외국인 순매수 이유로 꼽혀",
+   "facts": [
+    "11월 수출액은 <b>1,216억 4,000만 달러</b>로 역대 최대입니다.",
+    "기사는 반도체 수출이 역대 최대 수준이라며 증시 상승 요인으로 꼽았습니다.",
+    "11월 1~20일 반도체 수출은 <b>385억 달러(+294.4%)</b>였습니다."
+   ],
+   "why": "주가는 한 달 새 크게 흔들렸지만 실제로 팔리는 반도체 양은 계속 늘고 있습니다. 업황과 주가가 따로 움직이는 대표 사례입니다.",
+   "src": [
+    [
+     "한양경제",
+     "https://www.hanyangeconomy.com/news/articleView.html?idxno=80054"
+    ],
+    [
+     "이투데이",
+     "https://www.etoday.co.kr/news/view/2654495"
+    ]
+   ]
+  }
+ ],
+ "quotes": [
+  [
+   "엔비디아",
+   "$125.57",
+   -5.46,
+   "12/10"
+  ],
+  [
+   "마이크론",
+   "",
+   6,
+   "12/11"
+  ],
+  [
+   "S&P500",
+   "",
+   0.28,
+   "12/11"
+  ],
+  [
+   "나스닥",
+   "",
+   1.09,
+   "12/11"
+  ],
+  [
+   "코스피",
+   "5,064.32",
+   -5.36,
+   "12/11"
+  ],
+  [
+   "삼성전자",
+   "175,900원",
+   -5.89,
+   "12/11"
+  ],
+  [
+   "SK하이닉스",
+   "1,165,000원",
+   -8.12,
+   "12/11"
+  ]
+ ],
+ "quoteNote": "미국 12/11 마감은 등락률만(종가 미확인), 엔비디아는 12/10 종가. 한국 12/11 마감.",
+ "quoteSrc": [
+  [
+   "미국 12/11 마감",
+   [
+    [
+     "TipRanks",
+     "https://www.tipranks.com/news/wall-street-closes-out-losing-week-for-stocks"
+    ]
+   ]
+  ],
+  [
+   "미국 12/10 마감",
+   [
+    [
+     "Vistap",
+     "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+    ]
+   ]
+  ],
+  [
+   "한국 12/11 마감",
+   [
+    [
+     "글로벌이코노믹",
+     "https://www.g-enews.com/article/Economy/2026/12/202612111549458761923c501012_1"
+    ],
+    [
+     "스페셜타임스",
+     "https://www.specialtimes.co.kr/news/articleView.html?idxno=497309"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  {
+   "step": "S-030",
+   "title": "KAIST IDEC 15기 시스템반도체설계 교육",
+   "sub": "14기는 11.14 마감됨 · 공고 나오면 브리핑으로 알림",
+   "when": null,
+   "label": "공고 대기"
+  },
+  {
+   "step": "S-040",
+   "title": "KCS 2027 한국반도체학술대회 학생 참가",
+   "sub": "작년엔 12월 중순 공고, 12.19 마감",
+   "when": null,
+   "label": "공고 대기"
+  },
+  {
+   "step": "S-050",
+   "title": "제27회 대한민국 반도체설계대전",
+   "sub": "공고가 나오면 브리핑으로 바로 알려 드립니다",
+   "when": null,
+   "label": "공고 대기"
+  }
+ ],
+ "reticle": {
+  "quote": "12/11 코스피는 미국 금리 충격에 5.36% 빠졌고 SK하이닉스는 8% 넘게 내렸지만, 11월 반도체 수출은 역대 최대였습니다. 저는 주가보다 <mark>실제 수요와 생산 데이터</mark>로 업황을 판단하는 엔지니어가 되겠습니다.",
+  "basis": "근거: 12/11 코스피 5,064.32(-5.36%), SK하이닉스 -8.12% · 11월 수출 1,216억 4,000만 달러(역대 최대). 숫자는 외워 두고, 문장은 자기 말로 바꿔 쓰세요."
+ }
+}
