@@ -1,0 +1,370 @@
+{
+ "eyebrowDate": "12월 21일 월요일",
+ "checked": "12.21 07:00",
+ "news": [
+  {
+   "id": "mudrop",
+   "tag": "MU",
+   "bin": 3,
+   "date": "12.20",
+   "stage": "memory",
+   "issue": "사상 최대 실적에도 -6.2%. 수출통제·규제가 수요 전망에 영향",
+   "title": "마이크론, 사상 최대 실적 다음 날 6.2% 하락… 12/18 종가 $806.37",
+   "short": "CEO \"수출통제·데이터센터 규제가 수요 전망에 영향\", 목표가는 엇갈려",
+   "facts": [
+    "12/18(금) 마이크론은 <b>$806.37(-6.22%)</b>로 마감했고, 장중엔 <b>-11.1%</b>까지 밀렸습니다.",
+    "다음 분기 전분기 대비 성장률이 이번 분기 <b>17.3%</b>에서 <b>6.9%</b>로 꺾인다는 점이 부담이었습니다.",
+    "JP모건은 목표가를 <b>$1,540→$1,075</b>, 모건스탠리는 <b>$1,080→$1,000</b>으로 내렸고, 둘 다 '비중확대'는 유지했습니다.",
+    "산제이 메로트라 CEO는 수출통제·데이터센터 규제가 <b>수요 전망에 영향</b>을 줬다고 밝혔습니다."
+   ],
+   "why": "숫자는 최고인데 주가가 빠졌다는 건 시장이 '지금'보다 '다음 분기 수요'를 본다는 뜻입니다. 국내 메모리주도 같은 시선을 받습니다.",
+   "src": [
+    [
+     "파이낸셜뉴스 12/19",
+     "https://www.fnnews.com/news/202612191726480618"
+    ],
+    [
+     "Motley Fool 12/18 마감",
+     "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/"
+    ],
+    [
+     "Reuters(야후) 12/18",
+     "https://finance.yahoo.com/markets/stocks/articles/equities-climb-broad-rally-micron-200040019.html"
+    ]
+   ],
+   "wiki": {
+    "file": "Sanjay_Mehrotra_-_Micron.png",
+    "what": "마이크론 CEO 산제이 메로트라"
+   },
+   "img": "wm/mudrop-f54ae7.jpg",
+   "photo": {
+    "by": "Micron Technology",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sanjay_Mehrotra_-_Micron.png",
+    "what": "마이크론 CEO 산제이 메로트라"
+   }
+  },
+  {
+   "id": "nvfri",
+   "tag": "NVDA",
+   "bin": 1,
+   "date": "12.20",
+   "stage": "design",
+   "title": "엔비디아 금요일 +2.5% $141.22 마감… 저점 대비 약 19% 반등",
+   "short": "마이크론이 빠진 날에도 AI 칩은 버팀",
+   "facts": [
+    "엔비디아는 12/18(금) <b>$141.22(+2.5%)</b>로 마감했습니다. 목요일 <b>+11.75%</b>에 이어 이틀 연속 상승입니다.",
+    "12/16 저점에서 약 <b>19%</b> 반등했습니다.",
+    "S&P Global 집계 애널리스트 65명의 평균 목표가는 <b>$231.21</b>(최저 $135, 최고 $350)입니다.",
+    "다음 주엔 12/21 나스닥100 종목 변경, 12/23(한국시간 밤) 11월 PCE 물가 발표가 있습니다."
+   ],
+   "why": "메모리 실적 실망이 AI 칩 전체로 번지지 않았다는 신호입니다. 앤트로픽 칩 계약 확정 여부가 다음 변수입니다.",
+   "src": [
+    [
+     "TokenPost",
+     "https://www.tokenpost.com/news/investing/78643"
+    ],
+    [
+     "FinanceFeeds 12/19",
+     "https://financefeeds.com/nvidia-nvda-stock-141-saturday-week-ahead-after-19-percent-rebound-from-low-bull-150-bear-123/"
+    ]
+   ],
+   "wiki": {
+    "file": "Nvidia_DGX_GB200.jpg",
+    "what": "엔비디아 DGX GB200 AI 서버"
+   },
+   "img": "wm/nvfri-1d23dd.jpg",
+   "photo": {
+    "by": "Pokiiri",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nvidia_DGX_GB200.jpg",
+    "what": "엔비디아 DGX GB200 AI 서버"
+   }
+  },
+  {
+   "id": "chipval",
+   "tag": "MARKET",
+   "bin": 2,
+   "date": "12.21",
+   "stage": "macro",
+   "issue": "'싸다' vs '이익이 더 깎인다' 정면 충돌",
+   "title": "노무라운용 \"반도체 PER, S&P500의 3분의 2로 30년 최저\" vs BofA \"10~15% 더 빠질 수도\"",
+   "short": "SOXX 선행 PER 약 14배, SPY 18배",
+   "facts": [
+    "노무라자산운용 앤드루 골드버그는 반도체주가 S&P500 PER의 <b>3분의 2</b> 수준으로 \"<b>30년 만에 가장 낮다</b>\"고 했습니다.",
+    "반도체 ETF SOXX는 선행 PER 약 <b>14배</b>, S&P500(SPY)은 <b>18배</b>입니다.",
+    "뱅크오브아메리카는 12/15 이익 전망이 다시 낮아지면서 미국 반도체주가 <b>10~15%</b> 더 빠질 수 있다고 경고했습니다.",
+    "필라델피아 반도체지수는 12/18 <b>10,194.41</b>로 마감했습니다."
+   ],
+   "why": "PER은 이익 전망으로 나눈 값이라, 이익이 더 깎이면 '싸다'는 판단이 바뀝니다. 두 의견의 전제를 비교해 보세요.",
+   "src": [
+    [
+     "24/7 Wall St. 12/20",
+     "https://247wallst.com/investing/2026/12/20/chip-stocks-are-the-cheapest-vs-the-market-in-30-years/"
+    ]
+   ],
+   "wiki": {
+    "file": "Nomura_Securities_(head_office).jpg",
+    "what": "도쿄 노무라증권 본사"
+   },
+   "img": "wm/chipval-c75866.jpg",
+   "photo": {
+    "by": "Lombroso",
+    "lic": "CC BY 2.5 / CC BY-SA 3.0 / GFDL",
+    "page": "https://commons.wikimedia.org/wiki/File:Nomura_Securities_%28head_office%29.jpg",
+    "what": "도쿄 노무라증권 본사"
+   }
+  },
+  {
+   "id": "kweek",
+   "tag": "KOSPI",
+   "bin": 2,
+   "date": "12.21",
+   "stage": "macro",
+   "issue": "외국인 11거래일 연속 순매도, 하이닉스 자사주 매입 종료",
+   "title": "증권가 \"삼성 -70%, 하이닉스 -64% 이익 하향 이미 반영\"… 이번 주 코스피 4,800~5,800",
+   "short": "외국인 지난주 5조 3,704억원 순매도",
+   "facts": [
+    "하나증권 이재만은 현재 주가가 이익 추정치 하향을 삼성전자 <b>-70%</b>, SK하이닉스 <b>-64%</b>까지 반영하고 있다고 봤습니다.",
+    "NH투자증권 이상준은 이번 주 코스피 예상 범위를 <b>4,800~5,800</b>으로 제시했습니다(지난주 종가 5,150.48).",
+    "신한투자증권 노동길은 SK하이닉스 <b>자사주 매입 종료</b>로 단기 수급 부담이 커질 수 있다고 했습니다.",
+    "외국인은 지난주 유가증권시장에서 <b>5조 3,704억원</b>을 순매도했습니다."
+   ],
+   "why": "악재가 반영됐다는 시각과 사 줄 사람이 없다는 시각이 함께 있습니다. 이번 주는 수출·PCE가 방향을 정할 변수입니다.",
+   "src": [
+    [
+     "서울파이낸스 12/20",
+     "https://www.seoulfn.com/news/articleView.html?idxno=646287"
+    ]
+   ],
+   "wiki": {
+    "file": "Korea_exchange.JPG",
+    "what": "부산의 옛 한국거래소 건물"
+   },
+   "img": "wm/kweek-65fb92.jpg",
+   "photo": {
+    "by": "hyolee2",
+    "lic": "CC BY-SA 3.0 / GFDL",
+    "page": "https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG",
+    "what": "부산의 옛 한국거래소 건물"
+   }
+  },
+  {
+   "id": "kotarget",
+   "tag": "DRAM",
+   "bin": 2,
+   "date": "12.20",
+   "stage": "memory",
+   "issue": "메모리 정점 시기를 두고 증권사 의견이 극단으로 갈림",
+   "title": "SK하이닉스 목표가 105만~380만원, 삼성전자 23만~60만원 '극과 극'",
+   "short": "정점이 '12개월 안'이냐 '2028년'이냐",
+   "facts": [
+    "삼성전자 목표가는 KB증권 <b>60만원</b>이 가장 높고, 번스타인 <b>23만원</b>(44만원에서 하향)이 가장 낮습니다.",
+    "번스타인은 12개월 안에 <b>D램 가격이 정점</b>을 찍을 수 있다고 봤습니다.",
+    "SK하이닉스는 노무라 <b>380만원</b>(470만원에서 하향, 초호황 2028년까지 유지)이 가장 높고, BNK투자증권 <b>105만원</b>(165만원에서 하향)이 가장 낮습니다.",
+    "BNK는 AI 데이터센터 건설이 늦어지는 사이 메모리 생산능력은 빠르게 늘 수 있다고 분석했습니다."
+   ],
+   "why": "같은 회사를 두고 3배 넘게 차이 나는 목표가는 불확실성이 그만큼 크다는 뜻입니다. 근거를 비교해 보는 게 공부가 됩니다.",
+   "src": [
+    [
+     "파이낸셜뉴스 12/20",
+     "https://www.fnnews.com/news/202612191126207944"
+    ]
+   ],
+   "wiki": {
+    "file": "SK_hynix_H5TQ2G63FFR-PBC_20150616.jpg",
+    "what": "SK하이닉스 D램 칩"
+   },
+   "img": "wm/kotarget-bb30fd.jpg",
+   "photo": {
+    "by": "Solomon203",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SK_hynix_H5TQ2G63FFR-PBC_20150616.jpg",
+    "what": "SK하이닉스 D램 칩"
+   }
+  },
+  {
+   "id": "export20",
+   "tag": "EXPORT",
+   "bin": 1,
+   "date": "12.21",
+   "stage": "trade",
+   "title": "오늘 12월 1~20일 수출 발표… 초순 반도체 수출은 +243.8%",
+   "short": "메모리 정점 논란을 가를 첫 실제 숫자",
+   "facts": [
+    "12월 1~10일 수출은 1년 전보다 <b>83.4%</b>, 반도체 수출은 <b>243.8%</b> 늘었습니다.",
+    "12/21에 12월 1~20일 수출이 발표됩니다.",
+    "대신증권 이경민은 \"12월 1~20일 수출은 <b>메모리 업황 정점 논란을 완화</b>하고 실적 모멘텀을 재확인하는 요인\"이라고 했습니다.",
+    "23일엔 미국 11월 PCE 물가, 25일엔 성탄절로 한국·미국 증시가 휴장합니다."
+   ],
+   "why": "반도체 수출은 삼성전자·SK하이닉스 실적을 가장 먼저 보여 주는 숫자입니다.",
+   "src": [
+    [
+     "서울파이낸스 12/20",
+     "https://www.seoulfn.com/news/articleView.html?idxno=646287"
+    ],
+    [
+     "뉴시안 12/20",
+     "https://www.newsian.co.kr/news/articleView.html?idxno=103530"
+    ]
+   ],
+   "wiki": {
+    "file": "Korea_busan_pusan_harbour_cargo_container_terminal.JPG",
+    "what": "부산항 컨테이너 터미널"
+   },
+   "img": "wm/export20-7a751b.jpg",
+   "photo": {
+    "by": "Martin Pueschel (Eastberliner)",
+    "lic": "CC BY-SA 3.0 / GFDL",
+    "page": "https://commons.wikimedia.org/wiki/File:Korea_busan_pusan_harbour_cargo_container_terminal.JPG",
+    "what": "부산항 컨테이너 터미널"
+   }
+  },
+  {
+   "id": "tsmcgs",
+   "tag": "TSMC",
+   "bin": 4,
+   "date": "12.16",
+   "stage": "foundry",
+   "title": "골드만삭스 TSMC 목표가 $660→$700… 텍사스에 226억 달러 단지",
+   "short": "웨이저자 CEO \"첨단 실리콘에 대한 엄청난 시장 수요\"",
+   "facts": [
+    "골드만삭스는 '매수'를 유지하며 목표가를 <b>$660→$700</b>로 올렸습니다.",
+    "2028년 예상 이익의 <b>11배</b>는 AI 건설 한가운데 있는 회사치고 낮은 배수라고 봤습니다.",
+    "TSMC는 텍사스 브라조스 카운티에 <b>226억 달러</b> 규모 단지를 짓습니다."
+   ],
+   "why": "TSMC가 미국 공장을 늘리면 삼성 파운드리의 미국 고객 확보 경쟁이 더 어려워집니다.",
+   "src": [
+    [
+     "24/7 Wall St. 12/16",
+     "https://247wallst.com/investing/2026/12/16/immense-market-demand-for-advanced-silicon-says-tsmc-ceo-c-c-wei-taiwan-semiconductor-just-rose-3-as-goldman-sachs-lifts-its-target-to-700/"
+    ]
+   ],
+   "wiki": {
+    "file": "TSMC_logo_on_Taichung_factory_building.jpg",
+    "what": "대만 타이중 TSMC 공장 건물의 로고"
+   },
+   "img": "wm/tsmcgs-d69d74.jpg",
+   "photo": {
+    "by": "Briáxis F. Mendes (孟必思)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:TSMC_logo_on_Taichung_factory_building.jpg",
+    "what": "대만 타이중 TSMC 공장 건물의 로고"
+   }
+  }
+ ],
+ "quotes": [
+  [
+   "S&P500",
+   "7,305",
+   1.5,
+   "12/18"
+  ],
+  [
+   "나스닥",
+   "24,888",
+   1.92,
+   "12/18"
+  ],
+  [
+   "필라델피아 반도체",
+   "10,194.41",
+   0.14,
+   "12/18"
+  ],
+  [
+   "엔비디아",
+   "$141.22",
+   2.5,
+   "12/18"
+  ],
+  [
+   "마이크론",
+   "$806.37",
+   -6.22,
+   "12/18"
+  ],
+  [
+   "코스피",
+   "5,150.48",
+   -0.06,
+   "12/18"
+  ],
+  [
+   "삼성전자",
+   "178,100원",
+   -0.5,
+   "12/18"
+  ],
+  [
+   "SK하이닉스",
+   "1,225,000원",
+   0.08,
+   "12/18"
+  ]
+ ],
+ "quoteNote": "미국·한국 모두 12/18(금) 마감. AMD·브로드컴은 마감 기사를 못 찾아 뺐어요. 반도체지수는 로이터 장 막판 약 -0.2%, 마감 집계 +0.14%.",
+ "quoteSrc": [
+  [
+   "미국 12/18 마감",
+   [
+    [
+     "Motley Fool",
+     "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/"
+    ],
+    [
+     "Reuters(야후)",
+     "https://finance.yahoo.com/markets/stocks/articles/equities-climb-broad-rally-micron-200040019.html"
+    ],
+    [
+     "TokenPost",
+     "https://www.tokenpost.com/news/investing/78643"
+    ],
+    [
+     "vlsi.kr",
+     "https://www.vlsi.kr/ko/daily-silicon-2026-12-19-ko/"
+    ]
+   ]
+  ],
+  [
+   "한국 12/18 마감",
+   [
+    [
+     "뉴스1",
+     "https://www.news1.kr/finance/market-exr/6391830"
+    ],
+    [
+     "아주경제",
+     "https://www.ajunews.com/view/20261218170349478"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  {
+   "step": "S-030",
+   "title": "KAIST IDEC 15기 시스템반도체설계 교육",
+   "sub": "14기는 11.14 마감됨 · 공고 나오면 브리핑으로 알림",
+   "when": null,
+   "label": "공고 대기"
+  },
+  {
+   "step": "S-040",
+   "title": "KCS 2027 한국반도체학술대회 학생 참가",
+   "sub": "작년엔 12월 중순 공고, 12.19 마감",
+   "when": null,
+   "label": "공고 대기"
+  },
+  {
+   "step": "S-050",
+   "title": "제27회 대한민국 반도체설계대전",
+   "sub": "공고가 나오면 브리핑으로 바로 알려 드립니다",
+   "when": null,
+   "label": "공고 대기"
+  }
+ ],
+ "reticle": {
+  "quote": "증권가는 SK하이닉스 주가가 이익 추정치 -64% 하향까지 반영했다고 봅니다. 저는 주가보다 <mark>수출 숫자로 업황을 먼저 읽는</mark> 엔지니어가 되겠습니다.",
+  "basis": "근거: 하나증권 이재만(삼성 -70%·하이닉스 -64% 반영), 12월 1~10일 반도체 수출 +243.8%, 노무라운용 골드버그 '반도체 PER S&P 대비 3분의 2, 30년 최저', BofA '10~15% 추가 하락 가능'. 숫자는 외워 두고, 문장은 자기 말로 바꿔 쓰세요."
+ }
+}
