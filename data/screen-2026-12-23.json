@@ -1,0 +1,388 @@
+{
+ "eyebrowDate": "12월 23일 수요일",
+ "checked": "12.23 07:00",
+ "news": [
+  {
+   "id": "nvexp",
+   "tag": "NVDA",
+   "bin": 3,
+   "date": "12.23",
+   "stage": "design",
+   "issue": "수출통제법 통과에 하루 4%대 하락",
+   "title": "엔비디아, 수출통제법에 장중 -4.45%… 중국 매출 비중은 9.5%",
+   "short": "월요일 종가 $141.44, 화요일 오후 3시 -4.45%",
+   "facts": [
+    "엔비디아는 12/21(월) <b>$141.44</b>로 마감했습니다.",
+    "12/22 미국 시간 오후 3시 기준 <b>-4.45%</b>였습니다(종가 아님).",
+    "10-Q 기준 직전 분기 중국·홍콩 매출은 <b>110.5억 달러</b>로 전체 1,158.4억 달러의 약 <b>9.5%</b>입니다.",
+    "같은 시각 AMD <b>-6.80%</b>, 마벨 <b>-8.43%</b>로 엔비디아보다 더 크게 빠졌습니다."
+   ],
+   "why": "중국 비중은 한 자릿수지만 중국 시장 복귀 기대가 사라진 점이 주가에 반영됐습니다.",
+   "src": [
+    [
+     "Unusual Whales",
+     "https://unusualwhales.com/news/nvidia-falls-as-congress-sends-chip-export-controls-to-trump-2026-12-22"
+    ],
+    [
+     "StockTitan 12/22",
+     "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    ],
+    [
+     "vlsi.kr",
+     "https://www.vlsi.kr/en/why-nvidia-stock-falling-export-controls-china-en/"
+    ]
+   ],
+   "wiki": {
+    "file": "Jensen_Huang_-_Nvidia_Keynote_-_CES_2025_Las_Vegas_(1).jpg",
+    "what": "CES 2025 엔비디아 기조연설의 젠슨 황"
+   },
+   "img": "wm/nvexp-0270f9.jpg",
+   "photo": {
+    "by": "Pronoia",
+    "lic": "CC0 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_-_Nvidia_Keynote_-_CES_2025_Las_Vegas_%281%29.jpg",
+    "what": "CES 2025 엔비디아 기조연설의 젠슨 황"
+   }
+  },
+  {
+   "id": "chiplaw2",
+   "tag": "EXPORT",
+   "bin": 4,
+   "date": "12.23",
+   "stage": "trade",
+   "issue": "블랙웰 중국 수출 금지, H200도 미국 판매량 50% 상한",
+   "title": "수출통제법 하원 331대 0 통과… 트럼프 서명만 남아",
+   "short": "제프리스 \"엔비디아 내년 데이터센터 매출 최대 440억 달러 위험\"",
+   "facts": [
+    "하원이 <b>331대 0</b>으로 통과시켰고, 백악관은 서명 여부를 아직 밝히지 않았습니다.",
+    "블랙웰급 칩은 중국 수출이 <b>금지</b>되고, H200급은 중국·마카오 판매량이 미국 판매량의 <b>50%</b>를 넘지 못합니다.",
+    "MATCH법은 <b>150일</b> 안에 일본·네덜란드와 장비 통제를 맞추지 못하면 외국산 장비에도 미국 통제를 적용합니다.",
+    "제프리스는 이 법과 최근 규제로 엔비디아의 내년 데이터센터 매출 <b>최대 440억 달러</b>가 위험해질 수 있다고 봤습니다(FT 보도)."
+   ],
+   "why": "규제가 행정명령이 아니라 법이 되면 쉽게 바뀌지 않습니다. 칩 설계사뿐 아니라 장비사까지 영향을 받습니다.",
+   "src": [
+    [
+     "Investing.com 12/22",
+     "https://www.investing.com/news/stock-market-news/whats-in-the-chip-export-bill-who-stands-to-lose-and-will-trump-sign-it-5100785"
+    ],
+    [
+     "알자지라 12/21",
+     "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
+    ]
+   ],
+   "wiki": {
+    "file": "Capitol-Senate.JPG",
+    "what": "미국 의회 의사당 상원 쪽"
+   },
+   "img": "wm/chiplaw2-89e9e9.jpg",
+   "photo": {
+    "by": "Scrumshus",
+    "lic": "Public Domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Capitol-Senate.JPG",
+    "what": "미국 의회 의사당 상원 쪽"
+   }
+  },
+  {
+   "id": "kospi22",
+   "tag": "KOSPI",
+   "bin": 3,
+   "date": "12.22",
+   "stage": "macro",
+   "issue": "외국인 13거래일 연속 순매도",
+   "title": "코스피 5,173.41(-2.21%)… SK하이닉스 -5.45%, 외국인 1조 1,435억원 매도",
+   "short": "삼성전자 178,500원(-3.83%), SK하이닉스 1,179,000원",
+   "facts": [
+    "12/22 코스피는 <b>5,173.41(-2.21%)</b>로 마감했습니다.",
+    "삼성전자 <b>178,500원(-3.83%)</b>, SK하이닉스 <b>1,179,000원(-5.45%)</b>입니다.",
+    "외국인은 <b>1조 1,435억원</b>을 순매도해 <b>13거래일 연속</b> 팔았습니다.",
+    "신한투자증권 김기백은 중국 내 기존 외국 기업 공장 <b>예외 조항</b>으로 국내 대형주 영향은 제한적일 수 있지만 상승 동력이 없었다고 봤습니다."
+   ],
+   "why": "전날 수출 호조로 오른 만큼을 하루 만에 거의 반납했습니다. 미국 규제가 국내 메모리주에도 심리적으로 번진 날입니다.",
+   "src": [
+    [
+     "파이낸셜뉴스 12/22",
+     "https://www.fnnews.com/news/202612221634564611"
+    ]
+   ],
+   "wiki": {
+    "file": "Korea_exchange.JPG",
+    "what": "부산의 옛 한국거래소 건물"
+   },
+   "img": "wm/kospi22-65fb92.jpg",
+   "photo": {
+    "by": "hyolee2",
+    "lic": "CC BY-SA 3.0 / GFDL",
+    "page": "https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG",
+    "what": "부산의 옛 한국거래소 건물"
+   }
+  },
+  {
+   "id": "asml",
+   "tag": "EXPORT",
+   "bin": 3,
+   "date": "12.23",
+   "stage": "foundry",
+   "issue": "장비 통제가 동맹국 장비로 확대될 수 있음",
+   "title": "ASML \"대체 기술만 키울 수도\"… 장비주 램리서치 -6.1%·ASML -4.45%(장중)",
+   "short": "중국은 ASML 매출의 약 20%",
+   "facts": [
+    "MATCH법은 ASML의 중국 내 DUV 노광장비 판매·정비를 제한할 수 있습니다. 중국은 ASML 매출의 <b>약 20%</b>입니다.",
+    "ASML은 법안이 \"<b>대체 기술 개발을 앞당길 수 있다</b>\"고 경고했습니다.",
+    "12/22 미국 시간 오후 3시 기준 램리서치 <b>-6.10%</b>, ASML <b>-4.45%</b>였습니다(종가 아님).",
+    "반도체 ETF SMH는 같은 시각 <b>-4.96%</b>였습니다."
+   ],
+   "why": "장비 통제는 중국에 공장을 둔 삼성·하이닉스의 공정 업그레이드에도 닿을 수 있는 문제라 같이 볼 만합니다.",
+   "src": [
+    [
+     "Investing.com 12/22",
+     "https://www.investing.com/news/stock-market-news/whats-in-the-chip-export-bill-who-stands-to-lose-and-will-trump-sign-it-5100785"
+    ],
+    [
+     "StockTitan 12/22",
+     "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    ]
+   ],
+   "wiki": {
+    "file": "ASML_headquarters_Veldhoven.jpg",
+    "what": "네덜란드 펠트호번의 ASML 본사"
+   },
+   "img": "wm/asml-aeba38.jpg",
+   "photo": {
+    "by": "A ansems",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:ASML_headquarters_Veldhoven.jpg",
+    "what": "네덜란드 펠트호번의 ASML 본사"
+   }
+  },
+  {
+   "id": "export21",
+   "tag": "EXPORT",
+   "bin": 1,
+   "date": "12.21",
+   "stage": "trade",
+   "title": "12월 1~20일 반도체 수출 393억 달러 +237.3%… 전체 수출의 49.8%",
+   "short": "전체 수출 789억 달러(+83.5%) 역대 최대",
+   "facts": [
+    "관세청 잠정치로 12월 1~20일 수출은 <b>789억 달러(+83.5%)</b>입니다.",
+    "반도체 수출은 <b>393억 달러(+237.3%)</b>로 전체의 <b>49.8%</b>를 차지했습니다.",
+    "1~10일 반도체 수출 증가율(<b>243.8%</b>)과 비슷한 흐름이 이어졌습니다.",
+    "대신증권 이경민은 이 숫자가 <b>메모리 업황 정점 논란을 완화</b>하는 요인이라고 봤습니다."
+   ],
+   "why": "반도체 수출은 삼성전자·SK하이닉스 4분기 실적을 미리 보여 줍니다. 수출 절반이 반도체라는 쏠림도 함께 볼 점입니다.",
+   "src": [
+    [
+     "뉴스핌 12/21",
+     "https://www.newspim.com/news/view/20261221000148"
+    ],
+    [
+     "서울파이낸스 12/20",
+     "https://www.seoulfn.com/news/articleView.html?idxno=646287"
+    ]
+   ],
+   "wiki": {
+    "file": "Korea_busan_pusan_harbour_cargo_container_terminal.JPG",
+    "what": "부산항 컨테이너 터미널"
+   },
+   "img": "wm/export21-7a751b.jpg",
+   "photo": {
+    "by": "Martin Pueschel (Eastberliner)",
+    "lic": "CC BY-SA 3.0 / GFDL",
+    "page": "https://commons.wikimedia.org/wiki/File:Korea_busan_pusan_harbour_cargo_container_terminal.JPG",
+    "what": "부산항 컨테이너 터미널"
+   }
+  },
+  {
+   "id": "mudrop",
+   "tag": "MU",
+   "bin": 3,
+   "date": "12.20",
+   "stage": "memory",
+   "issue": "사상 최대 실적에도 -6.2%. 수출통제·규제가 수요 전망에 영향",
+   "title": "마이크론, 사상 최대 실적 다음 날 6.2% 하락… 12/18 종가 $806.37",
+   "short": "CEO \"수출통제·데이터센터 규제가 수요 전망에 영향\", 목표가는 엇갈려",
+   "facts": [
+    "12/18(금) 마이크론은 <b>$806.37(-6.22%)</b>로 마감했고, 장중엔 <b>-11.1%</b>까지 밀렸습니다.",
+    "다음 분기 전분기 대비 성장률이 이번 분기 <b>17.3%</b>에서 <b>6.9%</b>로 꺾인다는 점이 부담이었습니다.",
+    "JP모건은 목표가를 <b>$1,540→$1,075</b>, 모건스탠리는 <b>$1,080→$1,000</b>으로 내렸고, 둘 다 '비중확대'는 유지했습니다.",
+    "산제이 메로트라 CEO는 수출통제·데이터센터 규제가 <b>수요 전망에 영향</b>을 줬다고 밝혔습니다."
+   ],
+   "why": "숫자는 최고인데 주가가 빠졌다는 건 시장이 '지금'보다 '다음 분기 수요'를 본다는 뜻입니다. 국내 메모리주도 같은 시선을 받습니다.",
+   "src": [
+    [
+     "파이낸셜뉴스 12/19",
+     "https://www.fnnews.com/news/202612191726480618"
+    ],
+    [
+     "Motley Fool 12/18 마감",
+     "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/"
+    ],
+    [
+     "Reuters(야후) 12/18",
+     "https://finance.yahoo.com/markets/stocks/articles/equities-climb-broad-rally-micron-200040019.html"
+    ]
+   ],
+   "wiki": {
+    "file": "Sanjay_Mehrotra_-_Micron.png",
+    "what": "마이크론 CEO 산제이 메로트라"
+   },
+   "img": "wm/mudrop-f54ae7.jpg",
+   "photo": {
+    "by": "Micron Technology",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sanjay_Mehrotra_-_Micron.png",
+    "what": "마이크론 CEO 산제이 메로트라"
+   }
+  },
+  {
+   "id": "tsmcgs",
+   "tag": "TSMC",
+   "bin": 4,
+   "date": "12.16",
+   "stage": "foundry",
+   "title": "골드만삭스 TSMC 목표가 $660→$700… 텍사스에 226억 달러 단지",
+   "short": "웨이저자 CEO \"첨단 실리콘에 대한 엄청난 시장 수요\"",
+   "facts": [
+    "골드만삭스는 '매수'를 유지하며 목표가를 <b>$660→$700</b>로 올렸습니다.",
+    "2028년 예상 이익의 <b>11배</b>는 AI 건설 한가운데 있는 회사치고 낮은 배수라고 봤습니다.",
+    "TSMC는 텍사스 브라조스 카운티에 <b>226억 달러</b> 규모 단지를 짓습니다."
+   ],
+   "why": "TSMC가 미국 공장을 늘리면 삼성 파운드리의 미국 고객 확보 경쟁이 더 어려워집니다.",
+   "src": [
+    [
+     "24/7 Wall St. 12/16",
+     "https://247wallst.com/investing/2026/12/16/immense-market-demand-for-advanced-silicon-says-tsmc-ceo-c-c-wei-taiwan-semiconductor-just-rose-3-as-goldman-sachs-lifts-its-target-to-700/"
+    ]
+   ],
+   "wiki": {
+    "file": "TSMC_logo_on_Taichung_factory_building.jpg",
+    "what": "대만 타이중 TSMC 공장 건물의 로고"
+   },
+   "img": "wm/tsmcgs-d69d74.jpg",
+   "photo": {
+    "by": "Briáxis F. Mendes (孟必思)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:TSMC_logo_on_Taichung_factory_building.jpg",
+    "what": "대만 타이중 TSMC 공장 건물의 로고"
+   }
+  }
+ ],
+ "quotes": [
+  [
+   "S&P500",
+   "7,305",
+   1.5,
+   "12/18"
+  ],
+  [
+   "나스닥",
+   "24,888",
+   1.92,
+   "12/18"
+  ],
+  [
+   "필라델피아 반도체",
+   "10,194.41",
+   0.14,
+   "12/18"
+  ],
+  [
+   "엔비디아",
+   "$141.44",
+   0.16,
+   "12/21"
+  ],
+  [
+   "마이크론",
+   "$806.37",
+   -6.22,
+   "12/18"
+  ],
+  [
+   "코스피",
+   "5,173.41",
+   -2.21,
+   "12/22"
+  ],
+  [
+   "삼성전자",
+   "178,500원",
+   -3.83,
+   "12/22"
+  ],
+  [
+   "SK하이닉스",
+   "1,179,000원",
+   -5.45,
+   "12/22"
+  ]
+ ],
+ "quoteNote": "엔비디아는 12/21(월) 종가, 나머지 미국은 12/18(금) 종가. 12/22(화) 미국 종가 기사는 아직 못 찾음(장중 엔비디아 약 -4.5%). 한국은 12/22 마감.",
+ "quoteSrc": [
+  [
+   "미국 12/18 마감",
+   [
+    [
+     "Motley Fool",
+     "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/"
+    ],
+    [
+     "Reuters(야후)",
+     "https://finance.yahoo.com/markets/stocks/articles/equities-climb-broad-rally-micron-200040019.html"
+    ],
+    [
+     "TokenPost",
+     "https://www.tokenpost.com/news/investing/78643"
+    ],
+    [
+     "vlsi.kr",
+     "https://www.vlsi.kr/ko/daily-silicon-2026-12-19-ko/"
+    ]
+   ]
+  ],
+  [
+   "엔비디아 12/21 종가",
+   [
+    [
+     "Unusual Whales",
+     "https://unusualwhales.com/news/nvidia-falls-as-congress-sends-chip-export-controls-to-trump-2026-12-22"
+    ]
+   ]
+  ],
+  [
+   "한국 12/22 마감",
+   [
+    [
+     "파이낸셜뉴스",
+     "https://www.fnnews.com/news/202612221634564611"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  {
+   "step": "S-030",
+   "title": "KAIST IDEC 15기 시스템반도체설계 교육",
+   "sub": "14기는 11.14 마감됨 · 공고 나오면 브리핑으로 알림",
+   "when": null,
+   "label": "공고 대기"
+  },
+  {
+   "step": "S-040",
+   "title": "KCS 2027 한국반도체학술대회 학생 참가",
+   "sub": "작년엔 12월 중순 공고, 12.19 마감",
+   "when": null,
+   "label": "공고 대기"
+  },
+  {
+   "step": "S-050",
+   "title": "제27회 대한민국 반도체설계대전",
+   "sub": "공고가 나오면 브리핑으로 바로 알려 드립니다",
+   "when": null,
+   "label": "공고 대기"
+  }
+ ],
+ "reticle": {
+  "quote": "미국 수출통제법이 331대 0으로 통과되자 장비주가 칩 회사보다 더 크게 흔들렸습니다. 저는 <mark>공정 장비와 소재의 대체 가능성</mark>까지 보는 엔지니어가 되겠습니다.",
+  "basis": "근거: 하원 331-0, 블랙웰 중국 금지·H200 50% 상한, MATCH법 150일 장비 통제, ASML 중국 매출 약 20%·'대체 기술 앞당길 수도', 12/22 장중 램리서치 -6.1%·엔비디아 -4.45%, 제프리스 최대 440억 달러 위험. 숫자는 외워 두고, 문장은 자기 말로 바꿔 쓰세요."
+ }
+}
