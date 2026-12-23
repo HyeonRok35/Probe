@@ -1,1 +1,5 @@
-사이트 wafer-pet.js = v3 (12/14): v3/make_sprites.py(33프레임) + v3/wafer-pet.src.js 로 빌드.
+웨이퍼 캐릭터 (Probe 07:41)
+- 지금 쓰는 것: v5/ — 처음 버전의 모습(16칸 도트, 48px)을 그대로 두고 사이 그림만 촘촘히 채운 버전(38동작)
+  rig.py(그리기) + build.py(동작) + wafer-pet.src.js(움직임) → python3 build.py → wafer-pet.js
+- v4/: 48칸으로 새로 그린 버전. 사용자가 처음 모습을 원해서 쓰지 않음.
+- v3/: 처음 사이트에 올라간 버전.
