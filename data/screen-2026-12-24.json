@@ -1,0 +1,419 @@
+{
+ "eyebrowDate": "12월 24일 목요일",
+ "checked": "12.24 07:04",
+ "news": [
+  {
+   "id": "nvreb",
+   "tag": "NVDA",
+   "bin": 1,
+   "date": "12.24",
+   "stage": "design",
+   "title": "엔비디아 +4.36%, $140.81 반등… 반도체지수 +1.75%",
+   "short": "마이크론 -0.37%, AMD +2.52%·브로드컴 +2.75%",
+   "facts": [
+    "12/23(수) 엔비디아는 <b>$140.81(+4.36%)</b>로 마감해 전날 하락분(-4.60%)을 대부분 되찾았습니다.",
+    "필라델피아 반도체지수는 <b>9,831.27(+1.75%)</b>로 3거래일 만에 올랐습니다.",
+    "AMD <b>+2.52%</b>, 브로드컴 <b>+2.75%</b>, 마이크론은 <b>$771.03(-0.37%)</b>로 넷 중 유일하게 내렸습니다.",
+    "트럼프 대통령이 수출통제법에 부정적인 입장을 밝히면서 저가 매수가 들어왔습니다."
+   ],
+   "why": "법안 내용이 바뀐 게 아니라 거부권 기대로 오른 반등입니다. 서명 여부에 따라 다시 흔들릴 수 있습니다.",
+   "src": [
+    [
+     "파이낸셜뉴스 12/24",
+     "https://www.fnnews.com/news/202612240623455105"
+    ],
+    [
+     "서울신문 12/24",
+     "https://www.seoul.co.kr/news/economy/securities/2026/12/24/20261224500009"
+    ],
+    [
+     "뉴시안 12/24",
+     "https://www.newsian.co.kr/news/articleView.html?idxno=103782"
+    ]
+   ],
+   "wiki": {
+    "file": "Nvidia_CEO_Jensen_Huang_gestikuliert.jpg",
+    "what": "손짓하며 말하는 엔비디아 CEO 젠슨 황"
+   },
+   "img": "wm/nvreb-c75b0a.jpg",
+   "photo": {
+    "by": "Maurizio Pesce",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nvidia_CEO_Jensen_Huang_gestikuliert.jpg",
+    "what": "손짓하며 말하는 엔비디아 CEO 젠슨 황"
+   },
+   "focus": "50% 12%"
+  },
+  {
+   "id": "truce",
+   "tag": "EXPORT",
+   "bin": 3,
+   "date": "12.24",
+   "stage": "trade",
+   "issue": "수출통제법이 서명되면 중국이 희토류로 맞설 수 있음",
+   "title": "미·중 무역 휴전, 2027년 7월 10일까지 6개월 연장",
+   "short": "트럼프 \"수출통제법은 대규모 무역전쟁 부를 것\"",
+   "facts": [
+    "베선트 재무장관과 그리어 무역대표가 1월 10일 끝날 예정이던 휴전을 <b>7월 10일</b>까지 늘린다고 공동 발표했습니다.",
+    "중국의 희토류 수출통제 유예와 미국의 완화된 칩 수출 규정이 그대로 이어집니다.",
+    "하원을 <b>331대 0</b>으로 통과한 수출통제법은 아직 서명 전입니다. 트럼프는 이 법이 \"<b>대규모 무역전쟁</b>\"을 부를 것이라고 말했지만 거부하겠다고는 하지 않았습니다.",
+    "로이터는 법이 시행되면 중국이 <b>희토류 수출 금지</b>까지 검토한다고 전했습니다."
+   ],
+   "why": "휴전 연장으로 당장의 충돌은 미뤄졌습니다. 이제 남은 변수는 수출통제법 서명 여부 하나로 좁혀졌습니다.",
+   "src": [
+    [
+     "Axios 12/23",
+     "https://www.axios.com/2026/12/23/china-trade-truce-chips"
+    ],
+    [
+     "Chip Dispatch 12/23",
+     "https://chipdispatch.com/articles/six-month-us-china-truce-extension-runs-through"
+    ],
+    [
+     "StockTitan 12/23",
+     "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+    ],
+    [
+     "StockAnalysis 12/23",
+     "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
+    ]
+   ],
+   "wiki": {
+    "file": "Scott_Bessent_meets_He_Lifeng_in_Geneva_(2025).jpg",
+    "what": "2025년 제네바에서 만난 베선트 재무장관과 허리펑 부총리"
+   },
+   "img": "wm/truce-114ff5.jpg",
+   "photo": {
+    "by": "US Department of Treasury",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Scott_Bessent_meets_He_Lifeng_in_Geneva_%282025%29.jpg",
+    "what": "2025년 제네바에서 만난 베선트 재무장관과 허리펑 부총리"
+   },
+   "focus": "50% 12%"
+  },
+  {
+   "id": "samhbm",
+   "tag": "SAMSUNG",
+   "bin": 2,
+   "date": "12.23",
+   "stage": "memory",
+   "title": "삼성, 내년 HBM 출하 1위 탈환 전망… 삼성 40%·하이닉스 37%",
+   "short": "HBM4E는 2027년 상반기 양산",
+   "facts": [
+    "카운터포인트리서치는 내년 HBM 출하 점유율을 삼성전자 <b>40%</b>, SK하이닉스 <b>37%</b>로 봤습니다.",
+    "삼성전자는 올해 SK하이닉스에 <b>15%포인트</b> 뒤져 있습니다.",
+    "7세대 <b>HBM4E</b>는 2027년 상반기에 양산합니다.",
+    "반도체(DS) 부문은 12/23 글로벌 전략회의에서 내년 사업 전략을 논의했습니다."
+   ],
+   "why": "전망이 맞으면 HBM 순위가 1년 만에 뒤집힙니다. 다만 출하량 기준 전망치이고 아직 실적이 아닙니다.",
+   "src": [
+    [
+     "세계일보 12/23",
+     "https://www.segye.com/newsView/20261223516000"
+    ]
+   ],
+   "wiki": {
+    "file": "NVIDIA_H100_(极客湾Geekerwan)_011.png",
+    "what": "HBM이 함께 들어가는 엔비디아 H100 AI 가속기"
+   },
+   "img": "wm/samhbm-d41efe.jpg",
+   "photo": {
+    "by": "极客湾Geekerwan",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_011.png",
+    "what": "HBM이 함께 들어가는 엔비디아 H100 AI 가속기"
+   }
+  },
+  {
+   "id": "equip",
+   "tag": "WAFER",
+   "bin": 4,
+   "date": "12.22",
+   "stage": "foundry",
+   "title": "삼성·SK, 12월 장비 3,623억 원 발주… 평택·용인 증설 속도",
+   "short": "용인 첫 팹 클린룸은 내년 2월 개방 전망",
+   "facts": [
+    "12월 공시된 장비 계약은 14건, <b>3,623억 원</b>입니다. 삼성전자 <b>1,909억 원</b>, SK하이닉스 <b>1,714억 원</b>입니다.",
+    "SK하이닉스 용인 첫 팹(Y1)은 <b>2027년 2월</b>부터 클린룸을 열고 장비를 들일 전망입니다.",
+    "두 회사 D램 생산능력은 올해 말 월 133만 장에서 내년 말 <b>월 151만 5,000장</b>으로 약 13.9% 늘 전망입니다.",
+    "새 팹의 실질적인 공급 확대는 빨라야 <b>2028년</b>이라는 분석도 있습니다."
+   ],
+   "why": "발주는 장비사 실적에 먼저 잡히고 메모리 공급은 1~2년 뒤에 늡니다. 이 시간 차이를 알면 업황 기사를 읽기 쉽습니다.",
+   "src": [
+    [
+     "파이낸셜뉴스 12/22",
+     "https://www.fnnews.com/news/202612220700461201"
+    ]
+   ],
+   "wiki": {
+    "file": "A_semiconductor_wafer_being_removed_from_processing_equipment.jpg",
+    "what": "공정 장비에서 꺼내는 반도체 웨이퍼"
+   },
+   "img": "wm/equip-b8bde2.jpg",
+   "photo": {
+    "by": "YouTube — Purdue Engineering",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_semiconductor_wafer_being_removed_from_processing_equipment.jpg",
+    "what": "공정 장비에서 꺼내는 반도체 웨이퍼"
+   }
+  },
+  {
+   "id": "pce11",
+   "tag": "FED",
+   "bin": 3,
+   "date": "12.24",
+   "stage": "macro",
+   "issue": "물가가 높아 금리 부담이 남음",
+   "title": "미국 11월 근원 PCE 3.4%, 3년 만의 최고",
+   "short": "S&P500은 7,378.44(+0.82%)로 상승 마감",
+   "facts": [
+    "11월 PCE 물가는 1년 전보다 <b>3.8%</b> 올라 예상(3.7%)을 웃돌았습니다.",
+    "식품·에너지를 뺀 근원 PCE는 10월 3.3%에서 <b>3.4%</b>로 올랐습니다.",
+    "3분기 GDP 성장률 확정치는 연 <b>4.3%</b>입니다.",
+    "이토로의 브렛 켄웰은 이 지표로는 <b>1월 금리 동결</b> 전망을 뒷받침하기 어렵다고 봤습니다."
+   ],
+   "why": "금리가 높으면 먼 미래 이익을 보고 사는 기술주의 가치가 낮아집니다. AI 투자금을 빌리는 비용도 커집니다.",
+   "src": [
+    [
+     "블록미디어 12/24",
+     "https://www.blockmedia.co.kr/archives/1183130"
+    ],
+    [
+     "뉴시안 12/24",
+     "https://www.newsian.co.kr/news/articleView.html?idxno=103782"
+    ]
+   ],
+   "wiki": {
+    "file": "Shopping_Carts_in_a_Grocery_Store.jpg",
+    "what": "식료품점의 쇼핑 카트"
+   },
+   "img": "wm/pce11-9df127.jpg",
+   "photo": {
+    "by": "Visitor7",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shopping_Carts_in_a_Grocery_Store.jpg",
+    "what": "식료품점의 쇼핑 카트"
+   }
+  },
+  {
+   "id": "kospi23",
+   "tag": "KOSPI",
+   "bin": 1,
+   "date": "12.23",
+   "stage": "macro",
+   "title": "코스피 5,223.44(+0.97%) 반등… 삼성전자 +1.06%, SK하이닉스 -0.42%",
+   "short": "외국인, 13거래일 연속 매도를 끝내고 순매수 전환",
+   "facts": [
+    "12/23 코스피는 <b>5,223.44(+0.97%)</b>로 5,200선을 되찾았습니다.",
+    "삼성전자 <b>180,800원(+1.06%)</b>, SK하이닉스 <b>1,177,000원(-0.42%)</b>으로 엇갈렸습니다.",
+    "외국인은 <b>13거래일 연속</b> 순매도를 끝내고 순매수로 돌아섰습니다.",
+    "장 초반 2% 넘게 올랐지만 미국 수출규제 불확실성에 상승 폭이 줄었고, 원전·방산·희토류주가 강했습니다."
+   ],
+   "why": "지수는 올랐는데 반도체 두 회사는 엇갈렸습니다. 반등을 이끈 건 반도체가 아니라 원전·방산이었다는 점을 구분해서 봐야 합니다.",
+   "src": [
+    [
+     "뉴스핌 12/23",
+     "https://www.newspim.com/news/view/20261223001054"
+    ],
+    [
+     "파이낸셜뉴스 12/23",
+     "https://www.fnnews.com/news/202612231558336065"
+    ]
+   ],
+   "wiki": {
+    "file": "Korea_exchange.JPG",
+    "what": "부산의 옛 한국거래소 건물"
+   },
+   "img": "wm/kospi23-65fb92.jpg",
+   "photo": {
+    "by": "hyolee2",
+    "lic": "CC BY-SA 3.0 / GFDL",
+    "page": "https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG",
+    "what": "부산의 옛 한국거래소 건물"
+   }
+  },
+  {
+   "id": "export21",
+   "tag": "EXPORT",
+   "bin": 3,
+   "date": "12.21",
+   "stage": "trade",
+   "title": "12월 1~20일 반도체 수출 393억 달러 +237.3%… 전체 수출의 49.8%",
+   "short": "전체 수출 789억 달러(+83.5%) 역대 최대",
+   "facts": [
+    "관세청 잠정치로 12월 1~20일 수출은 <b>789억 달러(+83.5%)</b>입니다.",
+    "반도체 수출은 <b>393억 달러(+237.3%)</b>로 전체의 <b>49.8%</b>를 차지했습니다.",
+    "1~10일 반도체 수출 증가율(<b>243.8%</b>)과 비슷한 흐름이 이어졌습니다.",
+    "대신증권 이경민은 이 숫자가 <b>메모리 업황 정점 논란을 완화</b>하는 요인이라고 봤습니다."
+   ],
+   "why": "반도체 수출은 삼성전자·SK하이닉스 4분기 실적을 미리 보여 줍니다. 수출 절반이 반도체라는 쏠림도 함께 볼 점입니다.",
+   "src": [
+    [
+     "뉴스핌 12/21",
+     "https://www.newspim.com/news/view/20261221000148"
+    ],
+    [
+     "서울파이낸스 12/20",
+     "https://www.seoulfn.com/news/articleView.html?idxno=646287"
+    ]
+   ],
+   "wiki": {
+    "file": "Korea_busan_pusan_harbour_cargo_container_terminal.JPG",
+    "what": "부산항 컨테이너 터미널"
+   },
+   "img": "wm/export21-7a751b.jpg",
+   "photo": {
+    "by": "Martin Pueschel (Eastberliner)",
+    "lic": "CC BY-SA 3.0 / GFDL",
+    "page": "https://commons.wikimedia.org/wiki/File:Korea_busan_pusan_harbour_cargo_container_terminal.JPG",
+    "what": "부산항 컨테이너 터미널"
+   }
+  }
+ ],
+ "quotes": [
+  [
+   "S&P500",
+   "7,378.44",
+   0.82,
+   "12/23"
+  ],
+  [
+   "나스닥",
+   "25,028.96",
+   1.14,
+   "12/23"
+  ],
+  [
+   "필라델피아 반도체",
+   "9,831.27",
+   1.75,
+   "12/23"
+  ],
+  [
+   "엔비디아",
+   "$140.81",
+   4.36,
+   "12/23"
+  ],
+  [
+   "마이크론",
+   "$771.03",
+   -0.37,
+   "12/23"
+  ],
+  [
+   "AMD",
+   "$487.62",
+   2.52,
+   "12/23"
+  ],
+  [
+   "브로드컴",
+   "$399.65",
+   2.75,
+   "12/23"
+  ],
+  [
+   "코스피",
+   "5,223.44",
+   0.97,
+   "12/23"
+  ],
+  [
+   "삼성전자",
+   "180,800원",
+   1.06,
+   "12/23"
+  ],
+  [
+   "SK하이닉스",
+   "1,177,000원",
+   -0.42,
+   "12/23"
+  ]
+ ],
+ "quoteNote": "미국은 12/23(수) 종가, 한국은 12/23(수) 종가.",
+ "quoteSrc": [
+  [
+   "미국 12/23 마감",
+   [
+    [
+     "파이낸셜뉴스",
+     "https://www.fnnews.com/news/202612240623455105"
+    ],
+    [
+     "서울신문",
+     "https://www.seoul.co.kr/news/economy/securities/2026/12/24/20261224500009"
+    ]
+   ]
+  ],
+  [
+   "한국 12/23 마감",
+   [
+    [
+     "뉴스핌",
+     "https://www.newspim.com/news/view/20261223001054"
+    ],
+    [
+     "파이낸셜뉴스",
+     "https://www.fnnews.com/news/202612231558336065"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  {
+   "step": "S-020",
+   "title": "딥엑스 NPU 피지컬 AI 경진대회 2027",
+   "sub": "신청 12/28~1/8 · 학부생 가능 · 접수가 열리면 링크를 알려 드립니다",
+   "when": "2027-01-08T23:59",
+   "label": "1/8 신청 마감"
+  },
+  {
+   "step": "S-030",
+   "title": "KAIST IDEC 15기 시스템반도체설계 교육",
+   "sub": "14기는 11.14 마감됨 · 공고 나오면 브리핑으로 알림",
+   "when": null,
+   "label": "공고 대기"
+  },
+  {
+   "step": "S-040",
+   "title": "KCS 2027 한국반도체학술대회 학생 참가",
+   "sub": "12/19까지 공고 없음 · 나오면 브리핑으로 알림",
+   "when": null,
+   "label": "공고 대기"
+  },
+  {
+   "step": "S-050",
+   "title": "제27회 대한민국 반도체설계대전",
+   "sub": "공고가 나오면 브리핑으로 바로 알려 드립니다",
+   "when": null,
+   "label": "공고 대기"
+  }
+ ],
+ "reticle": {
+  "quote": "미·중 휴전은 7월까지 늘었지만 수출통제법은 서명만 남았습니다. 저는 <mark>규제가 바뀌어도 수율로 경쟁력을 지키는</mark> 공정 엔지니어가 되겠습니다.",
+  "basis": "근거: 휴전 2027년 7월 10일까지 연장, 수출통제법 하원 331-0·서명 전, 12/23 종가 엔비디아 +4.36%·반도체지수 +1.75%, 삼성·SK 12월 장비 발주 3,623억 원, 2027년 HBM 출하 전망 삼성 40%·하이닉스 37%. 숫자는 외워 두고, 문장은 자기 말로 바꿔 쓰세요."
+ },
+ "export": {
+  "asOf": "2026-12-21",
+  "period": "12월 1~20일",
+  "unit": "억 달러",
+  "now": {
+   "label": "2026.12",
+   "value": 393
+  },
+  "prev": {
+   "label": "2025.12",
+   "value": 116.5,
+   "est": true
+  },
+  "text": "1년 전 같은 기간보다 237.3% 늘었습니다. 관세청이 발표한 잠정치이고, 작년 값은 증가율로 거꾸로 계산한 추정치입니다. 같은 기간 전체 수출 789억 달러 가운데 49.8%가 반도체였습니다.",
+  "src": [
+   [
+    "뉴스핌 12/21",
+    "https://www.newspim.com/news/view/20261221000148"
+   ]
+  ]
+ }
+}
