@@ -794,6 +794,19 @@ footer a { color: var(--fg-2); }
   .readout .coord b { display: inline; font-size: 16px; }
   .bar-row, .scale { grid-template-columns: 56px minmax(0, 1fr); }
 }
+/* ── 버튼 효과: 커서를 따라오는 빛 + 누른 자리에서 퍼지는 물결 + 말랑한 눌림. 자석은 아래 두 알약 버튼만 ── */
+@property --bx { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@property --by { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@property --bg-a { syntax: "<percentage>"; inherits: false; initial-value: 0%; }
+@property --rp-x { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@property --rp-y { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@property --rp-r { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@property --rp-a { syntax: "<percentage>"; inherits: false; initial-value: 0%; }
+button.bfx, a.bfx { background-image:
+  radial-gradient(circle at var(--rp-x) var(--rp-y), color-mix(in srgb, currentColor var(--rp-a), transparent) 0, color-mix(in srgb, currentColor var(--rp-a), transparent) var(--rp-r), transparent calc(var(--rp-r) + 1.5px)),
+  radial-gradient(90px circle at var(--bx) var(--by), color-mix(in srgb, currentColor var(--bg-a), transparent), transparent); }
+.chat-fab, .nw-pill { will-change: translate; }
+.mg-in { display: inline-flex; align-items: center; gap: inherit; pointer-events: none; }
 @media (prefers-reduced-motion: reduce) {
   .ticker-view { overflow-x: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -836,6 +849,7 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
 @media (max-width: 520px) { .inchip { inset: 0 0 auto; height: min(540px, 74vh); background: var(--panel); } .inchip .fw-bar span { font-size: 10px; } }
 
 /* 음성 브리핑 */
+.fresh { margin: 6px 0 0; font: 500 12px/1.6 var(--font-mono); color: var(--fg-2); } .fresh b { color: var(--bin4); font-weight: 700; } .fresh.old b { color: var(--hot); }
 .voice-btn { margin-top: 16px; display: inline-flex; align-items: center; gap: 10px; padding: 11px 16px; border-radius: 10px; border: 1px solid var(--amber); background: color-mix(in srgb, var(--amber) 12%, transparent); color: var(--fg); font: 700 14px var(--font-body); cursor: pointer; }
 .voice-btn[hidden], .voice[hidden] { display: none; }
 .voice-btn:hover { background: color-mix(in srgb, var(--amber) 22%, transparent); }
@@ -863,7 +877,7 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
     <div class="status" aria-live="off">
       <span><span class="dot"></span>KST <em id="clock">--:--:--</em></span>
       <span class="hide-sm">다음 브리핑 <em id="nextRun">--:--:--</em></span>
-      <span class="hide-sm">확인 시각 <em>12.23 07:00</em></span>
+      <span class="hide-sm" id="checkedAt">확인 시각 <em>12.23 22:55</em></span>
       <a class="mk-link" id="mkLink" href="#market"><b>MARKET</b><span>반도체 주가 차트</span><svg viewBox="0 0 30 16" aria-hidden="true"><path d="M1 13 L7 9 L12 11 L18 4 L23 7 L29 2"/></svg></a>
     </div>
   </div>
@@ -892,6 +906,7 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
     <div class="wrap">
       <div>
         <div class="eyebrow">Morning Probe · 12월 23일 수요일 판</div>
+        <p class="fresh" id="fresh"></p>
         <h1>오늘 웨이퍼에서 <span class="num">7</span>개 다이가<br>검사를 통과했습니다</h1>
         <p class="lede">반도체 웨이퍼가 출하 전에 프로브 검사를 거치듯, 이 에이전트는 매일 아침 뉴스를 한 장씩 찍어 봅니다. 원문 기사를 직접 열어 숫자를 대조하고, 이미 보낸 소식은 걸러 내고, 남은 것만 다이 하나에 하나씩 올립니다. <span id="ledeHint">빛나는 다이를 누르면 칩 속으로 들어가 기사를 읽을 수 있습니다.</span></p>
         <div class="yield" aria-label="오늘 검사 결과 요약">
@@ -986,7 +1001,7 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
         <span class="fid a"></span><span class="fid b"></span><span class="fid c"></span><span class="fid d"></span>
         <div class="tag">Reticle · 오늘의 면접 한 줄</div>
         <blockquote id="quote">미국 수출통제법이 331대 0으로 통과되자 장비주가 칩 회사보다 더 크게 흔들렸습니다. 저는 <mark>공정 장비와 소재의 대체 가능성</mark>까지 보는 엔지니어가 되겠습니다.</blockquote>
-        <div class="basis">근거: 하원 331-0, 블랙웰 중국 금지·H200 50% 상한, MATCH법 150일 장비 통제, ASML 중국 매출 약 20%·'대체 기술 앞당길 수도', 12/22 장중 램리서치 -6.1%·엔비디아 -4.45%, 제프리스 최대 440억 달러 위험. 숫자는 외워 두고, 문장은 자기 말로 바꿔 쓰세요.</div>
+        <div class="basis">근거: 하원 331-0, 블랙웰 중국 금지·H200 50% 상한, MATCH법 150일 장비 통제, ASML 중국 매출 약 20%·'대체 기술 앞당길 수도', 12/22 종가 램리서치 -5.78%·엔비디아 -4.60%, 제프리스 최대 440억 달러 위험. 숫자는 외워 두고, 문장은 자기 말로 바꿔 쓰세요.</div>
         <button class="copy-btn" id="copyBtn" type="button">문장 복사</button>
       </div>
     </div>
@@ -1058,7 +1073,7 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
         </section>
         <div class="desk-f">시가·고가·저가·거래량 없이 종가만 쓰므로 변동폭은 종가 간 차이로 대신합니다. 점선 구간이 있는 종목은 확인된 종가만으로 계산합니다. 공부용 계산이며 투자 조언이 아닙니다. 반자동 주문의 신호는 20일선·RSI 규칙일 뿐이고, 주문은 [주문 확인]을 직접 눌러야만 나갑니다. 한도(총 시드·종목당·1회)는 집 PC의 toss-trade 프로그램이 다시 검사합니다.</div>
       </div>
-      <div class="mk-note">출처: 토스증권이 연결되면 모든 시세·봉·환율은 토스증권 Open API(집 PC의 toss-quotes)에서 받아요. 연결이 안 됐을 때 보이는 저장값 중 9/28~11/6(엔비디아 11/9) 일별 종가는 stockanalysis.com 종목별 과거 시세, 미국 11/11 종가는 서울신문 11/12 마감 기사, 삼성전자·SK하이닉스 11/11~11/12 종가는 한국경제 마켓·국제뉴스. 점선은 그 사이 일별 데이터를 확인하지 못한 구간이라 실제 움직임과 다를 수 있습니다. 실적 근거(11/18): <a href="https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm" target="_blank" rel="noopener">AMD 공시</a> · <a href="https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000076/avgo-08022026x8kxex99.htm" target="_blank" rel="noopener">Broadcom 공시</a> · <a href="https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000726/a3q26e_withguidancexfinal.htm" target="_blank" rel="noopener">TSMC 공시</a> · <a href="https://www.sec.gov/Archives/edgar/data/0002023554/000162828026068243/sndk-20261029.htm" target="_blank" rel="noopener">Sandisk 분할 공시</a> · <a href="https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026" target="_blank" rel="noopener">Applied Materials</a> · <a href="https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition" target="_blank" rel="noopener">엔비디아 CEO 교체</a> · <a href="https://finviz.com/news/405807/lam-research-corporation-reports-financial-results-for-the-quarter-ended-september-27-2026" target="_blank" rel="noopener">Lam Research</a> · <a href="https://finviz.com/news/405783/ti-reports-third-quarter-2026-financial-results-and-shareholder-returns" target="_blank" rel="noopener">TI</a> · <a href="https://iconnect007.com/article/152197/kla-reports-q1-fy2027-revenue-of-414-billion-exceeding-guidance/152194/pcb" target="_blank" rel="noopener">KLA</a> · <a href="https://www.stocktitan.net/articles/arm-earnings-q2-fiscal-2027-revenue-up-27-percent-license-revenue-jumps" target="_blank" rel="noopener">Arm</a> · <a href="https://capital.com/en-int/analysis/nvidia-results-preview-what-to-expect-from-q3-after-the-ai-sell-off" target="_blank" rel="noopener">엔비디아 프리뷰(Capital.com)</a> · <a href="https://www.oanda.com/uk-en/skills-and-insights/education/trading-asset-classes/shares/nvidia-q3-earnings-preview-nov-2026/" target="_blank" rel="noopener">엔비디아 프리뷰(OANDA)</a> · <a href="https://www.blocksandfiles.com/flash/2026/10/01/memory-gold-rush-bonanza-makes-billions-for-micron/5300445" target="_blank" rel="noopener">마이크론(Blocks & Files)</a> · <a href="https://americanbazaaronline.com/2026/10/30/intel-shares-plunge-23-after-weak-forecast-as-chip-supply-shortages-threaten-growth/" target="_blank" rel="noopener">인텔(American Bazaar)</a> · <a href="https://www.fool.com/investing/2026/10/30/why-sandisk-stock-plunged-today/" target="_blank" rel="noopener">샌디스크(Motley Fool)</a> · <a href="https://www.heygotrade.com/en/news/marvell-mrvl-stock-news-november-3-2026/" target="_blank" rel="noopener">마벨(Gotrade)</a> · <a href="https://pulse2.com/asml-reports-record-e11-7-billion-in-q3-sales-as-ai-demand-drives-capacity-expansion/" target="_blank" rel="noopener">ASML(Pulse 2.0)</a> · <a href="https://thenextweb.com/news/tsmc-q3-2026-record-profit-prudent-2027" target="_blank" rel="noopener">TSMC 2027(TNW)</a> · <a href="https://www.thewealthadvisor.com/article/qualcomm-micron-and-arm-lead-another-chip-selloff-ai-trade-loses-its-shine" target="_blank" rel="noopener">퀄컴(The Wealth Advisor)</a>. 회사 숫자 19개는 제미나이가 원문과 대조(모두 일치), 차트 숫자는 11/17 토스 일봉으로 계산. 투자 조언이 아닙니다.</div>
+      <div class="mk-note">출처: 토스증권이 연결되면 모든 시세·봉·환율은 토스증권 Open API(집 PC의 toss-quotes)에서 받아요. 연결이 안 됐을 때 보이는 저장값 중 9/28~11/6(엔비디아 11/9) 일별 종가는 stockanalysis.com 종목별 과거 시세, 미국 11/11 종가는 서울신문 11/12 마감 기사, 삼성전자·SK하이닉스 11/11~11/12 종가는 한국경제 마켓·국제뉴스. 점선은 그 사이 일별 데이터를 확인하지 못한 구간이라 실제 움직임과 다를 수 있습니다. 실적 근거(12/23 추가): <a href="https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027" target="_blank" rel="noopener">엔비디아 3분기</a> · <a href="https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm" target="_blank" rel="noopener">브로드컴 4분기</a> · <a href="https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm" target="_blank" rel="noopener">마이크론 1분기</a> · <a href="https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction" target="_blank" rel="noopener">마벨 3분기</a>. 실적 근거(11/18): <a href="https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm" target="_blank" rel="noopener">AMD 공시</a> · <a href="https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000076/avgo-08022026x8kxex99.htm" target="_blank" rel="noopener">Broadcom 공시</a> · <a href="https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000726/a3q26e_withguidancexfinal.htm" target="_blank" rel="noopener">TSMC 공시</a> · <a href="https://www.sec.gov/Archives/edgar/data/0002023554/000162828026068243/sndk-20261029.htm" target="_blank" rel="noopener">Sandisk 분할 공시</a> · <a href="https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026" target="_blank" rel="noopener">Applied Materials</a> · <a href="https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition" target="_blank" rel="noopener">엔비디아 CEO 교체</a> · <a href="https://finviz.com/news/405807/lam-research-corporation-reports-financial-results-for-the-quarter-ended-september-27-2026" target="_blank" rel="noopener">Lam Research</a> · <a href="https://finviz.com/news/405783/ti-reports-third-quarter-2026-financial-results-and-shareholder-returns" target="_blank" rel="noopener">TI</a> · <a href="https://iconnect007.com/article/152197/kla-reports-q1-fy2027-revenue-of-414-billion-exceeding-guidance/152194/pcb" target="_blank" rel="noopener">KLA</a> · <a href="https://www.stocktitan.net/articles/arm-earnings-q2-fiscal-2027-revenue-up-27-percent-license-revenue-jumps" target="_blank" rel="noopener">Arm</a> · <a href="https://capital.com/en-int/analysis/nvidia-results-preview-what-to-expect-from-q3-after-the-ai-sell-off" target="_blank" rel="noopener">엔비디아 프리뷰(Capital.com)</a> · <a href="https://www.oanda.com/uk-en/skills-and-insights/education/trading-asset-classes/shares/nvidia-q3-earnings-preview-nov-2026/" target="_blank" rel="noopener">엔비디아 프리뷰(OANDA)</a> · <a href="https://www.blocksandfiles.com/flash/2026/10/01/memory-gold-rush-bonanza-makes-billions-for-micron/5300445" target="_blank" rel="noopener">마이크론(Blocks & Files)</a> · <a href="https://americanbazaaronline.com/2026/10/30/intel-shares-plunge-23-after-weak-forecast-as-chip-supply-shortages-threaten-growth/" target="_blank" rel="noopener">인텔(American Bazaar)</a> · <a href="https://www.fool.com/investing/2026/10/30/why-sandisk-stock-plunged-today/" target="_blank" rel="noopener">샌디스크(Motley Fool)</a> · <a href="https://www.heygotrade.com/en/news/marvell-mrvl-stock-news-november-3-2026/" target="_blank" rel="noopener">마벨(Gotrade)</a> · <a href="https://pulse2.com/asml-reports-record-e11-7-billion-in-q3-sales-as-ai-demand-drives-capacity-expansion/" target="_blank" rel="noopener">ASML(Pulse 2.0)</a> · <a href="https://thenextweb.com/news/tsmc-q3-2026-record-profit-prudent-2027" target="_blank" rel="noopener">TSMC 2027(TNW)</a> · <a href="https://www.thewealthadvisor.com/article/qualcomm-micron-and-arm-lead-another-chip-selloff-ai-trade-loses-its-shine" target="_blank" rel="noopener">퀄컴(The Wealth Advisor)</a>. 회사 숫자 19개는 제미나이가 원문과 대조(모두 일치), 차트 숫자는 11/17 토스 일봉으로 계산. 투자 조언이 아닙니다.</div>
     </div>
   </div>
   <nav class="mk-nav" id="mkNav" aria-label="마켓 구역 이동">
@@ -1097,9 +1112,8 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
       <div><h4>뉴스</h4><ol id="srcNews"></ol></div>
       <div><h4>뉴스 사진</h4><p style="margin:0 0 6px">뉴스 사진은 Claude가 매일 소식마다 위키미디어 공용(자유 이용 사진)에서 골라 Gemini가 내용·라이선스를 검사한 실제 사진이에요. 'AI 이미지' 표시가 붙은 것만 Gemini로 만든 그림이에요.</p></div><div><h4>사진 (위키미디어 공용 · Gemini 검사 통과 · 페이지에 저장)</h4><ol id="srcPhotos"></ol></div>
       <div><h4>시장 종가 (전광판)</h4><ol>
-        <li>미국 12/18 마감: <a href="https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/" target="_blank" rel="noopener">Motley Fool</a>, <a href="https://finance.yahoo.com/markets/stocks/articles/equities-climb-broad-rally-micron-200040019.html" target="_blank" rel="noopener">Reuters(야후)</a>, <a href="https://www.tokenpost.com/news/investing/78643" target="_blank" rel="noopener">TokenPost</a>, <a href="https://www.vlsi.kr/ko/daily-silicon-2026-12-19-ko/" target="_blank" rel="noopener">vlsi.kr</a></li>
-        <li>엔비디아 12/21 종가: <a href="https://unusualwhales.com/news/nvidia-falls-as-congress-sends-chip-export-controls-to-trump-2026-12-22" target="_blank" rel="noopener">Unusual Whales</a></li>
-        <li>한국 12/22 마감: <a href="https://www.fnnews.com/news/202612221634564611" target="_blank" rel="noopener">파이낸셜뉴스</a></li>
+        <li>미국 12/22 마감: <a href="https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/" target="_blank" rel="noopener">Motley Fool</a>, <a href="https://ceoeconomy.com/article/nyse-market-close-2026-12-22" target="_blank" rel="noopener">CEO Economy</a>, <a href="https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026" target="_blank" rel="noopener">StockTitan</a>, <a href="https://chipdispatch.com/articles/773-92-micron-trades-10-below-results-day-as-export-bill-waits" target="_blank" rel="noopener">Chip Dispatch(마이크론)</a></li>
+        <li>한국 12/23 마감: <a href="https://www.newspim.com/news/view/20261223001054" target="_blank" rel="noopener">뉴스핌</a>, <a href="https://www.fnnews.com/news/202612231558336065" target="_blank" rel="noopener">파이낸셜뉴스</a></li>
       </ol>
       <h4>수출 차트</h4><ol><li>12월 1~20일 수출: <a href="https://www.newspim.com/news/view/20261221000148" target="_blank" rel="noopener">뉴스핌 12/21</a></li></ol>
       <h4>일정</h4><ol><li>아침 브리핑이 공고문에서 확인해 기록한 내용</li></ol></div>
@@ -1120,12 +1134,12 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
 
   // 다이 좌표(x,y)는 웨이퍼 중심 기준 칸 수입니다.
   const NEWS = [
-    {id: "nvexp", img: "wm/nvexp-0270f9.jpg", tag: "NVDA", bin: 1, x: -1, y: -3, date: "12.23", stage: "design", issue: "수출통제법 통과에 하루 4%대 하락", title: "엔비디아, 수출통제법에 장중 -4.45%… 중국 매출 비중은 9.5%", short: "월요일 종가 $141.44, 화요일 오후 3시 -4.45%", facts: ["엔비디아는 12/21(월) <b>$141.44</b>로 마감했습니다.", "12/22 미국 시간 오후 3시 기준 <b>-4.45%</b>였습니다(종가 아님).", "10-Q 기준 직전 분기 중국·홍콩 매출은 <b>110.5억 달러</b>로 전체 1,158.4억 달러의 약 <b>9.5%</b>입니다.", "같은 시각 AMD <b>-6.80%</b>, 마벨 <b>-8.43%</b>로 엔비디아보다 더 크게 빠졌습니다."], why: "중국 비중은 한 자릿수지만 중국 시장 복귀 기대가 사라진 점이 주가에 반영됐습니다.", src: [["Unusual Whales", "https://unusualwhales.com/news/nvidia-falls-as-congress-sends-chip-export-controls-to-trump-2026-12-22"], ["StockTitan 12/22", "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"], ["vlsi.kr", "https://www.vlsi.kr/en/why-nvidia-stock-falling-export-controls-china-en/"]], photo: {"by": "Pronoia", "lic": "CC0 1.0", "page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_-_Nvidia_Keynote_-_CES_2025_Las_Vegas_%281%29.jpg", "what": "CES 2025 엔비디아 기조연설의 젠슨 황"}, focus: "50% 100%"},
-    {id: "chiplaw2", img: "wm/chiplaw2-89e9e9.jpg", tag: "EXPORT", bin: 3, x: 2, y: -4, date: "12.23", stage: "trade", issue: "블랙웰 중국 수출 금지, H200도 미국 판매량 50% 상한", title: "수출통제법 하원 331대 0 통과… 트럼프 서명만 남아", short: "제프리스 \"엔비디아 내년 데이터센터 매출 최대 440억 달러 위험\"", facts: ["하원이 <b>331대 0</b>으로 통과시켰고, 백악관은 서명 여부를 아직 밝히지 않았습니다.", "블랙웰급 칩은 중국 수출이 <b>금지</b>되고, H200급은 중국·마카오 판매량이 미국 판매량의 <b>50%</b>를 넘지 못합니다.", "MATCH법은 <b>150일</b> 안에 일본·네덜란드와 장비 통제를 맞추지 못하면 외국산 장비에도 미국 통제를 적용합니다.", "제프리스는 이 법과 최근 규제로 엔비디아의 내년 데이터센터 매출 <b>최대 440억 달러</b>가 위험해질 수 있다고 봤습니다(FT 보도)."], why: "규제가 행정명령이 아니라 법이 되면 쉽게 바뀌지 않습니다. 칩 설계사뿐 아니라 장비사까지 영향을 받습니다.", src: [["Investing.com 12/22", "https://www.investing.com/news/stock-market-news/whats-in-the-chip-export-bill-who-stands-to-lose-and-will-trump-sign-it-5100785"], ["알자지라 12/21", "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"]], photo: {"by": "Scrumshus", "lic": "Public Domain", "page": "https://commons.wikimedia.org/wiki/File:Capitol-Senate.JPG", "what": "미국 의회 의사당 상원 쪽"}},
-    {id: "kospi22", img: "wm/kospi22-65fb92.jpg", tag: "KOSPI", bin: 1, x: -4, y: -1, date: "12.22", stage: "macro", issue: "외국인 13거래일 연속 순매도", title: "코스피 5,173.41(-2.21%)… SK하이닉스 -5.45%, 외국인 1조 1,435억원 매도", short: "삼성전자 178,500원(-3.83%), SK하이닉스 1,179,000원", facts: ["12/22 코스피는 <b>5,173.41(-2.21%)</b>로 마감했습니다.", "삼성전자 <b>178,500원(-3.83%)</b>, SK하이닉스 <b>1,179,000원(-5.45%)</b>입니다.", "외국인은 <b>1조 1,435억원</b>을 순매도해 <b>13거래일 연속</b> 팔았습니다.", "신한투자증권 김기백은 중국 내 기존 외국 기업 공장 <b>예외 조항</b>으로 국내 대형주 영향은 제한적일 수 있지만 상승 동력이 없었다고 봤습니다."], why: "전날 수출 호조로 오른 만큼을 하루 만에 거의 반납했습니다. 미국 규제가 국내 메모리주에도 심리적으로 번진 날입니다.", src: [["파이낸셜뉴스 12/22", "https://www.fnnews.com/news/202612221634564611"]], photo: {"by": "hyolee2", "lic": "CC BY-SA 3.0 / GFDL", "page": "https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG", "what": "부산의 옛 한국거래소 건물"}},
-    {id: "asml", img: "wm/asml-aeba38.jpg", tag: "EXPORT", bin: 4, x: 1, y: 2, date: "12.23", stage: "foundry", issue: "장비 통제가 동맹국 장비로 확대될 수 있음", title: "ASML \"대체 기술만 키울 수도\"… 장비주 램리서치 -6.1%·ASML -4.45%(장중)", short: "중국은 ASML 매출의 약 20%", facts: ["MATCH법은 ASML의 중국 내 DUV 노광장비 판매·정비를 제한할 수 있습니다. 중국은 ASML 매출의 <b>약 20%</b>입니다.", "ASML은 법안이 \"<b>대체 기술 개발을 앞당길 수 있다</b>\"고 경고했습니다.", "12/22 미국 시간 오후 3시 기준 램리서치 <b>-6.10%</b>, ASML <b>-4.45%</b>였습니다(종가 아님).", "반도체 ETF SMH는 같은 시각 <b>-4.96%</b>였습니다."], why: "장비 통제는 중국에 공장을 둔 삼성·하이닉스의 공정 업그레이드에도 닿을 수 있는 문제라 같이 볼 만합니다.", src: [["Investing.com 12/22", "https://www.investing.com/news/stock-market-news/whats-in-the-chip-export-bill-who-stands-to-lose-and-will-trump-sign-it-5100785"], ["StockTitan 12/22", "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"]], photo: {"by": "A ansems", "lic": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:ASML_headquarters_Veldhoven.jpg", "what": "네덜란드 펠트호번의 ASML 본사"}},
+    {id: "nvexp", img: "wm/nvexp-0270f9.jpg", tag: "NVDA", bin: 1, x: -1, y: -3, date: "12.23", stage: "design", issue: "수출통제법 통과에 하루 -4.60%", title: "엔비디아 -4.60%, $134.93 마감… 수출통제법에 반도체지수 -4.57%", short: "중국·홍콩 매출 비중은 약 9.5%, AMD는 -5.80%", facts: ["12/22(화) 엔비디아는 <b>$134.93(-4.60%)</b>로 마감했습니다.", "필라델피아 반도체지수는 <b>9,662.63(-4.57%)</b>, AMD는 <b>-5.80%</b>, 마벨은 <b>-7.64%</b>였습니다.", "10-Q 기준 직전 분기 중국·홍콩 매출은 <b>110.5억 달러</b>로 전체 1,158.4억 달러의 약 <b>9.5%</b>입니다.", "S&P 글로벌은 엔비디아 신용등급을 <b>AA에서 AA-</b>로 한 단계 내렸습니다."], why: "중국 비중은 한 자릿수지만 중국 시장 복귀 기대가 사라진 점이 주가에 반영됐습니다.", src: [["Motley Fool 12/22 마감", "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/"], ["StockTitan 12/22", "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"], ["CEO Economy 12/22 마감", "https://ceoeconomy.com/article/nyse-market-close-2026-12-22"], ["Invezz 12/22", "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/"], ["vlsi.kr", "https://www.vlsi.kr/en/why-nvidia-stock-falling-export-controls-china-en/"]], photo: {"by": "Pronoia", "lic": "CC0 1.0", "page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_-_Nvidia_Keynote_-_CES_2025_Las_Vegas_%281%29.jpg", "what": "CES 2025 엔비디아 기조연설의 젠슨 황"}, focus: "50% 100%"},
+    {id: "chiplaw2", img: "wm/chiplaw2-89e9e9.jpg", tag: "EXPORT", bin: 3, x: 2, y: -4, date: "12.23", stage: "trade", issue: "블랙웰 중국 수출 금지, H200도 미국 판매량 50% 상한", title: "수출통제법 하원 331대 0 통과… 트럼프 서명만 남아", short: "제프리스 \"엔비디아 내년 데이터센터 매출 최대 440억 달러 위험\"", facts: ["하원이 <b>331대 0</b>으로 통과시켰고, 트럼프 대통령은 서명 여부를 묻자 \"<b>지금 살펴보는 중</b>\"이라고만 답했습니다.", "블랙웰급 칩은 중국 수출이 <b>금지</b>되고, H200급은 중국·마카오 판매량이 미국 판매량의 <b>50%</b>를 넘지 못합니다.", "MATCH법은 <b>150일</b> 안에 일본·네덜란드와 장비 통제를 맞추지 못하면 외국산 장비에도 미국 통제를 적용합니다.", "제프리스는 이 법과 최근 규제로 엔비디아의 내년 데이터센터 매출 <b>최대 440억 달러</b>가 위험해질 수 있다고 봤습니다(FT 보도)."], why: "규제가 행정명령이 아니라 법이 되면 쉽게 바뀌지 않습니다. 칩 설계사뿐 아니라 장비사까지 영향을 받습니다.", src: [["Yahoo Finance 12/22", "https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html"], ["Investing.com 12/22", "https://www.investing.com/news/stock-market-news/whats-in-the-chip-export-bill-who-stands-to-lose-and-will-trump-sign-it-5100785"], ["알자지라 12/21", "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"]], photo: {"by": "Scrumshus", "lic": "Public Domain", "page": "https://commons.wikimedia.org/wiki/File:Capitol-Senate.JPG", "what": "미국 의회 의사당 상원 쪽"}},
+    {id: "kospi23", img: "wm/kospi22-65fb92.jpg", tag: "KOSPI", bin: 1, x: -4, y: -1, date: "12.23", stage: "macro", title: "코스피 5,223.44(+0.97%) 반등… 삼성전자 +1.06%, SK하이닉스 -0.42%", short: "외국인, 13거래일 연속 매도를 끝내고 순매수 전환", facts: ["12/23 코스피는 <b>5,223.44(+0.97%)</b>로 5,200선을 되찾았습니다.", "삼성전자 <b>180,800원(+1.06%)</b>, SK하이닉스 <b>1,177,000원(-0.42%)</b>으로 엇갈렸습니다.", "외국인은 <b>13거래일 연속</b> 순매도를 끝내고 순매수로 돌아섰습니다.", "장 초반 2% 넘게 올랐지만 미국 수출규제 불확실성에 상승 폭이 줄었고, 원전·방산·희토류주가 강했습니다."], why: "지수는 올랐는데 반도체 두 회사는 엇갈렸습니다. 반등을 이끈 건 반도체가 아니라 원전·방산이었다는 점을 구분해서 봐야 합니다.", src: [["뉴스핌 12/23", "https://www.newspim.com/news/view/20261223001054"], ["파이낸셜뉴스 12/23", "https://www.fnnews.com/news/202612231558336065"]], photo: {"by": "hyolee2", "lic": "CC BY-SA 3.0 / GFDL", "page": "https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG", "what": "부산의 옛 한국거래소 건물"}},
+    {id: "asml", img: "wm/asml-aeba38.jpg", tag: "EXPORT", bin: 4, x: 1, y: 2, date: "12.23", stage: "foundry", issue: "장비 통제가 동맹국 장비로 확대될 수 있음", title: "ASML \"대체 기술만 키울 수도\"… 장비주 램리서치 -5.78%·ASML -4.16% 마감", short: "중국은 ASML 매출의 약 20%", facts: ["MATCH법은 ASML의 중국 내 DUV 노광장비 판매·정비를 제한할 수 있습니다. 중국은 ASML 매출의 <b>약 20%</b>입니다.", "ASML은 법안이 \"<b>대체 기술 개발을 앞당길 수 있다</b>\"고 경고했습니다.", "12/22 종가 기준 램리서치 <b>-5.78%</b>, 어플라이드 머티리얼즈 <b>-5.60%</b>, ASML <b>-4.16%</b>였습니다.", "반도체 ETF SMH는 <b>-4.74%</b>로 마감했습니다."], why: "장비 통제는 중국에 공장을 둔 삼성·하이닉스의 공정 업그레이드에도 닿을 수 있는 문제라 같이 볼 만합니다.", src: [["Investing.com 12/22", "https://www.investing.com/news/stock-market-news/whats-in-the-chip-export-bill-who-stands-to-lose-and-will-trump-sign-it-5100785"], ["StockTitan 12/22", "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"]], photo: {"by": "A ansems", "lic": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:ASML_headquarters_Veldhoven.jpg", "what": "네덜란드 펠트호번의 ASML 본사"}},
     {id: "export21", img: "wm/export21-7a751b.jpg", tag: "EXPORT", bin: 3, x: 4, y: 3, date: "12.21", stage: "trade", title: "12월 1~20일 반도체 수출 393억 달러 +237.3%… 전체 수출의 49.8%", short: "전체 수출 789억 달러(+83.5%) 역대 최대", facts: ["관세청 잠정치로 12월 1~20일 수출은 <b>789억 달러(+83.5%)</b>입니다.", "반도체 수출은 <b>393억 달러(+237.3%)</b>로 전체의 <b>49.8%</b>를 차지했습니다.", "1~10일 반도체 수출 증가율(<b>243.8%</b>)과 비슷한 흐름이 이어졌습니다.", "대신증권 이경민은 이 숫자가 <b>메모리 업황 정점 논란을 완화</b>하는 요인이라고 봤습니다."], why: "반도체 수출은 삼성전자·SK하이닉스 4분기 실적을 미리 보여 줍니다. 수출 절반이 반도체라는 쏠림도 함께 볼 점입니다.", src: [["뉴스핌 12/21", "https://www.newspim.com/news/view/20261221000148"], ["서울파이낸스 12/20", "https://www.seoulfn.com/news/articleView.html?idxno=646287"]], photo: {"by": "Martin Pueschel (Eastberliner)", "lic": "CC BY-SA 3.0 / GFDL", "page": "https://commons.wikimedia.org/wiki/File:Korea_busan_pusan_harbour_cargo_container_terminal.JPG", "what": "부산항 컨테이너 터미널"}},
-    {id: "mudrop", img: "wm/mudrop-f54ae7.jpg", tag: "MU", bin: 2, x: -2, y: 4, date: "12.20", stage: "memory", issue: "사상 최대 실적에도 -6.2%. 수출통제·규제가 수요 전망에 영향", title: "마이크론, 사상 최대 실적 다음 날 6.2% 하락… 12/18 종가 $806.37", short: "CEO \"수출통제·데이터센터 규제가 수요 전망에 영향\", 목표가는 엇갈려", facts: ["12/18(금) 마이크론은 <b>$806.37(-6.22%)</b>로 마감했고, 장중엔 <b>-11.1%</b>까지 밀렸습니다.", "다음 분기 전분기 대비 성장률이 이번 분기 <b>17.3%</b>에서 <b>6.9%</b>로 꺾인다는 점이 부담이었습니다.", "JP모건은 목표가를 <b>$1,540→$1,075</b>, 모건스탠리는 <b>$1,080→$1,000</b>으로 내렸고, 둘 다 '비중확대'는 유지했습니다.", "산제이 메로트라 CEO는 수출통제·데이터센터 규제가 <b>수요 전망에 영향</b>을 줬다고 밝혔습니다."], why: "숫자는 최고인데 주가가 빠졌다는 건 시장이 '지금'보다 '다음 분기 수요'를 본다는 뜻입니다. 국내 메모리주도 같은 시선을 받습니다.", src: [["파이낸셜뉴스 12/19", "https://www.fnnews.com/news/202612191726480618"], ["Motley Fool 12/18 마감", "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/"], ["Reuters(야후) 12/18", "https://finance.yahoo.com/markets/stocks/articles/equities-climb-broad-rally-micron-200040019.html"]], photo: {"by": "Micron Technology", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Sanjay_Mehrotra_-_Micron.png", "what": "마이크론 CEO 산제이 메로트라"}, focus: "50% 10%"},
+    {id: "mudrop", img: "wm/mudrop-f54ae7.jpg", tag: "MU", bin: 2, x: -2, y: 4, date: "12.23", stage: "memory", issue: "사상 최대 실적에도 -6.2%. 수출통제·규제가 수요 전망에 영향", title: "마이크론, 최대 실적 뒤에도 하락… 12/22 종가 $773.92(-3.26%)", short: "CEO \"수출통제·데이터센터 규제가 수요 전망에 영향\", 목표가는 엇갈려", facts: ["실적 다음 날인 12/18(금) <b>$806.37(-6.22%)</b>, 12/22(화) <b>$773.92(-3.26%)</b>로 마감했습니다.", "다음 분기 전분기 대비 성장률이 이번 분기 <b>17.3%</b>에서 <b>6.9%</b>로 꺾인다는 점이 부담이었습니다.", "JP모건은 목표가를 <b>$1,540→$1,075</b>, 모건스탠리는 <b>$1,080→$1,000</b>으로 내렸고, 둘 다 '비중확대'는 유지했습니다.", "산제이 메로트라 CEO는 수출통제·데이터센터 규제가 <b>수요 전망에 영향</b>을 줬다고 밝혔습니다."], why: "숫자는 최고인데 주가가 빠졌다는 건 시장이 '지금'보다 '다음 분기 수요'를 본다는 뜻입니다. 국내 메모리주도 같은 시선을 받습니다.", src: [["Chip Dispatch 12/22", "https://chipdispatch.com/articles/773-92-micron-trades-10-below-results-day-as-export-bill-waits"], ["StockTitan 12/22", "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"], ["파이낸셜뉴스 12/19", "https://www.fnnews.com/news/202612191726480618"], ["Motley Fool 12/18 마감", "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/"], ["Reuters(야후) 12/18", "https://finance.yahoo.com/markets/stocks/articles/equities-climb-broad-rally-micron-200040019.html"]], photo: {"by": "Micron Technology", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Sanjay_Mehrotra_-_Micron.png", "what": "마이크론 CEO 산제이 메로트라"}, focus: "50% 10%"},
     {id: "tsmcgs", img: "wm/tsmcgs-d69d74.jpg", tag: "TSMC", bin: 4, x: 3, y: -1, date: "12.16", stage: "foundry", title: "골드만삭스 TSMC 목표가 $660→$700… 텍사스에 226억 달러 단지", short: "웨이저자 CEO \"첨단 실리콘에 대한 엄청난 시장 수요\"", facts: ["골드만삭스는 '매수'를 유지하며 목표가를 <b>$660→$700</b>로 올렸습니다.", "2028년 예상 이익의 <b>11배</b>는 AI 건설 한가운데 있는 회사치고 낮은 배수라고 봤습니다.", "TSMC는 텍사스 브라조스 카운티에 <b>226억 달러</b> 규모 단지를 짓습니다."], why: "TSMC가 미국 공장을 늘리면 삼성 파운드리의 미국 고객 확보 경쟁이 더 어려워집니다.", src: [["24/7 Wall St. 12/16", "https://247wallst.com/investing/2026/12/16/immense-market-demand-for-advanced-silicon-says-tsmc-ceo-c-c-wei-taiwan-semiconductor-just-rose-3-as-goldman-sachs-lifts-its-target-to-700/"]], photo: {"by": "Briáxis F. Mendes (孟必思)", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:TSMC_logo_on_Taichung_factory_building.jpg", "what": "대만 타이중 TSMC 공장 건물의 로고"}},
   ];
 
@@ -1158,8 +1172,21 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
     document.getElementById("nextRun").textContent = `${pad(h)}:${pad(m)}:${pad(s)}`;
     document.getElementById("flowNext").firstChild.textContent = `${pad(h)}:${pad(m)}`;
   }
-  const n0 = nowKst();
-  document.getElementById("lotId").textContent = `LOT ${String(n0.getUTCFullYear()).slice(2)}${pad(n0.getUTCMonth() + 1)}${pad(n0.getUTCDate())}-SEMI`;
+  // 이 화면을 마지막으로 만든 시각(KST). "12.23 07:00" 모양이고 해는 지금에서 거꾸로 맞춤
+  const edition = (() => {
+    const [md, hm] = document.querySelector("#checkedAt em").textContent.trim().split(" "), [M, D] = md.split(".").map(Number), [h, m] = hm.split(":").map(Number);
+    const n = nowKst().getTime(); let t = Date.UTC(new Date(n).getUTCFullYear(), M - 1, D, h, m);
+    if (t > n + 7 * 86400000) t = Date.UTC(new Date(n).getUTCFullYear() - 1, M - 1, D, h, m);
+    return new Date(t);
+  })();
+  document.getElementById("lotId").textContent = `LOT ${String(edition.getUTCFullYear()).slice(2)}${pad(edition.getUTCMonth() + 1)}${pad(edition.getUTCDate())}-SEMI`;
+  function renderFresh() {
+    const el = document.getElementById("fresh"), min = Math.max(0, Math.floor((nowKst() - edition) / 60000)), h = Math.floor(min / 60);
+    const ago = min < 60 ? `${min}분 전` : h < 24 ? `${h}시간 전` : `${Math.floor(h / 24)}일 전`;
+    const day = (n) => (QUOTES.find((q) => q[0] === n) || [])[3], us = day("S&P500") || day("엔비디아"), kr = day("코스피");
+    el.classList.toggle("old", h >= 26);
+    el.innerHTML = `<b>● ${edition.getUTCMonth() + 1}/${edition.getUTCDate()} ${pad(edition.getUTCHours())}:${pad(edition.getUTCMinutes())} 갱신</b> (${ago})${us ? ` · 미국 ${us} 종가` : ""}${kr ? ` · 한국 ${kr} 종가` : ""}`;
+  }
   tick(); setInterval(tick, 1000);
 
   // ── 로트 트래블러 ──────────────────────
@@ -1755,20 +1782,24 @@ void main(){
   function redraw() { if (reduce) draw(0); }
 
   // ── 전광판 ─────────────────────────────
-  // 종가 기준(실시간 아님). 엔비디아는 12/21(월) 종가, 나머지 미국은 12/18(금) 종가. 12/22(화) 미국 종가 기사는 아직 못 찾음(장중 엔비디아 약 -4.5%). 한국은 12/22 마감.
+  // 종가 기준(실시간 아님). 미국은 12/22(화) 종가, 한국은 12/23(수) 종가.
   const QUOTES = [
-    ["S&P500", "7,305", 1.5, "12/18"],
-    ["나스닥", "24,888", 1.92, "12/18"],
-    ["필라델피아 반도체", "10,194.41", 0.14, "12/18"],
-    ["엔비디아", "$141.44", 0.16, "12/21"],
-    ["마이크론", "$806.37", -6.22, "12/18"],
-    ["코스피", "5,173.41", -2.21, "12/22"],
-    ["삼성전자", "178,500원", -3.83, "12/22"],
-    ["SK하이닉스", "1,179,000원", -5.45, "12/22"],
+    ["S&P500", "7,318.07", -0.42, "12/22"],
+    ["나스닥", "24,745.98", -1.08, "12/22"],
+    ["필라델피아 반도체", "9,662.63", -4.57, "12/22"],
+    ["엔비디아", "$134.93", -4.6, "12/22"],
+    ["마이크론", "$773.92", -3.26, "12/22"],
+    ["AMD", "$475.64", -5.8, "12/22"],
+    ["브로드컴", "$388.94", -2.71, "12/22"],
+    ["코스피", "5,223.44", 0.97, "12/23"],
+    ["삼성전자", "180,800원", 1.06, "12/23"],
+    ["SK하이닉스", "1,177,000원", -0.42, "12/23"],
   ];
   const setHtml = QUOTES.map(([n, p, c, d]) => `<span class="tk ${c >= 0 ? "up" : "dn"}"><b>${n}</b>${p ? `<span>${p}</span>` : ""}<em>${c >= 0 ? "▲" : "▼"} ${Math.abs(c).toFixed(2)}%</em><small>${d} 종가</small></span>`).join("") +
     `<span class="tk note">실시간 아님 · 기사로 확인한 종가</span>`;
   document.getElementById("tickerTrack").innerHTML = `<div class="ticker-set">${setHtml}</div>` + (reduce ? "" : `<div class="ticker-set" aria-hidden="true">${setHtml}</div>`);
+
+  renderFresh(); setInterval(renderFresh, 60000);
 
   // ── 음성 브리핑 (Claude 음성) ───────────
   // 화면의 뉴스로 대본을 만들기 때문에 뉴스가 바뀌면 대본도 같이 바뀝니다.
@@ -2292,7 +2323,7 @@ void main(){
     if (!st.data.length) { st.pts = []; return; }
     const i0 = st.data.findIndex(([d]) => d >= START);
     st.pts = st.data.filter(([d]) => d >= START).map(([d, v]) => { const k = st.ohlc && st.ohlc.get(d); return { d, x: dnum(d), v, live: !!(st.live && st.live.has(d)), o: k ? k.o : null, h: k ? k.h : null, l: k ? k.l : null, vol: k ? k.vol : null }; });
-    st.pts.forEach((p, i) => { if (p.o != null) return; const pc = i ? st.pts[i - 1].v : i0 > 0 ? st.data[i0 - 1][1] : p.v; p.o = pc; p.h = Math.max(pc, p.v); p.l = Math.min(pc, p.v); p.syn = true; });
+    st.pts.forEach((p, i) => { if (p.o != null) return; const pc = st.qt && st.qt.d === p.d ? p.v / (1 + st.qt.chg / 100) : i ? st.pts[i - 1].v : i0 > 0 ? st.data[i0 - 1][1] : p.v; p.o = pc; p.h = Math.max(pc, p.v); p.l = Math.min(pc, p.v); p.syn = true; });
     st.first = st.pts[0]; st.last = st.pts[st.pts.length - 1];
     st.chg = (st.last.v / st.first.v - 1) * 100;
     st.prev = st.pts.length > 1 ? st.pts[st.pts.length - 2] : st.first;
@@ -2303,6 +2334,19 @@ void main(){
    ["us", "SOXL", "반도체 3배"], ["us", "QCOM", "퀄컴"], ["us", "ARM", "Arm"], ["us", "AMAT", "어플라이드머티리얼즈"], ["us", "LRCX", "램리서치"], ["us", "KLAC", "KLA"], ["us", "MRVL", "마벨"], ["us", "TXN", "텍사스인스트루먼트"], ["us", "SNDK", "샌디스크"]]
     .forEach(([mk, tk, name]) => STOCKS.push({ id: tk.toLowerCase(), name, tk, cur: mk === "kr" ? "₩" : "$", data: [], extra: true }));
   STOCKS.forEach((st, i) => { st.mk = st.cur === "₩" ? "kr" : "us"; st.v = SC[i % SC.length]; if (st.seed) addOhlc(st, ohlcRows(st.seed), false); prep(st); if (st.pts.length && st.last.d > END) END = st.last.d; });
+  // 토스가 연결되지 않은 화면: 저장값·중계값보다 새로운 전광판 종가(기사로 확인)를 마지막 점으로 이어 붙임
+  function mergeQuotes() {
+    const by = { "엔비디아": "NVDA", "마이크론": "MU", "AMD": "AMD", "브로드컴": "AVGO", "TSMC": "TSM", "인텔": "INTC", "삼성전자": "005930", "SK하이닉스": "000660" };
+    QUOTES.forEach(([n, px, chg, md]) => {
+      const st = STOCKS.find((x) => x.tk === by[n]), v = +String(px).replace(/[^\d.]/g, "");
+      if (!st || !(v > 0) || !st.data.length || st.src === "toss") return;
+      const [m, d] = md.split("/").map(Number), y = edition.getUTCFullYear() - (m > edition.getUTCMonth() + 1 ? 1 : 0), key = `${y}-${pad(m)}-${pad(d)}`;
+      if (key <= st.data[st.data.length - 1][0]) return;
+      st.data.push([key, v]); st.qt = { d: key, chg }; st._ta = null; prep(st); if (st.last.d > END) END = st.last.d;
+    });
+  }
+  mergeQuotes();
+  const dayChg = (st) => (st.qt && st.qt.d === st.last.d ? st.qt.chg : (st.last.v / st.prev.v - 1) * 100);
   const fmtP = (st, v) => st.cur === "₩" ? Math.round(v).toLocaleString("ko-KR") + "원" : "$" + v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   const fmtD = (d) => `${+d.slice(5, 7)}/${+d.slice(8, 10)}`;
   const pct = (v) => `${v >= 0 ? "+" : ""}${v.toFixed(1)}%`;
@@ -2355,7 +2399,7 @@ void main(){
   }
   function renderHead() {
     const st = STOCKS.find((x) => x.id === mkSel);
-    document.getElementById("mkHead").innerHTML = `<div><div class="nm2">${st.name} · ${st.tk}</div><div class="big">${dispP(st, st.last.v)}</div><div class="sub" style="--tc:${tone(st.chg)}">${st.rt && Date.now() - st.rt.at < 120e3 ? `<b class="rt">● 실시간 ${st.rt.hms}</b>` : `${fmtD(st.last.d)} 종가`}${st.src === "toss" ? " · 토스증권" : st.src === "relay" ? " · 집 PC 중계" : " · 저장값"} · 전일 대비 <em>${pct((st.last.v / st.prev.v - 1) * 100)}</em> · ${fmtD(st.first.d)} 대비 <em>${pct(st.chg)}</em>${krw && st.cur === "$" ? ` · <span class="fx">1달러 ${FX.r.toLocaleString("ko-KR", { maximumFractionDigits: 2 })}원 (${FX.at}${FX.live ? (FX.src ? " · " + FX.src : "") : " 저장값"})</span>` : ""}</div></div>${mkMode === "price" && tf === "D" ? `<div class="ov" role="group" aria-label="차트 보기 방식"><button type="button" data-ov="cd" aria-pressed="${ovCD}" style="--oc:var(--hot)"><i class="cdi"></i>봉차트</button><button type="button" data-ov="ma" aria-pressed="${ovMA}" style="--oc:var(--fg-2)"><i></i>20일선</button><button type="button" data-ov="sr" aria-pressed="${ovSR}" style="--oc:var(--amber)"><i style="border-top-style:dashed"></i>지지·저항·손절</button></div>` : ""}`;
+    document.getElementById("mkHead").innerHTML = `<div><div class="nm2">${st.name} · ${st.tk}</div><div class="big">${dispP(st, st.last.v)}</div><div class="sub" style="--tc:${tone(st.chg)}">${st.rt && Date.now() - st.rt.at < 120e3 ? `<b class="rt">● 실시간 ${st.rt.hms}</b>` : `${fmtD(st.last.d)} 종가`}${st.src === "toss" ? " · 토스증권" : st.qt && st.qt.d === st.last.d ? " · 기사 확인" : st.src === "relay" ? " · 집 PC 중계" : " · 저장값"} · 전일 대비 <em>${pct(dayChg(st))}</em> · ${fmtD(st.first.d)} 대비 <em>${pct(st.chg)}</em>${krw && st.cur === "$" ? ` · <span class="fx">1달러 ${FX.r.toLocaleString("ko-KR", { maximumFractionDigits: 2 })}원 (${FX.at}${FX.live ? (FX.src ? " · " + FX.src : "") : " 저장값"})</span>` : ""}</div></div>${mkMode === "price" && tf === "D" ? `<div class="ov" role="group" aria-label="차트 보기 방식"><button type="button" data-ov="cd" aria-pressed="${ovCD}" style="--oc:var(--hot)"><i class="cdi"></i>봉차트</button><button type="button" data-ov="ma" aria-pressed="${ovMA}" style="--oc:var(--fg-2)"><i></i>20일선</button><button type="button" data-ov="sr" aria-pressed="${ovSR}" style="--oc:var(--amber)"><i style="border-top-style:dashed"></i>지지·저항·손절</button></div>` : ""}`;
     const gaps = []; st.pts.forEach((p, i) => { if (i && p.x - st.pts[i - 1].x > 5) gaps.push(`${fmtD(st.pts[i - 1].d)}~${fmtD(p.d)}`); });
     document.getElementById("mkNote").innerHTML = mkMode === "cmp"
       ? `<b>수익률 비교</b>는 9/29 종가를 0%로 놓고 각 종목이 얼마나 오르내렸는지 같은 눈금에 겹쳐 그립니다. 고른 종목만 진하게 표시됩니다.`
@@ -2400,7 +2444,7 @@ void main(){
       const bw = Math.max(1.5, Math.min(14, slot * 0.62));
       P.forEach((p, i) => { if (!p.vol) return; const y = Yv(p.vol); h += `<rect class="vb" x="${(xi(i) - bw / 2).toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${(vb - y).toFixed(1)}" rx="1" fill="${p.v >= p.o ? "var(--hot)" : "var(--down)"}" opacity="${i === nP - 1 ? 0.9 : 0.5}" style="--i:${i}"/>`; });
     }
-    ["2026-10-01", "2026-10-15", "2026-11-01", isPx ? sel.last.d : END].forEach((d) => { const x = X(dnum(d)); h += `<line x1="${x}" x2="${x}" y1="${Hc - padB}" y2="${Hc - padB + 4}" stroke="var(--fg-3)"/><text x="${x}" y="${Hc - 8}" text-anchor="middle">${fmtD(d)}</text>`; });
+    [...(() => { const out = [], e = isPx ? sel.last.d : END; let y = +START.slice(0, 4), m = +START.slice(5, 7); for (;;) { if (++m > 12) { m = 1; y++; } const d = `${y}-${pad2(m)}-01`; if (dnum(e) - dnum(d) < 6) return out; out.push(d); } })(), isPx ? sel.last.d : END].forEach((d) => { const x = X(dnum(d)); h += `<line x1="${x}" x2="${x}" y1="${Hc - padB}" y2="${Hc - padB + 4}" stroke="var(--fg-3)"/><text x="${x}" y="${Hc - 8}" text-anchor="middle">${fmtD(d)}</text>`; });
     // 사건 표시
     (sel.events || []).forEach(([d, label]) => { const x = X(dnum(d)); h += `<line x1="${x}" x2="${x}" y1="${padT}" y2="${plotB}" stroke="var(--amber)" stroke-dasharray="3 3" opacity=".8"/><text x="${x - 6}" y="${padT + 10}" text-anchor="end" style="fill:var(--amber)">${label}</text>`; });
     const draw1 = (st, strong) => {
@@ -2606,7 +2650,7 @@ void main(){
     if (!rows.length) return;
     st.data = rows.map((r) => [r[0], r[4]]);
     st.ohlc = new Map(rows.map((r) => [r[0], { o: r[1], h: Math.max(r[2], r[1], r[4]), l: Math.min(r[3], r[1], r[4]), vol: r[5] || null }]));
-    st.live = new Set(); st.src = "toss"; st._ta = null;
+    st.live = new Set(); st.src = "toss"; st.qt = null; st._ta = null;
     prep(st); if (st.pts.length && st.last.d > END) END = st.last.d;
   }
   async function loadToss(refresh = false) {
@@ -2805,7 +2849,7 @@ void main(){
       const fx = sL.f.map(([nm, v], i) => `<span class="f ${v > 0 ? "p" : v < 0 ? "m" : "z"}">${v > 0 ? "＋" : v < 0 ? "－" : "·"} ${nm}${i === 2 ? " │" : ""}</span>`).join("");
       why = `<div class="lt-why"><b>${esc(sel.name)} ${sel.tk} · ${ltName[sL.c]}${sL.score != null ? ` ${sc(sL)}점` : ""}</b> — ${sL.c === "red" ? "과거 흐름과 오늘 첫 15분이 같이 좋아요. 자동매매가 사는 종목이에요." : sL.c === "blue" ? "흐름이 나빠요. 자동매매는 사지 않고, 들고 있으면 팔아요." : sL.c === "wait" ? "장 시작 15분이 지나야 판정해요. 지금은 과거 흐름만 계산했어요." : "좋고 나쁨이 섞여서 애매해요. 자동매매는 사지 않아요."}<br>${fx}${sL.oc != null ? ` · 시가 대비 ${sL.oc >= 0 ? "+" : ""}${sL.oc.toFixed(2)}%` : ""}${sL.rvol != null ? ` · 거래량 ${sL.rvol.toFixed(1)}배` : ""}</div>`;
     }
-    box.innerHTML = `<div class="lt-h"><h3 id="ltH">오늘의 신호등 · 16종목</h3><span>${head}</span><span class="sp"></span>${tossOK ? `<button type="button" id="ltRe">다시 계산</button>` : ""}</div>
+    box.innerHTML = `<div class="lt-h"><h3 id="ltH">${day && Date.now() - Date.parse(day + "T21:00:00Z") > 4 * 86400e3 ? "지난 신호등" : "오늘의 신호등"} · 16종목</h3><span>${head}</span><span class="sp"></span>${tossOK ? `<button type="button" id="ltRe">다시 계산</button>` : ""}</div>
       ${any ? `<div class="lt-sum"><b style="color:var(--hot)">● 빨간불 ${cnt("red")}</b><b style="color:var(--fg-3)">● 회색불 ${cnt("gray") + cnt("wait")}</b><b style="color:var(--down)">● 파란불 ${cnt("blue")}</b></div>` : ""}
       <div class="lt-g" role="group" aria-label="종목별 신호등">${rows.map((r) => `<button type="button" class="lt-c ${r.L ? r.L.c : "gray"}" data-lt="${r.st.id}" aria-pressed="${r.st.id === mkSel}" title="${r.L ? ltName[r.L.c] : "계산 전"}"><i class="lt-d"></i><span><b>${r.tk}</b><small>${esc(r.st.name)}</small></span><em>${sc(r.L)}</em></button>`).join("")}</div>
       ${why}<details class="lt-foot"><summary>계산 방법</summary>과거 흐름 3점(20일선 위·20일선이 오르는 중·60일선 위) + 오늘 장 시작 15분 뒤 흐름 4점(시가보다 위·VWAP 위·15분 범위 돌파·거래량 1.5배 이상), 각 +1/0/−1. <b style="color:var(--hot)">빨간불</b> +4 이상이면서 VWAP 위 · <b style="color:var(--down)">파란불</b> −3 이하 · 회색불은 나머지. 자동매매 v3.2와 같은 계산이에요. 과거 흐름이 좋다고 오늘 오른다는 보장은 없어요. 투자 조언이 아닙니다.</details>`;
@@ -2908,15 +2952,15 @@ void main(){
   //    변동성(ATR) · 섹터 민감도(SOXX 대비 베타) · 상대강도 · 지지/저항 · 수급(거래량, 대량 음봉) + 실적·이벤트 메모
   //    실적 근거: 회사 공시·발표 원문으로 확인한 숫자만 (11/18 기준, 제미나이 대조 19/19 일치)
   // ── 실적 근거 (11/18 기준, 회사 숫자는 공시·발표 원문, 제미나이 대조 19/19 통과, 차트 숫자는 11/17 토스 일봉 계산) ──
-  const EVID_ASOF = "2026-11-18";
-  const EVID_SECTOR = "11/12 엔비디아 CEO 사임, 11/5 퀄컴 실적 쇼크 뒤 반도체 동반 급락, 10/29 인텔 가이던스 쇼크. 반면 TSMC·마이크론·AMD·장비 4사는 사상 최대 실적과 더 높은 다음 분기 안내. 17종목 중 15개가 60일선 아래라 섹터 방향(엔비디아 실적)이 개별 근거보다 먼저예요.";
+  const EVID_ASOF = "2026-11-18", EVID_NEW = { NVDA: "2026-11-17 발표", MU: "2026-12-17 발표", AVGO: "2026-12-09 발표", MRVL: "2026-12-01 발표" };
+  const EVID_SECTOR = "12/21 미 의회가 대중국 AI 칩 수출통제법을 통과시켜 12/22 필라델피아 반도체지수가 -4.57% 하락했고, 대통령 서명은 아직이에요. 반면 엔비디아·마이크론·브로드컴·마벨은 11~12월 실적에서 모두 다음 분기 매출이 더 늘어난다고 안내했어요. 회사 숫자보다 규제 방향이 먼저 움직이는 구간이에요.";
   const EVID = {
     NVDA: { grp: "실적↑ 차트↓", biz: "AI 가속기(GPU) 1위",
-      facts: ["2분기(FY27) 매출 $96.2B(+106%), 데이터센터 $89.0B(+117%), 총마진 75.0%", "3분기 안내 $108B ±2%, 시장 예상 약 $109B · 4분기 예상 약 $124.7B", "공급·생산능력 약정 $119B → $279B"],
-      bull: ["매출이 1년 새 2배, 다음 분기도 성장 안내", "주가는 10/6 고점 $239.24에서 약 31% 하락"],
-      bear: ["11/12 CEO 즉시 사임(사유 미공개), 임시 CEO는 CFO", "11/9 정보 은폐 주장 소송(원고 주장)", "매출채권 $63.1B로 증가"],
+      facts: ["3분기(FY27) 매출 $115.8B(+103%), 데이터센터 $107.6B(+110%), 총마진 74.9%", "4분기 안내 $130.0B ±3%, 총마진 71~72%", "안내에 중국 데이터센터 컴퓨트 매출은 넣지 않음"],
+      bull: ["매출이 1년 새 2배, 다음 분기도 약 12% 성장 안내", "중국 매출 없이 세운 안내라 규제 충격이 숫자에 이미 일부 빠져 있음"],
+      bear: ["대중국 수출통제법 의회 통과(12/21), 서명 여부 미정", "다음 분기 총마진 안내가 약 3%p 낮아짐", "정식 CEO 공석(임시 CEO는 CFO), 매출채권 $81.0B로 증가", "S&P 신용등급 AA → AA-"],
       chart: "$154 · 상대강도 -12.8 · 거래량 2.6배(최대) · 200일 최저 $148.8까지 -3.3% · 20일선 $192.5",
-      watch: "오늘(11/18 06:20) 실적의 4분기 가이던스, $148.8 지지 여부" },
+      watch: "수출통제법 서명 여부, 4분기 실적(날짜 미확인)" },
     AMD: { grp: "실적↑ 차트↑", biz: "서버 CPU(EPYC)·AI GPU(Instinct)",
       facts: ["3분기 매출 $13.4B(+45%), 데이터센터 $8.5B(+97%), 게임 -40%", "Non-GAAP EPS $2.09(+74%), 총마진 56%", "4분기 안내 약 $17B ±3%(중간값 +66%)"],
       bull: ["Anthropic·Meta·Microsoft·OpenAI·Oracle이 MI450 Helios 랙 사용(공시)", "4분기 성장 가속 안내"],
@@ -2924,17 +2968,17 @@ void main(){
       chart: "$493 · 상대강도 +8.0 · 거래량 1.55배 · 200일선($426)보다 약 15% 위 · 하루 변동 9.9%",
       watch: "4분기 $17B 달성 여부(1월 말~2월 초 발표, 날짜 미확인)" },
     AVGO: { grp: "실적↑ 차트↑", biz: "맞춤형 AI 칩(ASIC)·네트워크·소프트웨어",
-      facts: ["3분기(FY26) 매출 $29.6B(+86%), AI 반도체 $16.7B(+221%)", "Non-GAAP EPS $3.32, 잉여현금흐름 매출의 46%", "4분기 안내 약 $34.8B(+93%), AI $21.7B(+236%)"],
-      bull: ["AI 매출 성장이 분기마다 빨라짐", "소프트웨어(매출 30%)가 경기 방어, 분기 배당 $0.65"],
-      bear: ["AI 매출이 소수 대형 클라우드 고객 투자에 달림(집중도 수치 미확인)"],
+      facts: ["4분기(FY26) 매출 $35.4B(+97%), AI 반도체 $22.3B(+245%)", "Non-GAAP EPS $3.91, 잉여현금흐름 매출의 38%", "1분기 안내 약 $38.7B(+100%), AI $26.0B"],
+      bull: ["AI 매출이 안내($21.7B)보다 많았고 다음 분기도 증가 안내", "분기 배당 $0.65 → $0.72"],
+      bear: ["AI 매출이 소수 대형 클라우드 고객 투자에 달림(집중도 수치 미확인)", "잉여현금흐름 비율이 46% → 38%로 낮아짐"],
       chart: "$340 · 상대강도 +17.9 · 20일선($331) 회복 · 하루 변동 6.0% · 바로 위 60일선 $348·200일선 $368이 저항",
-      watch: "12월 4분기 실적에서 AI $21.7B 달성 여부" },
+      watch: "다음 실적에서 AI $26.0B 달성 여부(날짜 미확인)" },
     MRVL: { grp: "고유 악재", biz: "데이터센터 맞춤형 칩·광통신",
-      facts: ["11/2 루멘텀 전액 주식 인수 발표: 기업가치 $115B, 1주당 마벨 4.5주", "인수 후 기존 주주 지분 약 67%, 마무리 2028년 상반기 예정", "발표일 주가 -12.7%"],
-      bull: ["연 $1B 이상 비용 절감·첫해 EPS 증가 목표(회사 주장)", "3분기 예비 매출은 기존 안내와 같음"],
-      bear: ["기존 주주 지분 약 1/3 희석", "1년 넘게 규제 승인 위험"],
+      facts: ["3분기(FY27) 매출 $3.155B(+52%), 데이터센터 +75%, Non-GAAP EPS $1.11", "4분기 안내 $3.90B ±5%", "루멘텀 전액 주식 인수: 2027년 말까지 마무리 목표"],
+      bull: ["다음 분기 매출 약 24% 증가 안내", "2028 회계연도 매출 전망 상향"],
+      bear: ["인수로 기존 주주 지분 약 1/3 희석", "인수 마무리까지 규제 승인 위험"],
       chart: "$147 · 상대강도 -21.7 · 하루 변동 12.6% · 지지 $132.5 · 20일선 $185.5",
-      watch: "12월 초 3분기 실적(날짜 미확인)" },
+      watch: "루멘텀 인수 승인 절차, 4분기 실적(날짜 미확인)" },
     ARM: { grp: "섹터 동행", biz: "칩 설계도(IP) 라이선스·로열티",
       facts: ["2분기(FY27) 매출 $1.44B(+27%)", "라이선스 $773M(+50%), 로열티 $670M(+8%), 데이터센터 로열티 2배", "Non-GAAP EPS $0.52 · 3분기 안내 $1.54B ±$50M"],
       bull: ["데이터센터에서 Arm 설계 칩이 늘며 로열티 2배"],
@@ -2948,11 +2992,11 @@ void main(){
       chart: "$166 · 상대강도 +11.9 · 거래량 0.76배 · 지지 $148 · 20일선 $173",
       watch: "다음 분기 안내(이 페이지에서 확인 못 함)" },
     MU: { grp: "실적↑ 차트↓", biz: "D램·HBM·낸드",
-      facts: ["4분기(FY26) 매출 $54.23B(+379%), 총마진 86.8%, EPS $32.87", "D램·HBM이 매출의 73%", "1분기(FY27) 안내 $61.5B ±$1.5B"],
-      bull: ["2027년 HBM 물량 대부분을 가격 인상과 함께 계약 완료", "\"2027·2028년 수급은 더 빡빡\"(회사)", "주가 ÷ (분기 EPS×4) ≈ 5배(단순 연환산)"],
-      bear: ["PER 5배는 시장이 '이익 꼭지'로 본다는 뜻일 수 있음", "내년 설비 투자 증가, 메모리값 급등이 PC·폰 수요를 누름"],
+      facts: ["1분기(FY27) 매출 $63.61B(+366%), 총마진 87.0%, EPS $39.93", "2분기 안내 $68.0B ±$1.5B, EPS $43.50 ±$1.00", "분기 순 설비투자 $11.7B"],
+      bull: ["매출이 안내($61.5B)를 넘었고 다음 분기도 증가 안내"],
+      bear: ["전분기 대비 성장률이 약 17% → 안내 기준 약 7%로 둔화", "CEO가 수출통제·데이터센터 규제가 수요 전망에 영향을 줬다고 언급", "실적 다음 날 주가 -6.22%"],
       chart: "$702 · 상대강도 -6.1 · 하루 변동 9.5% · 200일선($768) 아래 · 지지 $650(-7%) · 20일선 $819",
-      watch: "12월 중순 1분기 실적(날짜 미확인)" },
+      watch: "메모리 가격 흐름, 2분기 실적(날짜 미확인)" },
     TSM: { grp: "실적↑ 지지 시험", biz: "파운드리(위탁생산) 1위",
       facts: ["3분기 매출 $46.72B(+41.2%), 총마진 66.4%, 순이익 +68.7%", "7nm 이하가 웨이퍼 매출의 79%(2nm 8%, 3nm 33%)", "4분기 안내 $52.3~54.3B, 총마진 65~67%"],
       bull: ["엔비디아·AMD·브로드컴 칩을 모두 생산 — 누가 이기든 매출", "AI 수요가 공급보다 훨씬 많다(대표)"],
@@ -2970,7 +3014,7 @@ void main(){
       bull: ["예상보다 좋은 실적과 더 높은 안내"],
       bear: ["실적이 좋았는데도 다음 날 약 -9%: AI 수요 지속성·'메모리 가격 천장' 우려"],
       chart: "$796 · 상대강도 -25.6 · 하루 변동 14.3%(최대) · 대량 음봉 7개(최다) · 지지 $750",
-      watch: "11/20 분할 당일엔 차트·평단 계산이 꼬일 수 있음" },
+      watch: "2분기 실적(날짜 미확인). 11/20 액면분할 전 가격과 섞어 보지 않기" },
     ASML: { grp: "실적↑ 지지 시험", biz: "EUV 노광기 독점",
       facts: ["3분기 매출 €11.7B(사상 최대), 총마진 57.5%", "4분기 안내 €14.2~15.2B, 2026년 €44~45B"],
       bull: ["2027·2028년 공급이 수요를 다 못 따라감(회사)", "2028년 생산능력을 기존 계획(+30%)보다 더 늘릴 방법 검토"],
@@ -3004,7 +3048,7 @@ void main(){
     SOXX: { grp: "섹터 지수", biz: "미국 반도체 지수 ETF",
       facts: ["종목 하나를 잘못 고를 위험은 없고 섹터 방향을 그대로 받음", "1개월 -17%, 고점 대비 -36%"],
       bull: ["개별 회사 악재가 분산됨"], bear: ["섹터 전체 하락은 그대로"],
-      chart: "$139.5 · 17종목 상대강도의 기준선", watch: "엔비디아 실적 뒤 방향" },
+      chart: "$139.5 · 17종목 상대강도의 기준선", watch: "수출통제법 서명 여부와 섹터 방향" },
     SOXL: { grp: "3배 레버리지", biz: "반도체 지수 하루 수익률의 3배",
       facts: ["하루 단위로 3배를 맞춤: 지수 -10% → +11.1%(제자리)일 때 SOXL은 -30% → +33.3% = -6.7%", "고점 대비 약 -84%"],
       bull: ["방향이 한 번에 정해지는 날(실적 발표 등)엔 3배로 따라감"],
@@ -3018,7 +3062,7 @@ void main(){
   function evFacts(st) {
     const e = st && st.cur === "$" ? EVID[st.tk] : null;
     const li = (a) => a.map((x) => `<li>${esc(x)}</li>`).join("");
-    let h = `<div class="ev2"><div class="ev2-h"><b>실적 근거</b><span>${EVID_ASOF} 기준 · 회사 공시·발표 원문 확인, 제미나이 대조 19/19 일치 · 출처는 맨 아래</span><span class="sp"></span><button type="button" class="tr-btn" id="evAllBtn" aria-pressed="${evAll}">${evAll ? "이 종목 근거로" : "16종목 한눈에"}</button></div>`;
+    let h = `<div class="ev2"><div class="ev2-h"><b>실적 근거</b><span>${evAll ? "엔비디아·마이크론·브로드컴·마벨은 11~12월 발표, 나머지는 " + EVID_ASOF : (st && EVID_NEW[st.tk]) || EVID_ASOF} 기준 · 회사 공시·발표 원문 확인, 제미나이 대조 일치 · 출처는 맨 아래</span><span class="sp"></span><button type="button" class="tr-btn" id="evAllBtn" aria-pressed="${evAll}">${evAll ? "이 종목 근거로" : "16종목 한눈에"}</button></div>`;
     if (evAll) {
       h += `<p class="ev2-sec">${esc(EVID_SECTOR)}</p><div class="ev2-tw"><table class="ev2-t"><thead><tr><th>종목</th><th>구분</th><th>상대강도(11/17)</th><th>회사 고유 위험</th><th>확인할 것</th></tr></thead><tbody>` +
         EVID_ORDER.map((k) => { const x = EVID[k], s2 = STOCKS.find((y) => y.tk === k); return `<tr${s2 ? ` data-ev-sel="${s2.id}"` : ""}><td><b>${k}</b></td><td>${esc(x.grp)}</td><td class="${EVID_RS[k] >= 0 ? "up" : "dn"}">${EVID_RS[k] > 0 ? "+" : ""}${EVID_RS[k].toFixed(1)}</td><td>${esc(x.bear[0])}</td><td>${esc(x.watch)}</td></tr>`; }).join("") +
@@ -3505,8 +3549,9 @@ void main(){
   setInterval(() => relayPush(false), 15000);
   function relayLabel() {
     if (!relayOK) return;
-    const ago = Math.round((Date.now() - relayAt) / 60e3), stale = ago > 15 && (session("us").open || session("kr").open);
-    setLive(stale ? "err" : "on", `집 PC 중계 · ${kStamp(relayAt)} 받음 (${ago < 1 ? "방금" : ago + "분 전"}) · 보기 전용${stale ? " · 집 PC에서 Probe가 꺼져 있어서 갱신이 멈춘 것 같아요" : ""}`);
+    const ago = Math.round((Date.now() - relayAt) / 60e3), stale = ago > 1440 || (ago > 15 && (session("us").open || session("kr").open));
+    const agoTx = ago < 1 ? "방금" : ago < 60 ? `${ago}분 전` : ago < 1440 ? `${Math.floor(ago / 60)}시간 전` : `${Math.floor(ago / 1440)}일 전`;
+    setLive(stale ? "err" : "on", `집 PC 중계 · ${kStamp(relayAt)} 받음 (${agoTx}) · 보기 전용${stale ? " · 집 PC의 Claude 앱에서 Probe를 열면 최신 시세로 바뀌어요" : ""}`);
   }
   setInterval(relayLabel, 30000);
   async function relayListen() {
@@ -3516,6 +3561,7 @@ void main(){
     for (const mk of ["us", "kr"]) db.collection("live").doc("daily-" + mk).onSnapshot((snap) => {
       const x = snap && snap.data && snap.data(); if (!x || !x.rows || tossOK) return;
       Object.entries(x.rows).forEach(([tk, str]) => { const st = STOCKS.find((y) => y.tk === tk); if (st && str) { try { applyDaily(st, toCandles(str)); st.src = "relay"; } catch (e) {} } });
+      mergeQuotes();
       relayOK = true; relayAt = Math.max(relayAt, x.at || 0); relayLabel(); redraw();
     }, () => {});
     db.collection("live").doc("quotes").onSnapshot((snap) => {
@@ -3652,6 +3698,65 @@ void main(){
     }
     setTimeout(() => (btn.textContent = "문장 복사"), 2200);
   });
+})();
+</script>
+<script>
+// 버튼 효과. 주문·확인 버튼은 자리나 크기가 바뀌면 잘못 누를 수 있어 빛만 줍니다. 누르는 동작 자체는 늦추지 않아요.
+(() => {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const SEL = "button, a.mk-link", SKIP = ".lens", STILL = ".tr-card, .tr-confirm, .tr-banner, #trBox, .wpet";
+  const pick = (e) => { const b = e.target.closest && e.target.closest(SEL); return b && !b.disabled && !b.matches(SKIP) ? b : null; };
+  const pos = (b, e) => { const r = b.getBoundingClientRect(), k = r.width / (b.offsetWidth || r.width) || 1; return [(e.clientX - r.left) / k - b.clientLeft, (e.clientY - r.top) / k - b.clientTop, r.width / k, r.height / k]; };
+  const glow = (b, on) => b.animate([{ "--bg-a": getComputedStyle(b).getPropertyValue("--bg-a") || "0%" }, { "--bg-a": on ? "30%" : "0%" }], { duration: on ? 160 : 420, easing: "ease-out", fill: "forwards" });
+  let hot = null, held = null;
+  const leave = () => { if (hot) glow(hot, false); hot = null; };
+  addEventListener("pointermove", (e) => {
+    if (e.pointerType === "touch") return;
+    const b = pick(e);
+    if (b !== hot) { leave(); if (b) { b.classList.add("bfx"); hot = b; glow(b, true); } }
+    if (b) { const [x, y] = pos(b, e); b.style.setProperty("--bx", x + "px"); b.style.setProperty("--by", y + "px"); }
+  }, { passive: true });
+  document.documentElement.addEventListener("pointerleave", leave);
+  addEventListener("pointerdown", (e) => {
+    const b = pick(e); if (!b) return; b.classList.add("bfx");
+    const [x, y, w, h] = pos(b, e), R = Math.hypot(Math.max(x, w - x), Math.max(y, h - y));
+    b.style.setProperty("--rp-x", x + "px"); b.style.setProperty("--rp-y", y + "px");
+    b.animate([{ "--rp-r": "0px", "--rp-a": "34%" }, { "--rp-r": R + "px", "--rp-a": "0%" }], { duration: 620, easing: "cubic-bezier(.2,.7,.3,1)" });
+    if (!b.closest(STILL)) { held = b; b.animate([{ scale: 1 }, { scale: 0.95 }], { duration: 110, easing: "ease-out", fill: "forwards", id: "press" }); }
+  }, { passive: true });
+  const up = () => { if (!held) return; const b = held; held = null; b.getAnimations().filter((a) => a.id === "press").forEach((a) => a.cancel()); b.animate([{ scale: 0.95 }, { scale: 1.035, offset: 0.45 }, { scale: 0.992, offset: 0.75 }, { scale: 1 }], { duration: 420, easing: "ease-out" }); };
+  addEventListener("pointerup", up); addEventListener("pointercancel", up);
+
+  // 자석: 마우스가 80px 안에 오면 최대 30% 끌려오고 안쪽 글자는 조금 더, 떠나면 통통 튀며 제자리 (웹 효과 실험실과 같은 값)
+  const mags = ["chatFab", "nwPill"].map((id) => document.getElementById(id)).filter(Boolean).map((b) => {
+    const s = document.createElement("span"); s.className = "mg-in"; s.append(...b.childNodes); b.append(s);
+    return { b, s, x: 0, y: 0, vx: 0, vy: 0, tx: 0, ty: 0 };
+  });
+  let raf = 0, last = 0;
+  const step = (t) => {
+    const k = Math.min(3, (t - last) / 16.67 || 1); last = t; let live = false;
+    for (const m of mags) {
+      for (const a of ["x", "y"]) { const v = "v" + a; m[v] += (m["t" + a] - m[a]) * 0.14 * k; m[v] *= Math.pow(0.76, k); m[a] += m[v] * k; }
+      const rest = Math.abs(m.tx - m.x) + Math.abs(m.ty - m.y) + Math.abs(m.vx) + Math.abs(m.vy) < 0.05;
+      if (rest) { m.x = m.tx; m.y = m.ty; m.vx = m.vy = 0; } else live = true;
+      m.b.style.translate = m.x || m.y ? `${m.x.toFixed(2)}px ${m.y.toFixed(2)}px` : ""; m.s.style.translate = m.x || m.y ? `${(m.x * 0.5).toFixed(2)}px ${(m.y * 0.5).toFixed(2)}px` : "";
+    }
+    raf = live ? requestAnimationFrame(step) : 0;
+  };
+  const wake = () => { if (!raf) { last = performance.now(); raf = requestAnimationFrame(step); } };
+  addEventListener("pointermove", (e) => {
+    if (e.pointerType === "touch") return;
+    for (const m of mags) {
+      const r = m.b.getBoundingClientRect(); let tx = 0, ty = 0;
+      if (r.width) {
+        const l = r.left - m.x, t = r.top - m.y, ox = Math.max(l - e.clientX, 0, e.clientX - l - r.width), oy = Math.max(t - e.clientY, 0, e.clientY - t - r.height);
+        const near = Math.max(0, 1 - Math.hypot(ox, oy) / 80), pull = 0.3 * Math.min(1, near * 1.6);
+        tx = Math.max(-26, Math.min(26, (e.clientX - l - r.width / 2) * pull)); ty = Math.max(-22, Math.min(22, (e.clientY - t - r.height / 2) * pull));
+      }
+      if (tx !== m.tx || ty !== m.ty) { m.tx = tx; m.ty = ty; wake(); }
+    }
+  }, { passive: true });
+  document.documentElement.addEventListener("pointerleave", () => { mags.forEach((m) => { m.tx = m.ty = 0; }); wake(); });
 })();
 </script>
 <script>window.WAFER_PET_RIGHT = 120; window.WAFER_PET_BOTTOM = 6;</script>

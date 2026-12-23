@@ -19,7 +19,11 @@ for (const n of J.news) {
   if (!n.src.every((s) => /^https:\/\//.test(s[1]))) add("출처", `${n.id}: 주소 이상`);
 }
 const imgs = J.news.map((n) => n.img).filter(Boolean); if (new Set(imgs).size !== imgs.length) add("사진", "같은 사진이 두 번 쓰임");
-for (const q of J.quotes) if (age(q[3]) > 5) add("종가", `${q[0]} ${q[3]} 종가라 오래됨`);
+// 지금 나와 있어야 할 가장 최근 종가일(주말 제외). 한국은 16:30 이후 그날 것, 미국은 다음 날 08:00(KST) 이후 전날 것. 공휴일 휴장이면 이 경고는 무시.
+const KR = ["코스피", "코스닥", "삼성전자", "SK하이닉스", "한미반도체"];
+const lastDay = (readyMin, back) => { let t = today - back * DAY; if (now.getUTCHours() * 60 + now.getUTCMinutes() < readyMin) t -= DAY; while ([0, 6].includes(new Date(t).getUTCDay())) t -= DAY; return Math.round((today - t) / DAY); };
+const want = { kr: lastDay(16 * 60 + 30, 0), us: lastDay(8 * 60, 1) };
+for (const q of J.quotes) { const w = KR.includes(q[0]) ? want.kr : want.us; if (age(q[3]) > w) add("종가", `${q[0]} ${q[3]} 종가인데 더 새로운 종가(${new Date(today - w * DAY).toISOString().slice(5, 10).replace("-", "/")})가 나와 있을 때임`); }
 for (const s of J.steps) if (s.when && Date.parse(s.when + ":00+09:00") < Date.now()) add("일정", `마감 지남: ${s.title}`);
 if (!J.export) add("수출 그래프", "JSON에 export가 없음");
 else {
