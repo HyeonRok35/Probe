@@ -53,6 +53,8 @@ else {
       });
       q("h1,h2,h3,p,td,li").forEach((e) => { if (e.offsetWidth && !e.closest(".ticker") && e.getBoundingClientRect().right > innerWidth + 2 && !e.closest("table")) o.push(`화면 밖으로 나간 글: ${e.textContent.slice(0, 30)}`); });
       if (!document.getElementById("wafer").getContext("webgl2")) o.push("3D 웨이퍼가 켜지지 않음(2D로 표시됨)");
+      const P = window.WaferPet;
+      if (!P) o.push("웨이퍼 캐릭터가 안 나옴"); else { const b = P.el.getBoundingClientRect(); if (b.left < -5 || b.right > innerWidth + 5 || b.bottom > innerHeight + 5) o.push("웨이퍼 캐릭터가 화면 밖에 있음"); if ((P.clips || []).length < 30) o.push("웨이퍼 동작 그림이 모자람"); }
       const v = window.__voiceScript ? window.__voiceScript() : [];
       if (v.length !== q("#dies .die").length + 2) o.push(`음성 대본 줄 수 이상 ${v.length}`);
       v.forEach((l) => { const m = l.text.match(/[%$→<>~…]|undefined|NaN/); if (m) o.push(`음성 대본에 읽기 어려운 기호 "${m[0]}": ${l.text.slice(0, 40)}`); });

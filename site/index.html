@@ -1804,13 +1804,16 @@ void main(){
       cur = i; const l = lines[i];
       $("vNow").innerHTML = `<i>${i + 1}/${lines.length}</i>`; $("vNow").append(l.title);
       $("vText").textContent = l.text; $("vText").scrollTop = 0;
+      if (!box.hidden) window.WAFER_PET_BOTTOM = innerHeight - box.getBoundingClientRect().top + 4;
       $("vBar").style.width = ((i + 1) / lines.length) * 100 + "%";
       $("vPrev").disabled = i === 0; $("vNext").disabled = i === lines.length - 1;
       speakingId = l.id || null;
       diesEl.querySelectorAll(".die").forEach((d) => d.classList.toggle("speaking", !!l.id && d.dataset.id === l.id));
       if (l.id && !dive.to) select(l.id);
     }
-    function close() { run++; box.hidden = true; speakingId = null; diesEl.querySelectorAll(".speaking").forEach((d) => d.classList.remove("speaking")); }
+    const PB = window.WAFER_PET_BOTTOM ?? 6;
+    const pet = (on) => { const b = box.getBoundingClientRect(); window.WAFER_PET_BOTTOM = box.hidden ? PB : innerHeight - b.top + 4; if (window.WaferPet) WaferPet.talk(on, b.left + b.width * 0.72); }; // 웨이퍼가 재생 바 위로 올라가 같이 말함
+    function close() { run++; box.hidden = true; pet(false); speakingId = null; diesEl.querySelectorAll(".speaking").forEach((d) => d.classList.remove("speaking")); }
     async function play(i) {
       const me = ++run;
       box.hidden = false; show(i); $("vPlay").textContent = "잠깐 멈춤";
@@ -1827,7 +1830,7 @@ void main(){
       }
     }
     tts.onLine(({ id }) => { const m = /^L(\d+)$/.exec(id || ""); if (m && !box.hidden) show(Number(m[1])); });
-    tts.onState((x) => { state = x.state; $("vPlay").textContent = state === "paused" || state === "idle" ? "이어 듣기" : "잠깐 멈춤"; });
+    tts.onState((x) => { state = x.state; $("vPlay").textContent = state === "paused" || state === "idle" ? "이어 듣기" : "잠깐 멈춤"; pet(state === "speaking"); });
     btn.onclick = () => play(0);
     $("vPrev").onclick = () => play(Math.max(0, cur - 1));
     $("vNext").onclick = () => play(Math.min(lines.length - 1, cur + 1));
@@ -3611,7 +3614,7 @@ void main(){
       wrap.hidden = !loaded || !items.length;
       pill.classList.toggle("quiet", !fresh.length);
       tx.textContent = fresh.length ? "신규 소식이 있어요!" : "지난 소식 보기";
-      if (fresh.length && window.WaferPet && !render.told) { render.told = true; setTimeout(() => { WaferPet.mood("surprised", 1500); WaferPet.say(`새 소식 ${fresh.length}건 왔어!`, 3000); }, 4500); }
+      if (fresh.length && window.WaferPet && !render.told) { render.told = true; setTimeout(() => { WaferPet.mood("star", 2400); WaferPet.say(`새 소식 ${fresh.length}건 왔어!`, 3000); }, 4500); }
       nEl.textContent = fresh.length ? String(fresh.length) : ""; nEl.hidden = !fresh.length;
       pill.setAttribute("aria-label", fresh.length ? `신규 소식 ${fresh.length}건 보기` : "지난 소식 보기");
       list.innerHTML = items.length ? items.map((x) => {
