@@ -192,11 +192,13 @@ section.block { padding-block: 56px; border-top: 1px solid var(--line); }
 .die {
   --c: var(--bin1);
   position: relative; border: 1px solid var(--line); background: var(--panel);
-  padding: 20px 20px 18px; display: grid; grid-template-rows: auto auto 1fr auto; gap: 10px; min-width: 0;
+  padding: 20px 20px 18px; display: flex; flex-direction: column; gap: 10px; min-width: 0;
   clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 0 100%);
   transition: border-color .25s, transform .25s, background .25s;
   cursor: pointer;
 }
+.die > * { flex: none; }
+.die > .die-src { margin-top: auto; }
 .die::after {
   content: ""; position: absolute; top: 0; right: 0; width: 23px; height: 1px; background: var(--line);
   transform-origin: right top; transform: translate(0, 0) rotate(45deg) translate(0, 0); right: -4px; top: 7px;
@@ -778,7 +780,11 @@ footer a { color: var(--fg-2); }
   .chat-fab span { display: none; }
   .chat-fab { padding: 13px; }
   .hero { padding-block: 28px 20px; }
-  .status .hide-sm { display: none; }
+  .status .hide-sm, .mark br, .mark span { display: none; }
+  .mark b { white-space: nowrap; }
+  .mk-link svg { display: none; }
+  .topbar .wrap { flex-wrap: nowrap; padding-block: 8px; gap: 10px; }
+  .status { flex-wrap: nowrap; gap: 12px; align-items: center; white-space: nowrap; }
   .axis.y { display: none; }
   .flow { grid-template-columns: minmax(0, 1fr); }
   .flow li { border-right: 0; border-bottom: 1px solid var(--line); }
@@ -812,6 +818,40 @@ footer a { color: var(--fg-2); }
 .pic.sm::after { box-shadow: none; }
 li.has-pic { display: flex !important; gap: 10px; align-items: flex-start; }
 li.has-pic .nw-c { min-width: 0; flex: 1; }
+/* 다이 안에서 열리는 기사 */
+.inchip { --c: var(--bin1); position: absolute; inset: 4.5%; z-index: 4; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; overflow: hidden;
+  background: color-mix(in srgb, var(--panel) 93%, transparent); border: 1px solid var(--c); border-radius: 6px; box-shadow: 0 24px 60px -18px rgba(0,0,0,.6);
+  animation: chipIn .42s cubic-bezier(.2,.85,.25,1) both; }
+.inchip .fw-bar { cursor: default; touch-action: auto; user-select: auto; }
+.inchip .fw-bar button { font: 700 12px var(--font-mono); color: var(--fg); border: 1px solid var(--line); padding: 6px 10px; white-space: nowrap; }
+.inchip .fw-body { overscroll-behavior: contain; align-content: start; }
+.fw-body { grid-auto-rows: max-content; }
+.inchip .pic { aspect-ratio: 2.4 / 1; }
+.chip-fail { font: 500 11.5px var(--font-mono); color: var(--hot); border: 1px solid var(--hot); padding: 6px 9px; border-radius: 4px; }
+.inchip.out { animation: chipOut .2s ease both; }
+@keyframes chipIn { from { opacity: 0; transform: scale(.86); clip-path: inset(46% 0 46% 0); } to { opacity: 1; transform: none; clip-path: inset(0); } }
+@keyframes chipOut { to { opacity: 0; transform: scale(.9); } }
+.station.diving .reticle-corners, .station.diving .axis { opacity: 0; }
+.reticle-corners, .axis { transition: opacity .3s; }
+@media (max-width: 520px) { .inchip { inset: 0 0 auto; height: min(540px, 74vh); background: var(--panel); } .inchip .fw-bar span { font-size: 10px; } }
+
+/* 음성 브리핑 */
+.voice-btn { margin-top: 16px; display: inline-flex; align-items: center; gap: 10px; padding: 11px 16px; border-radius: 10px; border: 1px solid var(--amber); background: color-mix(in srgb, var(--amber) 12%, transparent); color: var(--fg); font: 700 14px var(--font-body); cursor: pointer; }
+.voice-btn[hidden], .voice[hidden] { display: none; }
+.voice-btn:hover { background: color-mix(in srgb, var(--amber) 22%, transparent); }
+.voice-btn small { font: 500 12px var(--font-mono); color: var(--fg-2); }
+.voice-btn svg { width: 16px; height: 16px; fill: var(--amber); }
+.voice { position: fixed; z-index: 34; left: 50%; bottom: 20px; transform: translateX(-50%); width: min(620px, calc(100vw - 150px)); display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--amber); background: var(--panel); box-shadow: 0 24px 60px -16px rgba(0,0,0,.55); }
+.voice-row { display: flex; align-items: center; gap: 6px; }
+.voice-row button { min-width: 36px; height: 34px; padding: 0 9px; border-radius: 8px; border: 1px solid var(--line); background: transparent; color: var(--fg); font: 700 12px var(--font-mono); cursor: pointer; white-space: nowrap; }
+.voice-row button:hover { border-color: var(--amber); }
+.voice-row button:disabled { opacity: .4; cursor: default; }
+.voice-now { flex: 1; min-width: 0; font-size: 13.5px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-inline: 6px; }
+.voice-now i { font: 500 11px var(--font-mono); color: var(--amber); margin-right: 8px; }
+.voice p { margin: 0; font-size: 13px; line-height: 1.55; color: var(--fg-2); max-height: 4.7em; overflow-y: auto; }
+.voice-bar { height: 2px; background: var(--line); } .voice-bar i { display: block; height: 100%; width: 0; background: var(--amber); transition: width .4s; }
+.die.speaking { border-color: var(--amber); box-shadow: inset 0 0 0 1px var(--amber); }
+@media (max-width: 620px) { .voice { width: calc(100vw - 24px); bottom: 76px; } }
 </style>
 
 <header class="topbar">
@@ -822,7 +862,7 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
     </a>
     <div class="status" aria-live="off">
       <span><span class="dot"></span>KST <em id="clock">--:--:--</em></span>
-      <span>다음 브리핑 <em id="nextRun">--:--:--</em></span>
+      <span class="hide-sm">다음 브리핑 <em id="nextRun">--:--:--</em></span>
       <span class="hide-sm">확인 시각 <em>12.23 07:00</em></span>
       <a class="mk-link" id="mkLink" href="#market"><b>MARKET</b><span>반도체 주가 차트</span><svg viewBox="0 0 30 16" aria-hidden="true"><path d="M1 13 L7 9 L12 11 L18 4 L23 7 L29 2"/></svg></a>
     </div>
@@ -834,18 +874,32 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
   <div class="ticker-view"><div class="ticker-track" id="tickerTrack"></div></div>
 </div>
 
+<section class="voice" id="voice" aria-label="음성 브리핑" hidden>
+  <div class="voice-row">
+    <button type="button" id="vPrev" aria-label="이전 소식">◀◀</button>
+    <button type="button" id="vPlay">잠깐 멈춤</button>
+    <button type="button" id="vNext" aria-label="다음 소식">▶▶</button>
+    <div class="voice-now" id="vNow"></div>
+    <button type="button" id="vRate" aria-label="읽는 속도">1.0×</button>
+    <button type="button" id="vStop" aria-label="음성 브리핑 끝내기">×</button>
+  </div>
+  <div class="voice-bar"><i id="vBar"></i></div>
+  <p id="vText"></p>
+</section>
+
 <main id="top">
   <section class="hero">
     <div class="wrap">
       <div>
         <div class="eyebrow">Morning Probe · 12월 23일 수요일 판</div>
         <h1>오늘 웨이퍼에서 <span class="num">7</span>개 다이가<br>검사를 통과했습니다</h1>
-        <p class="lede">반도체 웨이퍼가 출하 전에 프로브 검사를 거치듯, 이 에이전트는 매일 아침 뉴스를 한 장씩 찍어 봅니다. 원문 기사를 직접 열어 숫자를 대조하고, 이미 보낸 소식은 걸러 내고, 남은 것만 다이 하나에 하나씩 올립니다. <span id="ledeHint">빛나는 다이에 마우스를 올리고, 눌러 보세요.</span></p>
+        <p class="lede">반도체 웨이퍼가 출하 전에 프로브 검사를 거치듯, 이 에이전트는 매일 아침 뉴스를 한 장씩 찍어 봅니다. 원문 기사를 직접 열어 숫자를 대조하고, 이미 보낸 소식은 걸러 내고, 남은 것만 다이 하나에 하나씩 올립니다. <span id="ledeHint">빛나는 다이를 누르면 칩 속으로 들어가 기사를 읽을 수 있습니다.</span></p>
         <div class="yield" aria-label="오늘 검사 결과 요약">
           <div><small>Pass die</small><strong>7</strong></div>
           <div><small>열린 일정</small><strong id="openCount">4</strong></div>
           <div><small>중복 제거 기록</small><strong>58</strong></div>
         </div>
+        <button class="voice-btn" id="voiceBtn" type="button" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>오늘 뉴스 듣기 <small id="voiceLen"></small></button>
       </div>
 
       <div class="station">
@@ -855,7 +909,7 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
             <span class="lens-top"><b id="lensBin"></b><span id="lensCoord"></span></span>
             <span class="lens-title" id="lensTitle"></span>
             <span class="lens-sub" id="lensSub"></span>
-            <span class="lens-go">눌러서 자세히 보기 ↓</span>
+            <span class="lens-go">눌러서 칩 속으로 들어가기</span>
           </button>
           <div class="reticle-corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
           <span class="axis x" aria-hidden="true">X →  300 mm · NOTCH 6:00</span>
@@ -889,20 +943,22 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
   </section>
 
   <section class="block" id="export">
-    <div class="wrap export">
+    <!--EXPORT-->
+    <div class="wrap export" data-asof="2026-12-21">
       <div>
-        <div class="eyebrow">10월 반도체 수출</div>
-        <div class="big-num">564.4<small>억 달러</small></div>
-        <p>1년 전 같은 달보다 259.4% 늘었습니다. 막대 길이는 같은 눈금 위에 그렸고, 작년 10월 값은 증가율로 거꾸로 계산한 추정치입니다. 같은 달 전체 수출 1,152.8억 달러 가운데 약 49%가 반도체였습니다.</p>
+        <div class="eyebrow">12월 1~20일 반도체 수출</div>
+        <div class="big-num">393<small>억 달러</small></div>
+        <p>1년 전 같은 기간보다 237.3% 늘었습니다. 관세청이 발표한 잠정치이고, 작년 값은 증가율로 거꾸로 계산한 추정치입니다. 같은 기간 전체 수출 789억 달러 가운데 49.8%가 반도체였습니다.</p>
       </div>
       <div>
         <div class="bars">
-          <div class="bar-row"><span>2025.10</span><div class="bar-track"><div class="bar-fill" style="--c:var(--fg-3);--w:26.15%"><b>약 157</b></div></div></div>
-          <div class="bar-row now"><span>2026.10</span><div class="bar-track"><div class="bar-fill" style="--c:var(--bin3);--w:94.07%"><b>564.4</b></div></div></div>
+          <div class="bar-row"><span>2025.12</span><div class="bar-track"><div class="bar-fill" style="--c:var(--fg-3);--w:29.12%"><b>약 116.5</b></div></div></div>
+          <div class="bar-row now"><span>2026.12</span><div class="bar-track"><div class="bar-fill" style="--c:var(--bin3);--w:98.25%"><b>393</b></div></div></div>
         </div>
-        <div class="scale" aria-hidden="true"><span></span><div><span>0</span><span>150</span><span>300</span><span>450</span><span>600억$</span></div></div>
+        <div class="scale" aria-hidden="true"><span></span><div><span>0</span><span>100</span><span>200</span><span>300</span><span>400억$</span></div></div>
       </div>
     </div>
+    <!--/EXPORT-->
   </section>
 
   <section class="block" id="traveler">
@@ -1045,7 +1101,7 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
         <li>엔비디아 12/21 종가: <a href="https://unusualwhales.com/news/nvidia-falls-as-congress-sends-chip-export-controls-to-trump-2026-12-22" target="_blank" rel="noopener">Unusual Whales</a></li>
         <li>한국 12/22 마감: <a href="https://www.fnnews.com/news/202612221634564611" target="_blank" rel="noopener">파이낸셜뉴스</a></li>
       </ol>
-      <h4>수출 차트</h4><ol><li>산업통상자원부 발표 인용: <a href="https://zdnet.co.kr/view?no=20261101235028" target="_blank" rel="noopener">지디넷코리아 11/1</a>, <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1432880" target="_blank" rel="noopener">연합뉴스 11/1</a></li></ol>
+      <h4>수출 차트</h4><ol><li>12월 1~20일 수출: <a href="https://www.newspim.com/news/view/20261221000148" target="_blank" rel="noopener">뉴스핌 12/21</a></li></ol>
       <h4>일정</h4><ol><li>아침 브리핑이 공고문에서 확인해 기록한 내용</li></ol></div>
     </div>
     <div class="foot-note">모든 수치는 각 기사 원문 표기를 그대로 옮겼습니다. 주가·시장 이야기는 공부용 정리이며 투자 조언이 아닙니다.</div>
@@ -1064,19 +1120,20 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
 
   // 다이 좌표(x,y)는 웨이퍼 중심 기준 칸 수입니다.
   const NEWS = [
-    {id: "nvexp", img: "wm/nvexp-0270f9.jpg", tag: "NVDA", bin: 3, x: -1, y: -3, date: "12.23", stage: "design", issue: "수출통제법 통과에 하루 4%대 하락", title: "엔비디아, 수출통제법에 장중 -4.45%… 중국 매출 비중은 9.5%", short: "월요일 종가 $141.44, 화요일 오후 3시 -4.45%", facts: ["엔비디아는 12/21(월) <b>$141.44</b>로 마감했습니다.", "12/22 미국 시간 오후 3시 기준 <b>-4.45%</b>였습니다(종가 아님).", "10-Q 기준 직전 분기 중국·홍콩 매출은 <b>110.5억 달러</b>로 전체 1,158.4억 달러의 약 <b>9.5%</b>입니다.", "같은 시각 AMD <b>-6.80%</b>, 마벨 <b>-8.43%</b>로 엔비디아보다 더 크게 빠졌습니다."], why: "중국 비중은 한 자릿수지만 중국 시장 복귀 기대가 사라진 점이 주가에 반영됐습니다.", src: [["Unusual Whales", "https://unusualwhales.com/news/nvidia-falls-as-congress-sends-chip-export-controls-to-trump-2026-12-22"], ["StockTitan 12/22", "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"], ["vlsi.kr", "https://www.vlsi.kr/en/why-nvidia-stock-falling-export-controls-china-en/"]], photo: {"by": "Pronoia", "lic": "CC0 1.0", "page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_-_Nvidia_Keynote_-_CES_2025_Las_Vegas_%281%29.jpg", "what": "CES 2025 엔비디아 기조연설의 젠슨 황"}},
-    {id: "chiplaw2", img: "wm/chiplaw2-89e9e9.jpg", tag: "EXPORT", bin: 4, x: 2, y: -4, date: "12.23", stage: "trade", issue: "블랙웰 중국 수출 금지, H200도 미국 판매량 50% 상한", title: "수출통제법 하원 331대 0 통과… 트럼프 서명만 남아", short: "제프리스 \"엔비디아 내년 데이터센터 매출 최대 440억 달러 위험\"", facts: ["하원이 <b>331대 0</b>으로 통과시켰고, 백악관은 서명 여부를 아직 밝히지 않았습니다.", "블랙웰급 칩은 중국 수출이 <b>금지</b>되고, H200급은 중국·마카오 판매량이 미국 판매량의 <b>50%</b>를 넘지 못합니다.", "MATCH법은 <b>150일</b> 안에 일본·네덜란드와 장비 통제를 맞추지 못하면 외국산 장비에도 미국 통제를 적용합니다.", "제프리스는 이 법과 최근 규제로 엔비디아의 내년 데이터센터 매출 <b>최대 440억 달러</b>가 위험해질 수 있다고 봤습니다(FT 보도)."], why: "규제가 행정명령이 아니라 법이 되면 쉽게 바뀌지 않습니다. 칩 설계사뿐 아니라 장비사까지 영향을 받습니다.", src: [["Investing.com 12/22", "https://www.investing.com/news/stock-market-news/whats-in-the-chip-export-bill-who-stands-to-lose-and-will-trump-sign-it-5100785"], ["알자지라 12/21", "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"]], photo: {"by": "Scrumshus", "lic": "Public Domain", "page": "https://commons.wikimedia.org/wiki/File:Capitol-Senate.JPG", "what": "미국 의회 의사당 상원 쪽"}},
-    {id: "kospi22", img: "wm/kospi22-65fb92.jpg", tag: "KOSPI", bin: 3, x: -4, y: -1, date: "12.22", stage: "macro", issue: "외국인 13거래일 연속 순매도", title: "코스피 5,173.41(-2.21%)… SK하이닉스 -5.45%, 외국인 1조 1,435억원 매도", short: "삼성전자 178,500원(-3.83%), SK하이닉스 1,179,000원", facts: ["12/22 코스피는 <b>5,173.41(-2.21%)</b>로 마감했습니다.", "삼성전자 <b>178,500원(-3.83%)</b>, SK하이닉스 <b>1,179,000원(-5.45%)</b>입니다.", "외국인은 <b>1조 1,435억원</b>을 순매도해 <b>13거래일 연속</b> 팔았습니다.", "신한투자증권 김기백은 중국 내 기존 외국 기업 공장 <b>예외 조항</b>으로 국내 대형주 영향은 제한적일 수 있지만 상승 동력이 없었다고 봤습니다."], why: "전날 수출 호조로 오른 만큼을 하루 만에 거의 반납했습니다. 미국 규제가 국내 메모리주에도 심리적으로 번진 날입니다.", src: [["파이낸셜뉴스 12/22", "https://www.fnnews.com/news/202612221634564611"]], photo: {"by": "hyolee2", "lic": "CC BY-SA 3.0 / GFDL", "page": "https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG", "what": "부산의 옛 한국거래소 건물"}},
-    {id: "asml", img: "wm/asml-aeba38.jpg", tag: "EXPORT", bin: 3, x: 1, y: 2, date: "12.23", stage: "foundry", issue: "장비 통제가 동맹국 장비로 확대될 수 있음", title: "ASML \"대체 기술만 키울 수도\"… 장비주 램리서치 -6.1%·ASML -4.45%(장중)", short: "중국은 ASML 매출의 약 20%", facts: ["MATCH법은 ASML의 중국 내 DUV 노광장비 판매·정비를 제한할 수 있습니다. 중국은 ASML 매출의 <b>약 20%</b>입니다.", "ASML은 법안이 \"<b>대체 기술 개발을 앞당길 수 있다</b>\"고 경고했습니다.", "12/22 미국 시간 오후 3시 기준 램리서치 <b>-6.10%</b>, ASML <b>-4.45%</b>였습니다(종가 아님).", "반도체 ETF SMH는 같은 시각 <b>-4.96%</b>였습니다."], why: "장비 통제는 중국에 공장을 둔 삼성·하이닉스의 공정 업그레이드에도 닿을 수 있는 문제라 같이 볼 만합니다.", src: [["Investing.com 12/22", "https://www.investing.com/news/stock-market-news/whats-in-the-chip-export-bill-who-stands-to-lose-and-will-trump-sign-it-5100785"], ["StockTitan 12/22", "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"]], photo: {"by": "A ansems", "lic": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:ASML_headquarters_Veldhoven.jpg", "what": "네덜란드 펠트호번의 ASML 본사"}},
-    {id: "export21", img: "wm/export21-7a751b.jpg", tag: "EXPORT", bin: 1, x: 4, y: 3, date: "12.21", stage: "trade", title: "12월 1~20일 반도체 수출 393억 달러 +237.3%… 전체 수출의 49.8%", short: "전체 수출 789억 달러(+83.5%) 역대 최대", facts: ["관세청 잠정치로 12월 1~20일 수출은 <b>789억 달러(+83.5%)</b>입니다.", "반도체 수출은 <b>393억 달러(+237.3%)</b>로 전체의 <b>49.8%</b>를 차지했습니다.", "1~10일 반도체 수출 증가율(<b>243.8%</b>)과 비슷한 흐름이 이어졌습니다.", "대신증권 이경민은 이 숫자가 <b>메모리 업황 정점 논란을 완화</b>하는 요인이라고 봤습니다."], why: "반도체 수출은 삼성전자·SK하이닉스 4분기 실적을 미리 보여 줍니다. 수출 절반이 반도체라는 쏠림도 함께 볼 점입니다.", src: [["뉴스핌 12/21", "https://www.newspim.com/news/view/20261221000148"], ["서울파이낸스 12/20", "https://www.seoulfn.com/news/articleView.html?idxno=646287"]], photo: {"by": "Martin Pueschel (Eastberliner)", "lic": "CC BY-SA 3.0 / GFDL", "page": "https://commons.wikimedia.org/wiki/File:Korea_busan_pusan_harbour_cargo_container_terminal.JPG", "what": "부산항 컨테이너 터미널"}},
-    {id: "mudrop", img: "wm/mudrop-f54ae7.jpg", tag: "MU", bin: 3, x: -2, y: 4, date: "12.20", stage: "memory", issue: "사상 최대 실적에도 -6.2%. 수출통제·규제가 수요 전망에 영향", title: "마이크론, 사상 최대 실적 다음 날 6.2% 하락… 12/18 종가 $806.37", short: "CEO \"수출통제·데이터센터 규제가 수요 전망에 영향\", 목표가는 엇갈려", facts: ["12/18(금) 마이크론은 <b>$806.37(-6.22%)</b>로 마감했고, 장중엔 <b>-11.1%</b>까지 밀렸습니다.", "다음 분기 전분기 대비 성장률이 이번 분기 <b>17.3%</b>에서 <b>6.9%</b>로 꺾인다는 점이 부담이었습니다.", "JP모건은 목표가를 <b>$1,540→$1,075</b>, 모건스탠리는 <b>$1,080→$1,000</b>으로 내렸고, 둘 다 '비중확대'는 유지했습니다.", "산제이 메로트라 CEO는 수출통제·데이터센터 규제가 <b>수요 전망에 영향</b>을 줬다고 밝혔습니다."], why: "숫자는 최고인데 주가가 빠졌다는 건 시장이 '지금'보다 '다음 분기 수요'를 본다는 뜻입니다. 국내 메모리주도 같은 시선을 받습니다.", src: [["파이낸셜뉴스 12/19", "https://www.fnnews.com/news/202612191726480618"], ["Motley Fool 12/18 마감", "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/"], ["Reuters(야후) 12/18", "https://finance.yahoo.com/markets/stocks/articles/equities-climb-broad-rally-micron-200040019.html"]], photo: {"by": "Micron Technology", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Sanjay_Mehrotra_-_Micron.png", "what": "마이크론 CEO 산제이 메로트라"}},
+    {id: "nvexp", img: "wm/nvexp-0270f9.jpg", tag: "NVDA", bin: 1, x: -1, y: -3, date: "12.23", stage: "design", issue: "수출통제법 통과에 하루 4%대 하락", title: "엔비디아, 수출통제법에 장중 -4.45%… 중국 매출 비중은 9.5%", short: "월요일 종가 $141.44, 화요일 오후 3시 -4.45%", facts: ["엔비디아는 12/21(월) <b>$141.44</b>로 마감했습니다.", "12/22 미국 시간 오후 3시 기준 <b>-4.45%</b>였습니다(종가 아님).", "10-Q 기준 직전 분기 중국·홍콩 매출은 <b>110.5억 달러</b>로 전체 1,158.4억 달러의 약 <b>9.5%</b>입니다.", "같은 시각 AMD <b>-6.80%</b>, 마벨 <b>-8.43%</b>로 엔비디아보다 더 크게 빠졌습니다."], why: "중국 비중은 한 자릿수지만 중국 시장 복귀 기대가 사라진 점이 주가에 반영됐습니다.", src: [["Unusual Whales", "https://unusualwhales.com/news/nvidia-falls-as-congress-sends-chip-export-controls-to-trump-2026-12-22"], ["StockTitan 12/22", "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"], ["vlsi.kr", "https://www.vlsi.kr/en/why-nvidia-stock-falling-export-controls-china-en/"]], photo: {"by": "Pronoia", "lic": "CC0 1.0", "page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_-_Nvidia_Keynote_-_CES_2025_Las_Vegas_%281%29.jpg", "what": "CES 2025 엔비디아 기조연설의 젠슨 황"}, focus: "50% 100%"},
+    {id: "chiplaw2", img: "wm/chiplaw2-89e9e9.jpg", tag: "EXPORT", bin: 3, x: 2, y: -4, date: "12.23", stage: "trade", issue: "블랙웰 중국 수출 금지, H200도 미국 판매량 50% 상한", title: "수출통제법 하원 331대 0 통과… 트럼프 서명만 남아", short: "제프리스 \"엔비디아 내년 데이터센터 매출 최대 440억 달러 위험\"", facts: ["하원이 <b>331대 0</b>으로 통과시켰고, 백악관은 서명 여부를 아직 밝히지 않았습니다.", "블랙웰급 칩은 중국 수출이 <b>금지</b>되고, H200급은 중국·마카오 판매량이 미국 판매량의 <b>50%</b>를 넘지 못합니다.", "MATCH법은 <b>150일</b> 안에 일본·네덜란드와 장비 통제를 맞추지 못하면 외국산 장비에도 미국 통제를 적용합니다.", "제프리스는 이 법과 최근 규제로 엔비디아의 내년 데이터센터 매출 <b>최대 440억 달러</b>가 위험해질 수 있다고 봤습니다(FT 보도)."], why: "규제가 행정명령이 아니라 법이 되면 쉽게 바뀌지 않습니다. 칩 설계사뿐 아니라 장비사까지 영향을 받습니다.", src: [["Investing.com 12/22", "https://www.investing.com/news/stock-market-news/whats-in-the-chip-export-bill-who-stands-to-lose-and-will-trump-sign-it-5100785"], ["알자지라 12/21", "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"]], photo: {"by": "Scrumshus", "lic": "Public Domain", "page": "https://commons.wikimedia.org/wiki/File:Capitol-Senate.JPG", "what": "미국 의회 의사당 상원 쪽"}},
+    {id: "kospi22", img: "wm/kospi22-65fb92.jpg", tag: "KOSPI", bin: 1, x: -4, y: -1, date: "12.22", stage: "macro", issue: "외국인 13거래일 연속 순매도", title: "코스피 5,173.41(-2.21%)… SK하이닉스 -5.45%, 외국인 1조 1,435억원 매도", short: "삼성전자 178,500원(-3.83%), SK하이닉스 1,179,000원", facts: ["12/22 코스피는 <b>5,173.41(-2.21%)</b>로 마감했습니다.", "삼성전자 <b>178,500원(-3.83%)</b>, SK하이닉스 <b>1,179,000원(-5.45%)</b>입니다.", "외국인은 <b>1조 1,435억원</b>을 순매도해 <b>13거래일 연속</b> 팔았습니다.", "신한투자증권 김기백은 중국 내 기존 외국 기업 공장 <b>예외 조항</b>으로 국내 대형주 영향은 제한적일 수 있지만 상승 동력이 없었다고 봤습니다."], why: "전날 수출 호조로 오른 만큼을 하루 만에 거의 반납했습니다. 미국 규제가 국내 메모리주에도 심리적으로 번진 날입니다.", src: [["파이낸셜뉴스 12/22", "https://www.fnnews.com/news/202612221634564611"]], photo: {"by": "hyolee2", "lic": "CC BY-SA 3.0 / GFDL", "page": "https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG", "what": "부산의 옛 한국거래소 건물"}},
+    {id: "asml", img: "wm/asml-aeba38.jpg", tag: "EXPORT", bin: 4, x: 1, y: 2, date: "12.23", stage: "foundry", issue: "장비 통제가 동맹국 장비로 확대될 수 있음", title: "ASML \"대체 기술만 키울 수도\"… 장비주 램리서치 -6.1%·ASML -4.45%(장중)", short: "중국은 ASML 매출의 약 20%", facts: ["MATCH법은 ASML의 중국 내 DUV 노광장비 판매·정비를 제한할 수 있습니다. 중국은 ASML 매출의 <b>약 20%</b>입니다.", "ASML은 법안이 \"<b>대체 기술 개발을 앞당길 수 있다</b>\"고 경고했습니다.", "12/22 미국 시간 오후 3시 기준 램리서치 <b>-6.10%</b>, ASML <b>-4.45%</b>였습니다(종가 아님).", "반도체 ETF SMH는 같은 시각 <b>-4.96%</b>였습니다."], why: "장비 통제는 중국에 공장을 둔 삼성·하이닉스의 공정 업그레이드에도 닿을 수 있는 문제라 같이 볼 만합니다.", src: [["Investing.com 12/22", "https://www.investing.com/news/stock-market-news/whats-in-the-chip-export-bill-who-stands-to-lose-and-will-trump-sign-it-5100785"], ["StockTitan 12/22", "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"]], photo: {"by": "A ansems", "lic": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:ASML_headquarters_Veldhoven.jpg", "what": "네덜란드 펠트호번의 ASML 본사"}},
+    {id: "export21", img: "wm/export21-7a751b.jpg", tag: "EXPORT", bin: 3, x: 4, y: 3, date: "12.21", stage: "trade", title: "12월 1~20일 반도체 수출 393억 달러 +237.3%… 전체 수출의 49.8%", short: "전체 수출 789억 달러(+83.5%) 역대 최대", facts: ["관세청 잠정치로 12월 1~20일 수출은 <b>789억 달러(+83.5%)</b>입니다.", "반도체 수출은 <b>393억 달러(+237.3%)</b>로 전체의 <b>49.8%</b>를 차지했습니다.", "1~10일 반도체 수출 증가율(<b>243.8%</b>)과 비슷한 흐름이 이어졌습니다.", "대신증권 이경민은 이 숫자가 <b>메모리 업황 정점 논란을 완화</b>하는 요인이라고 봤습니다."], why: "반도체 수출은 삼성전자·SK하이닉스 4분기 실적을 미리 보여 줍니다. 수출 절반이 반도체라는 쏠림도 함께 볼 점입니다.", src: [["뉴스핌 12/21", "https://www.newspim.com/news/view/20261221000148"], ["서울파이낸스 12/20", "https://www.seoulfn.com/news/articleView.html?idxno=646287"]], photo: {"by": "Martin Pueschel (Eastberliner)", "lic": "CC BY-SA 3.0 / GFDL", "page": "https://commons.wikimedia.org/wiki/File:Korea_busan_pusan_harbour_cargo_container_terminal.JPG", "what": "부산항 컨테이너 터미널"}},
+    {id: "mudrop", img: "wm/mudrop-f54ae7.jpg", tag: "MU", bin: 2, x: -2, y: 4, date: "12.20", stage: "memory", issue: "사상 최대 실적에도 -6.2%. 수출통제·규제가 수요 전망에 영향", title: "마이크론, 사상 최대 실적 다음 날 6.2% 하락… 12/18 종가 $806.37", short: "CEO \"수출통제·데이터센터 규제가 수요 전망에 영향\", 목표가는 엇갈려", facts: ["12/18(금) 마이크론은 <b>$806.37(-6.22%)</b>로 마감했고, 장중엔 <b>-11.1%</b>까지 밀렸습니다.", "다음 분기 전분기 대비 성장률이 이번 분기 <b>17.3%</b>에서 <b>6.9%</b>로 꺾인다는 점이 부담이었습니다.", "JP모건은 목표가를 <b>$1,540→$1,075</b>, 모건스탠리는 <b>$1,080→$1,000</b>으로 내렸고, 둘 다 '비중확대'는 유지했습니다.", "산제이 메로트라 CEO는 수출통제·데이터센터 규제가 <b>수요 전망에 영향</b>을 줬다고 밝혔습니다."], why: "숫자는 최고인데 주가가 빠졌다는 건 시장이 '지금'보다 '다음 분기 수요'를 본다는 뜻입니다. 국내 메모리주도 같은 시선을 받습니다.", src: [["파이낸셜뉴스 12/19", "https://www.fnnews.com/news/202612191726480618"], ["Motley Fool 12/18 마감", "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/"], ["Reuters(야후) 12/18", "https://finance.yahoo.com/markets/stocks/articles/equities-climb-broad-rally-micron-200040019.html"]], photo: {"by": "Micron Technology", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Sanjay_Mehrotra_-_Micron.png", "what": "마이크론 CEO 산제이 메로트라"}, focus: "50% 10%"},
     {id: "tsmcgs", img: "wm/tsmcgs-d69d74.jpg", tag: "TSMC", bin: 4, x: 3, y: -1, date: "12.16", stage: "foundry", title: "골드만삭스 TSMC 목표가 $660→$700… 텍사스에 226억 달러 단지", short: "웨이저자 CEO \"첨단 실리콘에 대한 엄청난 시장 수요\"", facts: ["골드만삭스는 '매수'를 유지하며 목표가를 <b>$660→$700</b>로 올렸습니다.", "2028년 예상 이익의 <b>11배</b>는 AI 건설 한가운데 있는 회사치고 낮은 배수라고 봤습니다.", "TSMC는 텍사스 브라조스 카운티에 <b>226억 달러</b> 규모 단지를 짓습니다."], why: "TSMC가 미국 공장을 늘리면 삼성 파운드리의 미국 고객 확보 경쟁이 더 어려워집니다.", src: [["24/7 Wall St. 12/16", "https://247wallst.com/investing/2026/12/16/immense-market-demand-for-advanced-silicon-says-tsmc-ceo-c-c-wei-taiwan-semiconductor-just-rose-3-as-goldman-sachs-lifts-its-target-to-700/"]], photo: {"by": "Briáxis F. Mendes (孟必思)", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:TSMC_logo_on_Taichung_factory_building.jpg", "what": "대만 타이중 TSMC 공장 건물의 로고"}},
   ];
 
   // 일정: 아침 브리핑 기록(seen.md) 기준. 날짜는 KST.
   const STEPS = [
+    {"step": "S-020", "title": "딥엑스 NPU 피지컬 AI 경진대회 2027", "sub": "신청 12/28~1/8 · 학부생 가능 · 접수가 열리면 링크를 알려 드립니다", "when": "2027-01-08T23:59", "label": "1/8 신청 마감"},
     {"step": "S-030", "title": "KAIST IDEC 15기 시스템반도체설계 교육", "sub": "14기는 11.14 마감됨 · 공고 나오면 브리핑으로 알림", "when": null, "label": "공고 대기"},
-    {"step": "S-040", "title": "KCS 2027 한국반도체학술대회 학생 참가", "sub": "작년엔 12월 중순 공고, 12.19 마감", "when": null, "label": "공고 대기"},
+    {"step": "S-040", "title": "KCS 2027 한국반도체학술대회 학생 참가", "sub": "12/19까지 공고 없음 · 나오면 브리핑으로 알림", "when": null, "label": "공고 대기"},
     {"step": "S-050", "title": "제27회 대한민국 반도체설계대전", "sub": "공고가 나오면 브리핑으로 바로 알려 드립니다", "when": null, "label": "공고 대기"},
   ];
 
@@ -1138,13 +1195,14 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
   const PHOTO_ALIAS = { HYNIX: "DRAM", HBM: "DRAM", RATE: "FED", CPI: "FED", PER: "MARKET", ANT: "MARKET", IPO: "MARKET", SEMI: "WAFER", "AI CHIP": "WAFER", AI: "WAFER", BRIEF: "WAFER", STOCK: "MARKET", SAMSUNG: "SAMSUNG" };
   const photoFor = (tag) => { const t = String(tag || "").toUpperCase(); const k = PHOTOS[t] ? t : (PHOTOS[PHOTO_ALIAS[t]] ? PHOTO_ALIAS[t] : ""); return k ? Object.assign({ file: "photos/" + k.toLowerCase() + ".jpg" }, PHOTOS[k]) : null; };
   const picUrl = (u) => (/^https:\/\//i.test(u || "") ? String(u).replace(/"/g, "%22") : "");
-  const picHTML = (img, tag, cls) => {
+  const picHTML = (img, tag, cls, focus) => {
+    const pos = /^\d{1,3}% \d{1,3}%$/.test(focus || "") ? ` style="object-position:${focus}"` : "";
     const P = photoFor(tag), sm = cls === "sm";
     const gen = /^gen\/[\w.-]+\.jpg$/.test(img || "") ? img : "";
     const wm = /^wm\/[\w.-]+\.jpg$/.test(img || "") ? img : "";
     const src = gen || wm || (P ? P.file : picUrl(img));
     const full = "";
-    return `<figure class="pic${cls ? " " + cls : ""}" aria-hidden="true"><span class="pic-tag">${String(tag || "NEWS").replace(/[<>&"]/g, "")}</span>${gen && !sm ? `<span class="pic-ai">AI 이미지</span>` : ""}${src ? `<img src="${src}"${full ? ` data-full="${full}"` : ""} alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ""}</figure>`;
+    return `<figure class="pic${cls ? " " + cls : ""}" aria-hidden="true"><span class="pic-tag">${String(tag || "NEWS").replace(/[<>&"]/g, "")}</span>${gen && !sm ? `<span class="pic-ai">AI 이미지</span>` : ""}${src ? `<img src="${src}"${pos}${full ? ` data-full="${full}"` : ""} alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ""}</figure>`;
   };
   window.__picHTML = picHTML;
   document.addEventListener("error", (e) => { const t = e.target; if (t && t.tagName === "IMG" && t.parentElement && t.parentElement.classList.contains("pic")) { if (t.dataset.full) { const f = t.dataset.full; delete t.dataset.full; t.src = f; } else t.remove(); } }, true);
@@ -1156,7 +1214,7 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
   diesEl.innerHTML = NEWS.map((n) => `
     <article class="die${n.issue ? " bad" : ""}" tabindex="0" data-id="${n.id}" style="--c:var(${BINS[n.bin].v})">
       <div class="die-top"><span class="bin">BIN ${n.bin} · ${BINS[n.bin].name}</span><span>${coordLabel(n)}</span></div>
-      ${picHTML(n.img, n.tag)}
+      ${picHTML(n.img, n.tag, "", n.focus)}
       <h3>${n.title}</h3>
       ${n.issue ? `<div class="fail-note">FAIL · ${n.issue}</div>` : ""}
       <div>
@@ -1224,8 +1282,7 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
   diesEl.addEventListener("focusin", (e) => { const d = e.target.closest(".die"); if (d) select(d.dataset.id); });
 
   // ── 웨이퍼 캔버스 ──────────────────────
-  const cv = document.getElementById("wafer");
-  const ctx = cv.getContext("2d");
+  let cv = document.getElementById("wafer");
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const N = 13; // 지름 방향 다이 수
   let W = 0, R = 0, cell = 0, dies = [], dpr = 1;
@@ -1235,12 +1292,163 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
   const flashes = new Map();
   const build = { on: !reduce, t0: null, placed: new Set(), bursts: new Map() };
 
+  // ── 3D 웨이퍼(WebGL2) ──────────────────
+  // 2D로 그린 다이 맵(paint)을 무늬로 받아, 빛의 회절색·기울기·확대를 입혀 그립니다. WebGL2가 없으면 null을 돌려주고 2D 그대로 씁니다.
+  const TAN = 0.32, CAM0 = 1 / (TAN * 0.915);
+  function makeWafer3D(canvas) {
+    const g = canvas.getContext("webgl2", { alpha: true, antialias: false, powerPreference: "low-power" });
+    if (!g) return null;
+    const VS = `#version 300 es
+in vec2 a; void main(){ gl_Position = vec4(a, 0., 1.); }`;
+    const FS = `#version 300 es
+precision highp float;
+uniform vec2 uRes, uF; uniform mat3 uR; uniform vec3 uL;
+uniform float uD, uTan, uDisc, uDark, uTime, uCell, uK, uDive;
+uniform sampler2D uTex; out vec4 o;
+float hs(vec2 p){ p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
+vec3 wl(float w){ vec3 x = (vec3(w) - vec3(615., 540., 455.)) / vec3(62., 52., 44.); return exp(-x * x); }
+vec3 grat(float u, float d){ float a = abs(u) * d; return wl(a) + .8 * wl(a / 2.) + .55 * wl(a / 3.); }
+float rim(vec2 p){ return max(length(p) - 1., .03 - length(p - vec2(0., -1.))); }
+float lines(float x, float px){ float w = abs(fract(x) - .5); return (1. - smoothstep(.16, .16 + px + .02, w)) * (1. - smoothstep(.25, .7, px)); }
+void main(){
+  vec2 q = gl_FragCoord.xy / uRes * 2. - 1.;
+  vec3 rd = uR * normalize(vec3(q * uTan, -1.)), ro = vec3(uF, 0.) + uR * vec3(0., 0., uD);
+  vec2 p = (ro - rd * (ro.z / rd.z)).xy;
+  vec2 pb = (ro - rd * ((ro.z + .026) / rd.z)).xy;
+  vec2 ps = (ro - rd * ((ro.z + .2) / rd.z)).xy;
+  float sd = rim(p), px = length(fwidth(p)) * .75 + 1e-6;
+  float top = 1. - smoothstep(-px, px, sd);
+  float side = (1. - smoothstep(-px, px, rim(pb))) * (1. - top);
+  float shade = (1. - smoothstep(-.16, .14, length(ps - vec2(.02, -.05)) - 1.)) * mix(.2, .42, uDark) * (1. - uDive);
+  vec4 tx = texture(uTex, clamp(p * uK + .5, 0., 1.));
+  float chip = smoothstep(.02, .3, tx.a);
+
+  vec2 gc = p / uCell + .5, id = floor(gc), f = fract(gc);
+  float gp = px / uCell;
+  vec2 bev = (smoothstep(.88, .965, f) - smoothstep(.88, .965, 1. - f)) * chip;
+  vec3 n = normalize(vec3(bev * .5, 1.)), V = -rd, L = normalize(uL - vec3(p, 0.));
+  vec3 rr = reflect(rd, n);
+  float s1 = dot(rr.xy, vec2(.78, .62)), s2 = dot(rr.xy, vec2(-.55, .83));
+  float box = exp(-pow((s1 - .17) / .085, 2.)) * .8 + exp(-pow((s1 + .24) / .05, 2.)) * .35 + exp(-pow((s2 + .3) / .16, 2.)) * .3;
+
+  vec2 bl = floor(f * 4.); float v = hs(bl + id * 3.7 + 1.3), v2 = hs(bl * 5.1 + id + 8.2);
+  vec2 bf = fract(f * 4.); float wall = max(smoothstep(.43, .5, abs(bf.x - .5)), smoothstep(.43, .5, abs(bf.y - .5)));
+  float ax = v2 > .5 ? f.x : f.y, ay = v2 > .5 ? f.y : f.x;
+  float cir = lines(ax * 28., gp * 28.) * .5 + lines(ax * 112., gp * 112.) * .4 + lines(ay * 56. + v * 9., gp * 56.) * .35 * step(.45, v);
+  cir *= 1. - wall;
+
+  vec3 base = mix(vec3(.60, .645, .72), vec3(.055, .07, .105), uDark);
+  vec3 col = base + box * mix(vec3(.30, .30, .28), vec3(.30, .36, .46), uDark);
+  col *= mix(1., mix(.86, .72, uDark) + .30 * v, chip * .8);
+  col += (cir - .22 * wall) * chip * mix(.10, .11, uDark);
+  col += dot(bev, normalize(L.xy + 1e-4)) * .16;
+
+  vec2 u = L.xy + V.xy;
+  vec3 dif = grat(u.x, 1750.) * exp(-u.y * u.y * 2.6) + grat(u.y, 1750.) * exp(-u.x * u.x * 2.6) + .45 * grat(dot(u, vec2(.7071)), 2500.);
+  float amt = mix(.18, .52, chip) * mix(.9, 1., v);
+  col = col * (1. - tx.a) + tx.rgb;
+  float solid = smoothstep(.6, .95, tx.a);
+  col += mix(vec3(0.), vec3(cir * .20 - wall * .12), solid);
+  vec3 add = dif * amt * mix(1., .28, solid);
+  col = mix(1. - (1. - clamp(col, 0., 1.)) * (1. - clamp(add * .5, 0., .9)), col + add * .5, uDark);
+  col = mix(col, col * (.55 + .8 * clamp(add, 0., 1.)) , (1. - uDark) * .5 * (1. - solid) * clamp(dot(add, vec3(.6)), 0., 1.));
+  float run = smoothstep(.97, 1., sin(ay * 14. - uTime * 2.4 + v * 40.)) * lines(ax * 28., gp * 28.) * (1. - wall);
+  col += run * uDive * chip * vec3(.9, .8, .55);
+  col += smoothstep(.022, 0., abs(sd + .012)) * mix(.12, .22, uDark) * (.4 + box) * (1. - uDive);
+
+  vec3 sc = mix(vec3(.42, .46, .54), vec3(.16, .2, .28), uDark) + .35 * pow(max(0., dot(normalize(vec3(pb, .3)), normalize(uL))), 3.);
+  float a = max(top, side);
+  vec3 c = (clamp(col, 0., 1.) * top + sc * side);
+  float A = a + (1. - a) * shade;
+  o = vec4(c, A) * uDisc;
+}`;
+    let pr, loc, tex, dead = false;
+    function init() {
+      const sh = (t, s) => { const x = g.createShader(t); g.shaderSource(x, s); g.compileShader(x); if (!g.getShaderParameter(x, g.COMPILE_STATUS) && !g.isContextLost()) throw new Error(g.getShaderInfoLog(x)); return x; };
+      pr = g.createProgram(); g.attachShader(pr, sh(g.VERTEX_SHADER, VS)); g.attachShader(pr, sh(g.FRAGMENT_SHADER, FS)); g.linkProgram(pr); g.useProgram(pr);
+      g.bindBuffer(g.ARRAY_BUFFER, g.createBuffer()); g.bufferData(g.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), g.STATIC_DRAW);
+      const a = g.getAttribLocation(pr, "a"); g.enableVertexAttribArray(a); g.vertexAttribPointer(a, 2, g.FLOAT, false, 0, 0);
+      loc = {}; ["uRes", "uF", "uR", "uL", "uD", "uTan", "uDisc", "uDark", "uTime", "uCell", "uK", "uDive"].forEach((k) => (loc[k] = g.getUniformLocation(pr, k)));
+      tex = g.createTexture(); g.bindTexture(g.TEXTURE_2D, tex);
+      g.pixelStorei(g.UNPACK_FLIP_Y_WEBGL, true); g.pixelStorei(g.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true);
+      g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MIN_FILTER, g.LINEAR); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MAG_FILTER, g.LINEAR);
+      g.texParameteri(g.TEXTURE_2D, g.TEXTURE_WRAP_S, g.CLAMP_TO_EDGE); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_WRAP_T, g.CLAMP_TO_EDGE);
+    }
+    init();
+    canvas.addEventListener("webglcontextlost", (e) => { e.preventDefault(); dead = true; });
+    canvas.addEventListener("webglcontextrestored", () => { init(); dead = false; });
+    return {
+      render(img, c) {
+        if (dead) return;
+        g.viewport(0, 0, canvas.width, canvas.height);
+        g.texImage2D(g.TEXTURE_2D, 0, g.RGBA, g.RGBA, g.UNSIGNED_BYTE, img);
+        g.uniform2f(loc.uRes, canvas.width, canvas.height); g.uniform2f(loc.uF, c.fx, c.fy);
+        g.uniformMatrix3fv(loc.uR, false, c.m); // 행 우선 배열을 그대로 넘기면 전치(=역회전)가 됩니다
+        g.uniform3f(loc.uL, c.lx, c.ly, c.lz);
+        g.uniform1f(loc.uD, c.d); g.uniform1f(loc.uTan, TAN); g.uniform1f(loc.uDisc, c.disc); g.uniform1f(loc.uDark, c.dark ? 1 : 0);
+        g.uniform1f(loc.uTime, c.time); g.uniform1f(loc.uCell, c.cell); g.uniform1f(loc.uK, c.k); g.uniform1f(loc.uDive, c.dive);
+        g.drawArrays(g.TRIANGLES, 0, 3);
+      },
+    };
+  }
+
+  // 카메라: 마우스를 따라 기울고, 다이를 누르면 휘어진 길로 파고듭니다
+  const cam = { rx: 0, ry: 0, rz: 0, fx: 0, fy: 0, d: CAM0, m: [1, 0, 0, 0, 1, 0, 0, 0, 1], lx: 0, ly: 1, lz: 2.4, disc: 1, dark: true, time: 0, cell: 0.14, k: 0.5, dive: 0, at: 0 };
+  const dive = { id: null, die: null, p: 0, from: 0, to: 0, t0: 0, dur: 1, done: null };
+  const ease3 = (p) => (p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2);
+  function moveCam(t, bt) {
+    const dt = Math.min(64, t - cam.at || 16); cam.at = t;
+    if (dive.p !== dive.to) {
+      const k = clamp01((t - dive.t0) / dive.dur);
+      dive.p = dive.from + (dive.to - dive.from) * k;
+      if (k >= 1) { dive.p = dive.to; if (dive.to === 0) dive.die = null; const f = dive.done; dive.done = null; f && f(); }
+    }
+    const e = ease3(dive.p), arc = Math.sin(Math.PI * e), calm = 1 - 0.72 * e, s = reduce ? 1 : 1 - Math.exp(-dt / 130);
+    const land = build.on ? 1 - easeOut(clamp01(bt / 2200)) : 0;
+    const tx = (mouse.y - 0.5) * 0.5 * calm, ty = (mouse.x - 0.5) * 0.5 * calm;
+    cam.sx = (cam.sx || 0) + (tx - (cam.sx || 0)) * s; cam.sy = (cam.sy || 0) + (ty - (cam.sy || 0)) * s;
+    cam.rx = cam.sx - land * 1.05 - arc * 0.5; cam.ry = cam.sy + land * 0.35; cam.rz = land * 0.6 + arc * 0.4;
+    if (dive.die) {
+      const X = (dive.die.cx - W / 2) / R, Y = -(dive.die.cy - W / 2) / R;
+      cam.fx = X * e - Y * arc * 0.35; cam.fy = Y * e + X * arc * 0.35;
+    } else cam.fx = cam.fy = 0;
+    cam.cell = cell / R; cam.k = R / W;
+    const near = cam.cell / 2 / (TAN * 0.94);
+    cam.d = Math.exp(Math.log(CAM0 + land * 1.6) * (1 - e) + Math.log(near) * e);
+    cam.dive = e;
+    const a = Math.cos(cam.rx), b = Math.sin(cam.rx), c = Math.cos(cam.ry), d = Math.sin(cam.ry), g = Math.cos(cam.rz), h = Math.sin(cam.rz);
+    // m = Rx · Ry · Rz (행 우선)
+    cam.m = [c * g, -c * h, d, a * h + b * d * g, a * g - b * d * h, -b * c, b * h - a * d * g, b * g + a * d * h, a * c];
+    const wx = (mouse.x - 0.5) * 2.6, wy = 0.7 - (mouse.y - 0.5) * 2.2, wz = 2.3, m = cam.m;
+    cam.lx = m[0] * wx + m[3] * wy + m[6] * wz + cam.fx; cam.ly = m[1] * wx + m[4] * wy + m[7] * wz + cam.fy; cam.lz = m[2] * wx + m[5] * wy + m[8] * wz;
+    cam.time = t / 1000;
+  }
+  // 웨이퍼 평면 좌표(2D 캔버스 px) ↔ 화면 px
+  function toScreen(cx, cy) {
+    if (!w3d) return [cx, cy];
+    const x = (cx - W / 2) / R - cam.fx, y = -(cy - W / 2) / R - cam.fy, m = cam.m, z = cam.d - (m[6] * x + m[7] * y);
+    return [W / 2 * (1 + (m[0] * x + m[1] * y) / z / TAN), W / 2 * (1 - (m[3] * x + m[4] * y) / z / TAN)];
+  }
+  function toWafer(sx, sy) {
+    if (!w3d) return [sx, sy];
+    const a = (sx / W * 2 - 1) * TAN, b = (1 - sy / W * 2) * TAN, m = cam.m, D = cam.d;
+    const dx = m[0] * a + m[3] * b - m[6], dy = m[1] * a + m[4] * b - m[7], dz = m[2] * a + m[5] * b - m[8], k = -m[8] * D / dz;
+    return [W / 2 + (cam.fx + m[6] * D + dx * k) * R, W / 2 - (cam.fy + m[7] * D + dy * k) * R];
+  }
+
+  let w3d = null;
+  try { w3d = makeWafer3D(cv); } catch (e) { const c2 = cv.cloneNode(true); cv.replaceWith(c2); cv = c2; }
+  const paint = w3d ? document.createElement("canvas") : cv; // 3D일 때 다이 맵은 보이지 않는 캔버스에 그려 무늬로 씁니다
+  const ctx = paint.getContext("2d");
+
   function layout() {
     const rect = cv.getBoundingClientRect();
     dpr = Math.min(window.devicePixelRatio || 1, 2);
     W = rect.width;
     cv.width = Math.round(W * dpr); cv.height = Math.round(W * dpr);
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const pd = w3d ? Math.min(dpr, 1100 / W) : dpr;
+    if (w3d) { paint.width = Math.round(W * pd); paint.height = paint.width; }
+    ctx.setTransform(pd, 0, 0, pd, 0, 0);
     R = W / 2 - 4;
     cell = (R * 2 * 0.92) / N;
     dies = [];
@@ -1259,6 +1467,8 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
     }
     // 프로브 순서: 지그재그 래스터
     dies.sort((a, b) => a.row - b.row || (a.row % 2 ? b.col - a.col : a.col - b.col));
+    if (dive.die) dive.die = dies.find((d) => d.gx === dive.die.gx && d.gy === dive.die.gy) || null;
+    hover = null;
   }
 
   function hsl(h, s, l, a = 1) { return `hsla(${h},${s}%,${l}%,${a})`; }
@@ -1272,15 +1482,19 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
     if (build.on && build.t0 === null) build.t0 = t;
     const bt = build.on ? t - build.t0 : 1e9;
     const disc = easeOut(clamp01(bt / 900));
+    if (w3d) moveCam(t, bt);
+    const inside = dive.p > 0;
     ctx.globalAlpha = disc;
 
-    // 웨이퍼 원판 + 박막 간섭색
+    const lx = mouse.x * W, ly = mouse.y * W;
+    const sh = (t / 90) % 360;
+    // 웨이퍼 원판 + 박막 간섭색 (3D일 때는 셰이더가 그림)
+    if (!w3d) {
     ctx.save();
     ctx.beginPath(); ctx.arc(c, c, R, 0, Math.PI * 2);
     // 노치
     ctx.closePath();
     ctx.clip();
-    const lx = mouse.x * W, ly = mouse.y * W;
     const g = ctx.createRadialGradient(lx, ly, 0, c, c, R * 1.4);
     const base = dark ? 14 : 80;
     g.addColorStop(0, hsl(210, 22, base + (dark ? 14 : 12)));
@@ -1289,10 +1503,10 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
     // 무지갯빛 간섭 띠(얇게)
     const ang = Math.atan2(ly - c, lx - c);
     const ir = ctx.createLinearGradient(c + Math.cos(ang) * R, c + Math.sin(ang) * R, c - Math.cos(ang) * R, c - Math.sin(ang) * R);
-    const sh = (t / 90) % 360;
     for (let k = 0; k <= 6; k++) ir.addColorStop(k / 6, hsl((sh + k * 55) % 360, 70, dark ? 60 : 55, dark ? 0.10 : 0.16));
     ctx.fillStyle = ir; ctx.fillRect(0, 0, W, W);
     ctx.restore();
+    }
     ctx.globalAlpha = 1;
     const lineCol = css("--amber");
 
@@ -1338,13 +1552,13 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
         ctx.lineWidth = 1;
         ctx.strokeRect(x + s * 0.18, y + s * 0.18, s * 0.64, s * 0.64);
         ctx.beginPath(); ctx.moveTo(x + s * 0.18, y + s * 0.5); ctx.lineTo(x + s * 0.82, y + s * 0.5); ctx.stroke();
-        if (isSel) {
+        if (isSel && !inside) {
           ctx.strokeStyle = css("--fg"); ctx.lineWidth = 1.5;
           ctx.strokeRect(x - 3, y - 3, s + 6, s + 6);
         }
       } else {
         const f = flashes.get(d) || 0;
-        ctx.fillStyle = hsl(hue, dark ? 16 : 20, dark ? 22 + f * 30 : 72 - f * 18, 1);
+        ctx.fillStyle = hsl(hue, dark ? 16 : 20, dark ? 22 + f * 30 : 72 - f * 18, w3d ? 0.3 + f * 0.6 : 1);
         ctx.fillRect(x, y, s, s);
         ctx.fillStyle = hsl(hue, 50, dark ? 60 : 40, dark ? 0.10 : 0.12);
         ctx.fillRect(x + s * 0.2, y + s * 0.2, s * 0.6, s * 0.6);
@@ -1367,6 +1581,7 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
     }
 
     // 웨이퍼 테두리 + 노치(6시 방향)
+    if (!w3d) {
     ctx.save();
     ctx.strokeStyle = css("--wafer-edge"); ctx.lineWidth = 1.5;
     const a0 = Math.PI / 2 + 0.035, sweep = (Math.PI * 2 - 0.07) * disc;
@@ -1376,9 +1591,10 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
     ctx.moveTo(c + Math.cos(Math.PI / 2 - 0.035) * R, c + Math.sin(Math.PI / 2 - 0.035) * R);
     if (disc >= 1) { ctx.arc(c, c + R, R * 0.035, 0, Math.PI, true); ctx.stroke(); }
     ctx.restore();
+    }
 
     // 프로브 헤드
-    if (!reduce && !build.on && dies.length) {
+    if (!reduce && !build.on && !inside && dies.length) {
       const d = dies[probe];
       const px = d.cx, py = d.cy;
       ctx.save();
@@ -1399,29 +1615,31 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
     }
 
     // 호버 좌표 라벨
-    if (hover) {
+    if (hover && !inside) {
       ctx.save();
       ctx.font = `500 ${Math.max(10, cell * 0.28)}px ${css("--font-mono")}`;
       ctx.fillStyle = css("--fg");
       const label = `X${hover.gx >= 0 ? "+" : "-"}${pad(Math.abs(hover.gx))} Y${hover.gy >= 0 ? "+" : "-"}${pad(Math.abs(hover.gy))}${hover.news ? "  BIN " + hover.news.bin : "  PASS"}`;
       const tw = ctx.measureText(label).width;
       let lx2 = hover.cx + cell * 0.7, ly2 = hover.cy - cell * 0.7;
-      if (lx2 + tw > W - 6) lx2 = hover.cx - cell * 0.7 - tw;
+      if (lx2 + tw > W / 2 + Math.sqrt(Math.max(0, R * R - (ly2 - W / 2) ** 2)) - 14) lx2 = hover.cx - cell * 0.7 - tw;
       ctx.fillStyle = css("--panel"); ctx.globalAlpha = 0.92;
       ctx.fillRect(lx2 - 6, ly2 - cell * 0.32, tw + 12, cell * 0.5);
       ctx.globalAlpha = 1; ctx.fillStyle = css("--fg");
       ctx.fillText(label, lx2, ly2);
       ctx.restore();
     }
+    if (w3d) { cam.disc = disc; cam.dark = dark; w3d.render(paint, cam); }
   }
 
-  let last = 0;
+  let last = 0, seen = true, speakingId = null;
   function loop(t) {
+    if (!seen && !build.on) { requestAnimationFrame(loop); return; } // 화면 밖이면 그리지 않음
     if (!reduce && !build.on && t - probeT > 70) {
       probeT = t;
       probe = (probe + 1) % dies.length;
       const d = dies[probe];
-      if (d.news && !mouse.on) select(d.news.id);
+      if (d.news && !mouse.on && !dive.to && !speakingId) select(d.news.id);
       flashes.set(d, 1);
     }
     for (const [k, v] of flashes) { const nv = v - 0.04; nv <= 0 ? flashes.delete(k) : flashes.set(k, nv); }
@@ -1433,7 +1651,7 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
 
   function dieAt(ev) {
     const r = cv.getBoundingClientRect();
-    const x = (ev.clientX - r.left), y = (ev.clientY - r.top);
+    const [x, y] = toWafer(ev.clientX - r.left, ev.clientY - r.top);
     return dies.find((d) => Math.abs(d.cx - x) <= cell / 2 && Math.abs(d.cy - y) <= cell / 2) || null;
   }
   { const pl = document.getElementById("srcPhotos"); const esc = (t) => String(t || "").replace(/[<>&"]/g, ""); if (pl) pl.innerHTML = NEWS.filter((n) => n.photo && /^https:\/\/commons\.wikimedia\.org\//.test(n.photo.page)).map((n) => `<li><span>${esc(n.photo.what)}</span><a href="${n.photo.page}" target="_blank" rel="noopener">${esc(n.photo.by)} · ${esc(n.photo.lic)}</a></li>`).join("") + Object.entries(PHOTOS).map(([k, v]) => `<li><span>${k}</span><a href="${v.page}" target="_blank" rel="noopener">${v.by.replace(/[<>&"]/g, "")} · ${v.lic.replace(/[<>&"]/g, "")}</a></li>`).join(""); }
@@ -1457,10 +1675,11 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
     lens.classList.remove("open");
     lens.style.transition = "none";
     const h = lens.offsetHeight;
-    let left = Math.max(0, Math.min(W - w, d.cx - w / 2));
-    let top = Math.max(0, Math.min(W - h, d.cy - h / 2));
+    const [dx, dy] = toScreen(d.cx, d.cy);
+    let left = Math.max(0, Math.min(W - w, dx - w / 2));
+    let top = Math.max(0, Math.min(W - h, dy - h / 2));
     lens.style.left = left + "px"; lens.style.top = top + "px";
-    lens.style.transformOrigin = `${d.cx - left}px ${d.cy - top}px`;
+    lens.style.transformOrigin = `${dx - left}px ${dy - top}px`;
     lens.style.setProperty("--sx", (cell / w).toFixed(3));
     lens.style.setProperty("--sy", (cell / h).toFixed(3));
     void lens.offsetWidth;
@@ -1474,11 +1693,41 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
   }
   lens.addEventListener("pointerenter", () => { clearTimeout(hideTimer); mouse.on = true; });
   lens.addEventListener("pointerleave", () => hideLens(90));
-  lens.addEventListener("click", (e) => { if (lensDie) { const id = lensDie.news.id; hideLens(); bring(id, e.clientX, e.clientY); } });
+  lens.addEventListener("click", (e) => { if (lensDie) { const d = lensDie; hideLens(); openDie(d, e.clientX, e.clientY); } });
+
+  // ── 다이 속으로: 카메라가 칩으로 파고들고, 그 안에서 기사가 열립니다 ──
+  const station = document.querySelector(".station"), stage = document.querySelector(".stage");
+  let chipWin = null;
+  function openDie(d, px, py) {
+    if (!w3d || reduce || build.on) return bring(d.news.id, px, py);
+    if (dive.to) return;
+    select(d.news.id); hover = null; cv.style.cursor = "default";
+    station.classList.add("diving");
+    Object.assign(dive, { die: d, from: dive.p, to: 1, t0: performance.now(), dur: 1500, done: () => chipArticle(d.news) });
+  }
+  function leaveDie() {
+    if (!dive.to) return;
+    if (chipWin) { const w = chipWin; chipWin = null; w.classList.add("out"); setTimeout(() => w.remove(), 200); }
+    Object.assign(dive, { from: dive.p, to: 0, t0: performance.now(), dur: 1150, done: () => station.classList.remove("diving") });
+  }
+  function chipArticle(n) {
+    const w = document.createElement("section");
+    w.className = "inchip"; w.setAttribute("role", "dialog"); w.setAttribute("aria-label", n.title.replace(/<[^>]+>/g, ""));
+    w.style.setProperty("--c", `var(${BINS[n.bin].v})`);
+    w.innerHTML = `<div class="fw-bar"><span>BIN ${n.bin} · ${BINS[n.bin].name} · ${coordLabel(n)}</span><button type="button">웨이퍼로 나가기</button></div>
+      <div class="fw-body" tabindex="0">${picHTML(n.img, n.tag, "", n.focus)}<h3>${n.title}</h3>${n.issue ? `<div class="chip-fail">FAIL · ${n.issue}</div>` : ""}<ul>${n.facts.map((f) => `<li><span>${f}</span></li>`).join("")}</ul><p class="why">${n.why}</p></div>
+      <div class="fw-foot"><span>${n.date} 보도</span><button type="button">목록에서 보기 ↓</button></div>`;
+    stage.append(w); chipWin = w;
+    w.querySelector(".fw-bar button").onclick = leaveDie;
+    w.querySelector(".fw-foot button").onclick = () => { leaveDie(); select(n.id, { scroll: true }); };
+    w.querySelector(".fw-bar button").focus({ preventScroll: true });
+  }
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") leaveDie(); });
 
   cv.addEventListener("pointermove", (ev) => {
     const r = cv.getBoundingClientRect();
     mouse.on = true; mouse.x = (ev.clientX - r.left) / r.width; mouse.y = (ev.clientY - r.top) / r.height;
+    if (dive.to) return;
     hover = dieAt(ev);
     cv.style.cursor = hover && hover.news ? "pointer" : "crosshair";
     if (hover && hover.news) showLens(hover);
@@ -1491,6 +1740,7 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
     if (reduce) draw(0);
   });
   cv.addEventListener("click", (ev) => {
+    if (dive.to) return leaveDie();
     const d = dieAt(ev);
     if (d && d.news) showLens(d); else hideLens();
   });
@@ -1499,6 +1749,7 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
   select(NEWS[0].id);
   if (reduce) draw(0); else requestAnimationFrame(loop);
   new ResizeObserver(() => { layout(); lens.classList.remove("open"); lensDie = null; if (reduce) draw(0); }).observe(cv);
+  new IntersectionObserver((es) => { seen = es[es.length - 1].isIntersecting; }).observe(cv);
   window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => reduce && draw(0));
 
   function redraw() { if (reduce) draw(0); }
@@ -1518,6 +1769,72 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
   const setHtml = QUOTES.map(([n, p, c, d]) => `<span class="tk ${c >= 0 ? "up" : "dn"}"><b>${n}</b>${p ? `<span>${p}</span>` : ""}<em>${c >= 0 ? "▲" : "▼"} ${Math.abs(c).toFixed(2)}%</em><small>${d} 종가</small></span>`).join("") +
     `<span class="tk note">실시간 아님 · 기사로 확인한 종가</span>`;
   document.getElementById("tickerTrack").innerHTML = `<div class="ticker-set">${setHtml}</div>` + (reduce ? "" : `<div class="ticker-set" aria-hidden="true">${setHtml}</div>`);
+
+  // ── 음성 브리핑 (Claude 음성) ───────────
+  // 화면의 뉴스로 대본을 만들기 때문에 뉴스가 바뀌면 대본도 같이 바뀝니다.
+  const speakable = (h) => String(h || "").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/["“”'‘’]/g, "")
+    .replace(/\([월화수목금토일]\)/g, "").replace(/(\d+)~(\d+)일/g, "$1일에서 $2일")
+    .replace(/(\d),(?=\d{3})/g, "$1")
+    .replace(/\$([\d.]+)/g, "$1달러")
+    .replace(/(^|[^\d])([+\-−])(\d[\d.]*)%p?/g, (m, a, g, n) => `${a}${g === "+" ? "플러스" : "마이너스"} ${n}퍼센트`)
+    .replace(/%/g, "퍼센트")
+    .replace(/(\d{1,2})\/(\d{1,2})(?!\d)/g, "$1월 $2일")
+    .replace(/(\d+)~(\d+)/g, "$1에서 $2")
+    .replace(/\s*→\s*/g, "에서 ").replace(/\s*·\s*/g, ", ").replace(/…\s*/g, ". ")
+    .replace(/\(/g, ", ").replace(/\)(?=[가-힣])/g, "").replace(/\)/g, " ").replace(/\s+([,.])/g, "$1").replace(/\s+/g, " ").trim();
+  function voiceScript() {
+    const day = (document.querySelector(".hero .eyebrow").textContent.split("·")[1] || "").replace(/판\s*$/, "").trim();
+    const dot = (t) => (/[.!?]$/.test(t) ? t : t + ".");
+    return [{ id: "", title: "시작", text: `${day}, 오늘의 반도체 소식 ${NEWS.length}건을 읽어 드릴게요.` }]
+      .concat(NEWS.map((n, i) => ({ id: n.id, title: n.title.replace(/<[^>]+>/g, ""), text: `${i + 1}번 소식. ${[n.title, ...n.facts.slice(0, 2), n.why].map((x) => dot(speakable(x))).join(" ")}` })))
+      .concat([{ id: "", title: "면접 한 줄", text: `마지막으로 오늘의 면접 한 줄입니다. ${speakable(document.getElementById("quote").innerHTML)}` }])
+      .map((l) => ({ ...l, text: l.text.slice(0, 1900) }));
+  }
+  window.__voiceScript = voiceScript;
+  (async () => {
+    const tts = window.claude && window.claude.use ? await window.claude.use("tts") : null;
+    if (!tts) return; // 음성을 쓸 수 없는 화면(폰 앱, 사파리)에서는 버튼을 숨깁니다
+    const $ = (id) => document.getElementById(id);
+    const btn = $("voiceBtn"), box = $("voice"), VOICE = "buttery", RATES = [1, 1.2, 1.4, 0.8];
+    const lines = voiceScript();
+    let cur = 0, run = 0, state = "idle", rate = 1;
+    $("voiceLen").textContent = `약 ${Math.max(1, Math.round(lines.reduce((a, l) => a + l.text.length, 0) / 380))}분`;
+    btn.hidden = false;
+    function show(i) {
+      cur = i; const l = lines[i];
+      $("vNow").innerHTML = `<i>${i + 1}/${lines.length}</i>`; $("vNow").append(l.title);
+      $("vText").textContent = l.text; $("vText").scrollTop = 0;
+      $("vBar").style.width = ((i + 1) / lines.length) * 100 + "%";
+      $("vPrev").disabled = i === 0; $("vNext").disabled = i === lines.length - 1;
+      speakingId = l.id || null;
+      diesEl.querySelectorAll(".die").forEach((d) => d.classList.toggle("speaking", !!l.id && d.dataset.id === l.id));
+      if (l.id && !dive.to) select(l.id);
+    }
+    function close() { run++; box.hidden = true; speakingId = null; diesEl.querySelectorAll(".speaking").forEach((d) => d.classList.remove("speaking")); }
+    async function play(i) {
+      const me = ++run;
+      box.hidden = false; show(i); $("vPlay").textContent = "잠깐 멈춤";
+      try {
+        await tts.speak(lines.slice(i).map((l, k) => ({ text: l.text, voice: VOICE, id: "L" + (i + k) })), { rate, language: "ko" });
+        if (me === run) close();
+      } catch (e) {
+        if (me !== run) return;
+        const c = e && e.code;
+        if (c === "not_granted") { close(); btn.hidden = true; return; }
+        $("vPlay").textContent = "이어 듣기"; state = "idle";
+        if (c === "busy") $("vText").textContent = "음성 입력을 쓰는 중이라 읽을 수 없어요. 입력을 끝내고 다시 눌러 주세요.";
+        else if (c === "rate_limited") $("vText").textContent = "잠시 뒤에 다시 눌러 주세요.";
+      }
+    }
+    tts.onLine(({ id }) => { const m = /^L(\d+)$/.exec(id || ""); if (m && !box.hidden) show(Number(m[1])); });
+    tts.onState((x) => { state = x.state; $("vPlay").textContent = state === "paused" || state === "idle" ? "이어 듣기" : "잠깐 멈춤"; });
+    btn.onclick = () => play(0);
+    $("vPrev").onclick = () => play(Math.max(0, cur - 1));
+    $("vNext").onclick = () => play(Math.min(lines.length - 1, cur + 1));
+    $("vPlay").onclick = () => { if (state === "paused") tts.resume(); else if (state === "idle") play(cur); else tts.pause(); };
+    $("vRate").onclick = () => { rate = RATES[(RATES.indexOf(rate) + 1) % RATES.length]; $("vRate").textContent = rate.toFixed(1) + "×"; if (state !== "idle") tts.setRate(rate); };
+    $("vStop").onclick = () => { close(); tts.stop(); };
+  })().catch(() => {});
 
   // ── 채팅 (Claude) ──────────────────────
   (async () => {
@@ -1760,7 +2077,7 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
       if (p < 1 && !skipped) requestAnimationFrame(dec); else finishDecode();
     };
     requestAnimationFrame(dec);
-    const fades = [".hero .eyebrow", ".hero .lede", ".hero .yield", "#readout", ".station .map-tools", "#chain"]
+    const fades = [".hero .eyebrow", ".hero .lede", ".hero .yield", "#voiceBtn", "#readout", ".station .map-tools", "#chain"]
       .map((q) => document.querySelector(q)).filter(Boolean);
     const fadeAnims = fades.map((el, i) => el.animate([{ opacity: 0, transform: "translateY(14px)" }, { opacity: 1, transform: "none" }], { duration: 600, delay: 4300 + i * 120, easing: "cubic-bezier(.2,.8,.2,1)", fill: "backwards" }));
     const tick = document.querySelector(".ticker");
@@ -1844,7 +2161,8 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
       const d = dies.find((x) => x.news && x.news.id === n.id);
       const cr = cv.getBoundingClientRect(), k = cr.width / W;
       if (!d) return [cr.left + cr.width / 2, cr.top + cr.height / 2, 20];
-      return [cr.left + d.cx * k, cr.top + d.cy * k, (cell - Math.max(1.2, cell * 0.07)) * k];
+      const [sx, sy] = toScreen(d.cx, d.cy);
+      return [cr.left + sx * k, cr.top + sy * k, (cell - Math.max(1.2, cell * 0.07)) * k];
     }
     async function runDies(c, list) {
       for (const n of list) {
@@ -1896,7 +2214,7 @@ li.has-pic .nw-c { min-width: 0; flex: 1; }
     w.className = "float-win"; w.setAttribute("role", "dialog"); w.setAttribute("aria-label", n.title);
     w.style.setProperty("--c", `var(${BINS[n.bin].v})`);
     w.innerHTML = `<div class="fw-bar"><span>BIN ${n.bin} · ${BINS[n.bin].name} · ${coordLabel(n)}</span><button type="button" aria-label="창 닫기">×</button></div>
-      <div class="fw-body">${picHTML(n.img, n.tag)}<h3>${n.title}</h3>${n.issue ? `<div class="fail-note" style="display:block;font-family:var(--font-mono);font-size:11.5px;color:var(--hot);border:1px solid var(--hot);padding:6px 9px;border-radius:4px">FAIL · ${n.issue}</div>` : ""}<ul>${n.facts.map((f) => `<li><span>${f}</span></li>`).join("")}</ul><p class="why">${n.why}</p></div>
+      <div class="fw-body">${picHTML(n.img, n.tag, "", n.focus)}<h3>${n.title}</h3>${n.issue ? `<div class="fail-note" style="display:block;font-family:var(--font-mono);font-size:11.5px;color:var(--hot);border:1px solid var(--hot);padding:6px 9px;border-radius:4px">FAIL · ${n.issue}</div>` : ""}<ul>${n.facts.map((f) => `<li><span>${f}</span></li>`).join("")}</ul><p class="why">${n.why}</p></div>
       <div class="fw-foot"><span>${n.date} 보도</span><button type="button">목록에서 보기 ↓</button></div>`;
     document.body.append(w);
     floatWin = w;
