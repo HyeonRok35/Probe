@@ -110,5 +110,11 @@ if d.get('export'):
     s, c = re.subn(r'<h4>수출 차트</h4><ol>.*?</ol>', lambda m: f'<h4>수출 차트</h4><ol><li>{E(e["period"])} 수출: {links}</li></ol>', s, count=1, flags=re.S)
     assert c == 1, 'export src'
 
+# 첫 화면의 '중복 제거 기록' 숫자는 seen.md에 적힌 항목 수 (예전엔 58로 고정돼 있었음)
+try:
+    seen_n = sum(l.startswith('- ') for l in open('/mnt/project-files/semi-brief/seen.md', encoding='utf8'))
+    s = re.sub(r'(<small>중복 제거 기록</small><strong>)\d+', lambda m: m[1] + str(seen_n), s)
+except OSError as e:
+    print('seen.md를 못 읽어 중복 제거 기록 숫자는 그대로 둠:', e)
 open(P, 'w', encoding='utf8').write(s)
 print('ok', N, 'news')
