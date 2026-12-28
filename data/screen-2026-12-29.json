@@ -1,0 +1,417 @@
+{
+ "eyebrowDate": "12월 29일 화요일",
+ "checked": "12.29 06:58",
+ "news": [
+  {
+   "id": "exportlaw",
+   "tag": "EXPORT",
+   "bin": 3,
+   "date": "12.28",
+   "stage": "trade",
+   "issue": "1월 1일 발효",
+   "title": "미국 수출통제법, 트럼프 서명 없이 1월 1일 발효",
+   "short": "나흘 전 '서명하겠다'에서 입장을 바꿈",
+   "facts": [
+    "트럼프 대통령은 법에 <b>서명도 거부도 하지 않겠다</b>고 밝혔습니다. 법은 <b>1월 1일</b> 그대로 발효됩니다.",
+    "엔비디아의 첨단 칩 <b>블랙웰</b>은 중국에 팔 수 없게 됩니다.",
+    "제프리스는 해외 데이터센터 규칙까지 합치면 내년 엔비디아 데이터센터 매출 최대 <b>440억 달러</b>(약 6%)가 위험하다고 추정했습니다.",
+    "외국 회사가 중국에 <b>이미 가진 공장</b>은 장비 통제에서 예외입니다."
+   ],
+   "why": "중국용 첨단 칩 판매가 규칙이 아니라 법으로 막힙니다. 중국의 맞대응이 희토류로 번지는지도 같이 봐야 합니다.",
+   "src": [
+    [
+     "유로뉴스 12/28",
+     "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill"
+    ],
+    [
+     "TIKR 12/28",
+     "https://finance.yahoo.com/technology/articles/trump-lets-chip-bill-pass-103316355.html"
+    ]
+   ],
+   "wiki": {
+    "file": "Eastern_facade_of_the_Herbert_C._Hoover_Commerce_Building.jpg",
+    "what": "수출통제를 맡는 미국 상무부 건물"
+   },
+   "img": "wm/exportlaw-a30bc6.jpg",
+   "photo": {
+    "by": "U.S. General Services Administration (Unknown author)",
+    "lic": "CC0 1.0 Universal",
+    "page": "https://commons.wikimedia.org/wiki/File:Eastern_facade_of_the_Herbert_C._Hoover_Commerce_Building.jpg",
+    "what": "수출통제를 맡는 미국 상무부 건물"
+   }
+  },
+  {
+   "id": "cxmt",
+   "tag": "DRAM",
+   "bin": 2,
+   "date": "12.28",
+   "stage": "memory",
+   "issue": "중국 D램과의 경쟁 확대 우려",
+   "title": "미 국방부, 중국 D램 회사 CXMT를 군사기업 명단에서 제외",
+   "short": "수출통제와 장비 규제는 그대로",
+   "facts": [
+    "미국 국방부가 <b>CXMT</b>를 중국 군사기업 명단에서 뺐습니다. 법원 판결에 따른 조치이고 <b>다시 올릴 수도</b> 있습니다.",
+    "CXMT의 지난해 D램 점유율은 약 <b>7.7%</b>로 세계 4위입니다.",
+    "명단에서 빠져도 <b>수출통제와 장비 규제</b>는 계속됩니다."
+   ],
+   "why": "범용 D램에서는 경쟁이 세질 수 있습니다. 첨단 장비를 사기 어려운 점은 그대로라 HBM 격차가 바로 줄지는 않습니다.",
+   "src": [
+    [
+     "로이터 12/28",
+     "https://www.yahoo.com/news/politics/articles/us-removes-cxmt-pentagons-list-152355213.html"
+    ],
+    [
+     "한스경제 12/28",
+     "https://www.hansbiz.co.kr/news/articleView.html?idxno=899076"
+    ]
+   ],
+   "wiki": {
+    "file": "An_aerial_view_of_the_Pentagon,_Washington,_D.C.,_May_15,_2023.jpg",
+    "what": "하늘에서 본 미국 국방부 청사 펜타곤"
+   },
+   "img": "wm/cxmt-a260ca.jpg",
+   "photo": {
+    "by": "U.S. Air Force Staff Sgt. John Wright, DOD",
+    "lic": "Public Domain",
+    "page": "https://commons.wikimedia.org/wiki/File:An_aerial_view_of_the_Pentagon%2C_Washington%2C_D.C.%2C_May_15%2C_2023.jpg",
+    "what": "하늘에서 본 미국 국방부 청사 펜타곤"
+   }
+  },
+  {
+   "id": "kospi1228",
+   "tag": "KOSPI",
+   "bin": 1,
+   "date": "12.28",
+   "stage": "macro",
+   "issue": "개인 2.17조 원 순매도",
+   "title": "코스피 -2.05%, 삼성전자 -2.72%·SK하이닉스 -3.74%",
+   "short": "외국인과 기관은 샀고 개인이 팔았음",
+   "facts": [
+    "12/28 코스피는 <b>5,139.09</b>로 2.05% 내렸습니다.",
+    "삼성전자는 <b>178,700원</b>, SK하이닉스는 <b>1,134,000원</b>에 마감했습니다.",
+    "개인이 <b>2조 1,699억 원</b>을 팔았고 기관은 1조 7,003억 원, 외국인은 5,692억 원을 샀습니다.",
+    "신한투자증권 김기백은 <b>미·중 분쟁</b>과 연말 수급을 이유로 들었습니다."
+   ],
+   "why": "HBM4E 양산 소식이 나온 다음 날에도 내렸습니다. 기술 소식보다 정책과 수급이 하루 주가를 더 크게 움직였습니다.",
+   "src": [
+    [
+     "글로벌이코노믹 12/28",
+     "https://www.g-enews.com/article/Economy/2026/12/202612281548455785923c501012_1"
+    ],
+    [
+     "시사저널e 12/28",
+     "https://www.sisajournal-e.com/news/articleView.html?idxno=426056"
+    ]
+   ],
+   "wiki": {
+    "file": "Cityscape_of_Yeouido_skyscrapers_and_Hangang_Railway_Bridge_20240501113854.jpg",
+    "what": "한강철교와 서울 여의도 금융가"
+   },
+   "img": "wm/kospi1228-a15d65.jpg",
+   "photo": {
+    "by": "TurnOnTheNight",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cityscape_of_Yeouido_skyscrapers_and_Hangang_Railway_Bridge_20240501113854.jpg",
+    "what": "한강철교와 서울 여의도 금융가"
+   },
+   "focus": "50% 40%"
+  },
+  {
+   "id": "imtarget",
+   "tag": "SAMSUNG",
+   "bin": 1,
+   "date": "12.28",
+   "stage": "memory",
+   "issue": "2028년 이익 전망 하향",
+   "title": "iM증권, 삼성전자 목표주가 37만에서 29만 원으로",
+   "short": "하나증권은 하이닉스 280만 원 유지",
+   "facts": [
+    "iM증권 고의영은 삼성전자 2028년 영업이익 전망을 750조 원에서 <b>599조 원</b>으로 낮췄습니다.",
+    "하나증권 김록호는 SK하이닉스 4분기 영업이익 전망을 102조 원에서 <b>99조 원</b>으로 낮췄습니다.",
+    "김록호는 SK하이닉스 주가가 고점에서 <b>60% 가까이</b> 내려 나쁜 전망이 상당 부분 반영됐다고 봤습니다."
+   ],
+   "why": "올해보다 2028년 이익을 얼마로 보느냐에서 의견이 갈립니다. 1월 초 삼성전자 잠정실적이 첫 확인점입니다.",
+   "src": [
+    [
+     "VLSI Korea 12/28",
+     "https://www.vlsi.kr/ko/im-hana-samsung-sk-hynix-estimates-cut-ko/"
+    ],
+    [
+     "한국경제 12/28",
+     "https://www.hankyung.com/article/202612284840i"
+    ]
+   ],
+   "wiki": {
+    "file": "Samsung_Digital_Complex,_Suwon_-_panoramio.jpg",
+    "what": "수원 삼성 디지털시티"
+   },
+   "img": "wm/imtarget-a7ed07.jpg",
+   "photo": {
+    "by": "Grzegorz Sokol",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Samsung_Digital_Complex%2C_Suwon_-_panoramio.jpg",
+    "what": "수원 삼성 디지털시티"
+   },
+   "focus": "50% 20%"
+  },
+  {
+   "id": "openai",
+   "tag": "MARKET",
+   "bin": 1,
+   "date": "12.28",
+   "stage": "design",
+   "issue": "AI 회사의 자금 사정",
+   "title": "오픈AI, 4분기 내부 목표 미달 보도… 분기 현금 135억 달러 사용",
+   "short": "파이낸셜타임스 보도",
+   "facts": [
+    "파이낸셜타임스는 오픈AI의 4분기 실적이 <b>내부 목표에 못 미쳤다</b>고 보도했습니다.",
+    "가장 최근 분기에 쓴 현금은 <b>135억 달러</b>입니다.",
+    "바클레이스는 앤트로픽의 분기 성장률도 약 47%에서 약 <b>14%</b>로 느려졌다고 추정했습니다."
+   ],
+   "why": "AI 회사는 GPU와 HBM의 큰 최종 고객입니다. 성장이 느려지면 칩 주문 계획도 바뀔 수 있습니다.",
+   "src": [
+    [
+     "Company Chronicle 12/28",
+     "https://thecompanychronicle.com/story/openai-q4-miss-13-5-billion-cash-burn-december-28-2026"
+    ],
+    [
+     "Kalkine 12/28",
+     "https://kalkine.com/news/artificial-intelligence/what-openais-reported-fourth-quarter-miss-means-for-the-ai-trade-as-the-year-winds-down"
+    ]
+   ],
+   "wiki": {
+    "file": "Sam_Altman_speaking_at_TED.jpg",
+    "what": "TED에서 말하는 샘 올트먼 오픈AI CEO"
+   },
+   "img": "wm/openai-06ee92.jpg",
+   "photo": {
+    "by": "Steve Jurvetson",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED.jpg",
+    "what": "TED에서 말하는 샘 올트먼 오픈AI CEO"
+   },
+   "focus": "50% 5%"
+  },
+  {
+   "id": "hbm4e",
+   "tag": "DRAM",
+   "bin": 2,
+   "date": "12.27",
+   "stage": "memory",
+   "title": "SK하이닉스, HBM4E 양산을 앞당겨 시작",
+   "short": "8단 32GB, HBM4보다 전력 효율 20% 넘게 개선",
+   "facts": [
+    "SK하이닉스는 12/27 <b>HBM4E 8단 32GB</b> 양산을 시작했다고 발표했습니다. 시장은 내년 1분기로 예상했습니다.",
+    "연결선 하나당 속도는 <b>16Gbps</b>를 넘고, 전력 효율은 HBM4보다 <b>20%</b> 넘게 좋습니다.",
+    "옴디아 M.S. 송은 대량 출하보다 <b>고객 시험용 물량</b>에 가까워 보인다고 말했습니다.",
+    "트렌드포스는 내년 HBM 매출 점유율을 삼성전자 <b>40%</b>, SK하이닉스 <b>32%</b>로 전망했습니다."
+   ],
+   "why": "먼저 만든 회사가 고객 시험을 먼저 받습니다. 다만 1위는 고객 승인과 실제 출하량이 정합니다.",
+   "src": [
+    [
+     "아주프레스 12/27",
+     "https://www.ajupress.com/view/20261227095623258"
+    ],
+    [
+     "Stock Analysis 12/27",
+     "https://stockanalysis.com/news/sk-hynix-hbm4e-mass-production/"
+    ],
+    [
+     "서울경제 12/27",
+     "https://m.sedaily.com/article/20131326"
+    ]
+   ],
+   "wiki": {
+    "file": "AMD_Fiji_GPU_package_with_GPU,_HBM_memory_and_interposer.jpg",
+    "what": "GPU 옆에 HBM 4개가 붙은 AMD 피지 칩"
+   },
+   "img": "wm/hbm4e-e717d3.jpg",
+   "photo": {
+    "by": "C. Spille/pcgameshardware.de",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AMD_Fiji_GPU_package_with_GPU%2C_HBM_memory_and_interposer.jpg",
+    "what": "GPU 옆에 HBM 4개가 붙은 AMD 피지 칩"
+   }
+  },
+  {
+   "id": "chinafab",
+   "tag": "WAFER",
+   "bin": 4,
+   "date": "12.28",
+   "stage": "foundry",
+   "issue": "새 공장은 예외가 아님, 내년 허가는 미정",
+   "title": "수출통제법, 삼성·하이닉스 기존 중국 공장은 예외",
+   "short": "해마다 받는 장비 반입 허가는 그대로 필요",
+   "facts": [
+    "법 시행 전부터 있던 <b>시안·우시·다롄</b> 공장은 새 장비 통제에서 빠집니다.",
+    "법 시행 뒤 새로 짓는 공장은 예외가 아니라 <b>현지 증설이 사실상 막힙니다</b>.",
+    "연간 허가제와 반입 수량 제한은 유지됩니다. 올해분 허가는 <b>12월 31일</b> 끝나고, 연장 여부는 아직 확인되지 않았습니다.",
+    "미국 상무부는 지난달 SK하이닉스 <b>다롄 공장</b> 증설용 장비의 추가 반입을 허락하지 않았습니다."
+   ],
+   "why": "당장 멈추는 일은 피했지만 해마다 허가가 필요합니다. 중국 라인은 증설보다 있는 장비로 수율을 올리는 일이 중요해집니다.",
+   "src": [
+    [
+     "아주경제 12/28",
+     "https://www.ajunews.com/view/20261228151852213"
+    ],
+    [
+     "파이낸셜포스트 12/25",
+     "https://kr.investing.com/news/stock-market-news/article-2219002"
+    ]
+   ],
+   "wiki": {
+    "file": "A_semiconductor_wafer_being_removed_from_processing_equipment.jpg",
+    "what": "공정 장비에서 꺼내는 반도체 웨이퍼(자료 사진)"
+   },
+   "img": "wm/chinafab-b8bde2.jpg",
+   "photo": {
+    "by": "YouTube — Purdue Engineering",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_semiconductor_wafer_being_removed_from_processing_equipment.jpg",
+    "what": "공정 장비에서 꺼내는 반도체 웨이퍼(자료 사진)"
+   }
+  }
+ ],
+ "quotes": [
+  [
+   "S&P500",
+   "7,418.97",
+   -0.16,
+   "12/28"
+  ],
+  [
+   "나스닥",
+   "25,090.63",
+   -0.38,
+   "12/28"
+  ],
+  [
+   "필라델피아 반도체",
+   "9,825.07",
+   0.84,
+   "12/28"
+  ],
+  [
+   "엔비디아",
+   "$141.85",
+   0.01,
+   "12/28"
+  ],
+  [
+   "마이크론",
+   "$746.26",
+   -1.81,
+   "12/28"
+  ],
+  [
+   "AMD",
+   "$484.13",
+   0.63,
+   "12/28"
+  ],
+  [
+   "브로드컴",
+   "",
+   1.44,
+   "12/28"
+  ],
+  [
+   "코스피",
+   "5,139.09",
+   -2.05,
+   "12/28"
+  ],
+  [
+   "삼성전자",
+   "178,700원",
+   -2.72,
+   "12/28"
+  ],
+  [
+   "SK하이닉스",
+   "1,134,000원",
+   -3.74,
+   "12/28"
+  ]
+ ],
+ "quoteNote": "미국과 한국 모두 12/28(월) 종가. 브로드컴은 기사에 등락률만 나와 가격을 비워 두었습니다.",
+ "quoteSrc": [
+  [
+   "미국 12/28 마감",
+   [
+    [
+     "파이낸셜뉴스",
+     "https://www.fnnews.com/news/202612290620419176"
+    ],
+    [
+     "서울신문",
+     "https://www.seoul.co.kr/news/economy/securities/2026/12/29/20261229500007"
+    ]
+   ]
+  ],
+  [
+   "한국 12/28 마감",
+   [
+    [
+     "글로벌이코노믹",
+     "https://www.g-enews.com/article/Economy/2026/12/202612281548455785923c501012_1"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  {
+   "step": "S-020",
+   "title": "딥엑스 NPU 피지컬 AI 경진대회 2027",
+   "sub": "접수 중 12/28~1/8 18:00 · 학부생 가능, 1인 팀 가능 · 접수: challenge.deepx.ai/2027",
+   "when": "2027-01-08T18:00",
+   "label": "1/8 신청 마감"
+  },
+  {
+   "step": "S-030",
+   "title": "KAIST IDEC 15기 시스템반도체설계 교육",
+   "sub": "14기는 11.14 마감됨 · 공고 나오면 브리핑으로 알림",
+   "when": null,
+   "label": "공고 대기"
+  },
+  {
+   "step": "S-040",
+   "title": "KCS 2027 한국반도체학술대회 학생 참가",
+   "sub": "12/19까지 공고 없음 · 나오면 브리핑으로 알림",
+   "when": null,
+   "label": "공고 대기"
+  },
+  {
+   "step": "S-050",
+   "title": "제27회 대한민국 반도체설계대전",
+   "sub": "공고가 나오면 브리핑으로 바로 알려 드립니다",
+   "when": null,
+   "label": "공고 대기"
+  }
+ ],
+ "reticle": {
+  "quote": "새 장비를 들이기 어려운 공장일수록 지금 있는 장비로 성능을 끌어내는 힘이 중요합니다. 저는 <mark>장비를 바꾸지 않고도 수율을 올리는</mark> 공정 엔지니어가 되겠습니다.",
+  "basis": "근거: 미국 수출통제법 1/1 발효, 삼성·SK하이닉스의 기존 중국 공장은 예외지만 연간 허가제와 반입 수량 제한은 유지(아주경제 12/28). 숫자는 외워 두고, 문장은 자기 말로 바꿔 쓰세요."
+ },
+ "export": {
+  "asOf": "2026-12-21",
+  "period": "12월 1~20일",
+  "unit": "억 달러",
+  "now": {
+   "label": "2026.12",
+   "value": 393
+  },
+  "prev": {
+   "label": "2025.12",
+   "value": 116.5,
+   "est": true
+  },
+  "text": "1년 전 같은 기간보다 237.3% 늘었습니다. 관세청이 발표한 잠정치이고, 작년 값은 증가율로 거꾸로 계산한 추정치입니다. 같은 기간 전체 수출 789억 달러 가운데 49.8%가 반도체였습니다.",
+  "src": [
+   [
+    "뉴스핌 12/21",
+    "https://www.newspim.com/news/view/20261221000148"
+   ]
+  ]
+ }
+}
