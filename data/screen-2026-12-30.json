@@ -1,0 +1,419 @@
+{
+ "eyebrowDate": "12월 30일 수요일",
+ "checked": "12.30 06:58",
+ "news": [
+  {
+   "id": "yield5",
+   "tag": "FED",
+   "bin": 3,
+   "date": "12.29",
+   "stage": "macro",
+   "issue": "1월 금리 인상 확률 83%",
+   "title": "미국 10년 금리 5.06%, 반도체지수 -1.94%",
+   "short": "나스닥도 이틀째 하락(-0.62%)",
+   "facts": [
+    "미국 10년 국채금리가 <b>5.064%</b>로 올랐습니다. 시장은 1월 연준 금리 인상 확률을 <b>83%</b>로 봅니다.",
+    "필라델피아 반도체지수는 <b>9,634.80</b>으로 1.94% 내렸습니다.",
+    "구글은 AI 모델 <b>제미나이</b> 2종의 코드가 해킹으로 유출됐다고 밝혔고, 알파벳은 1.59% 내렸습니다.",
+    "심코프 멜리사 브라운은 AI 칩 법안이 <b>몇 달 동안</b> 기술주의 관심사로 남을 것으로 봤습니다."
+   ],
+   "why": "금리가 오르면 데이터센터를 지을 돈을 빌리는 비용이 커집니다. 칩 주문 계획에도 부담이 됩니다.",
+   "src": [
+    [
+     "파이낸셜뉴스 12/30",
+     "https://www.fnnews.com/news/202612300622137973"
+    ],
+    [
+     "글로벌이코노믹 12/30",
+     "https://www.g-enews.com/article/World/2026/12/202612300632219417e250e8e188_1"
+    ]
+   ],
+   "wiki": {
+    "file": "US_Treasury_Building.jpg",
+    "what": "미국 재무부 건물"
+   },
+   "img": "wm/yield5-063adb.jpg",
+   "photo": {
+    "by": "Loren (Changlc)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:US_Treasury_Building.jpg",
+    "what": "미국 재무부 건물"
+   },
+   "focus": "50% 65%"
+  },
+  {
+   "id": "mudrop",
+   "tag": "MU",
+   "bin": 2,
+   "date": "12.29",
+   "stage": "memory",
+   "issue": "CXMT 증설과 범용 D램 가격 우려",
+   "title": "마이크론 -4.54%, 7거래일 연속 하락",
+   "short": "$712.35 마감, 중국 CXMT와의 경쟁 우려",
+   "facts": [
+    "마이크론은 12/29 <b>712.35달러</b>로 4.54% 내렸습니다.",
+    "카운터포인트 닐 샤는 검증된 <b>네 번째 공급사</b>가 생기면 구매자의 협상력이 커진다고 했습니다.",
+    "같은 회사 MS 황은 7월에 CXMT의 첫 HBM이 <b>1~2세대</b> 뒤처질 것으로 봤습니다.",
+    "최근 모건스탠리는 목표주가를 1,080달러에서 <b>1,000달러</b>로 낮추고 비중확대를 유지했습니다."
+   ],
+   "why": "범용 D램과 HBM은 경쟁 상황이 다릅니다. 삼성·하이닉스도 HBM 비중이 클수록 충격이 작습니다.",
+   "src": [
+    [
+     "파이낸셜뉴스 12/30",
+     "https://www.fnnews.com/news/202612300622137973"
+    ],
+    [
+     "Invezz 12/29",
+     "https://invezz.com/en-ae/news/2026/12/29/why-micron-shares-are-down-on-tuesday/"
+    ],
+    [
+     "TIKR 12/29",
+     "https://finance.yahoo.com/markets/stocks/articles/plot-twist-trump-pentagon-drops-135114414.html"
+    ]
+   ],
+   "wiki": {
+    "file": "Micron_Fab_in_Taichung,_Taiwan.jpeg",
+    "what": "대만 타이중 마이크론 공장"
+   },
+   "img": "wm/mudrop-bc622c.jpg",
+   "photo": {
+    "by": "Thingreenline4546",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Micron_Fab_in_Taichung%2C_Taiwan.jpeg",
+    "what": "대만 타이중 마이크론 공장"
+   },
+   "focus": "50% 35%"
+  },
+  {
+   "id": "chinaret",
+   "tag": "EXPORT",
+   "bin": 3,
+   "date": "12.29",
+   "stage": "trade",
+   "issue": "수출통제법 1월 1일 발효",
+   "title": "중국, 수출통제법에 '단호한 반격' 재경고… 로봇 통제 시행",
+   "short": "반도체를 겨냥한 조치는 아직 없음",
+   "facts": [
+    "중국 외교부 궈자쿤 대변인은 미국이 법을 시행하면 <b>단호한 반격 조치</b>를 취하겠다고 말했습니다.",
+    "중국은 12/29부터 고성능 <b>네발 로봇</b>과 전용 관절 등을 수출할 때 정부 허가를 받게 했습니다.",
+    "카운터포인트에 따르면 중국 업체는 데이터센터용으로도 쓰이는 광트랜시버 매출의 약 <b>60%</b>를 차지합니다."
+   ],
+   "why": "희토류나 광통신 부품까지 막히면 장비와 AI 서버 생산이 늦어질 수 있습니다.",
+   "src": [
+    [
+     "서울경제 12/30",
+     "https://en.sedaily.com/world/2026/12/30/china-weighs-rare-earths-robots-law-to-counter-us-chip-act"
+    ],
+    [
+     "제민일보 12/29",
+     "https://www.jemin.com/news/articleView.html?idxno=856001"
+    ]
+   ],
+   "wiki": {
+    "file": "Unitree_Go2_of_Salvamont_side_view.jpg",
+    "what": "중국 유니트리의 네발 로봇 Go2(자료 사진)"
+   },
+   "img": "wm/chinaret-ce1eb6.jpg",
+   "photo": {
+    "by": "HotNews Romania - Adi Iacob, Ovidiu Popica",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Unitree_Go2_of_Salvamont_side_view.jpg",
+    "what": "중국 유니트리의 네발 로봇 Go2(자료 사진)"
+   }
+  },
+  {
+   "id": "kospi1229",
+   "tag": "KOSPI",
+   "bin": 1,
+   "date": "12.29",
+   "stage": "macro",
+   "issue": "외국인은 삼성전자·SK하이닉스 순매도",
+   "title": "코스피 +1.93%, 배당락일에도 5,238선 반등",
+   "short": "삼성전자 +1.34%, SK하이닉스 +2.03%",
+   "facts": [
+    "12/29 코스피는 <b>5,238.44</b>로 마감했습니다.",
+    "삼성전자는 <b>181,100원</b>, SK하이닉스는 <b>1,157,000원</b>입니다.",
+    "개인이 5,248억 원을 샀고, 외국인은 삼성전자 <b>3,665억 원</b>과 SK하이닉스 <b>3,362억 원</b>을 팔았습니다.",
+    "미래에셋증권 서상영은 세금을 피하려던 <b>개인 매도</b>가 일단락된 점을 긍정적으로 봤습니다."
+   ],
+   "why": "연말 매물 부담은 줄었습니다. 오늘은 올해 마지막 거래일이고, 한국 증시는 1월 4일에 다시 엽니다.",
+   "src": [
+    [
+     "디지털타임스 12/29",
+     "https://www.dt.co.kr/article/12103020"
+    ],
+    [
+     "한국경제 12/29",
+     "https://www.hankyung.com/article/2026122975406"
+    ]
+   ],
+   "wiki": {
+    "file": "Korea_exchange.JPG",
+    "what": "한국거래소"
+   },
+   "img": "wm/kospi1229-65fb92.jpg",
+   "photo": {
+    "by": "hyolee2",
+    "lic": "CC BY-SA 3.0 / GFDL",
+    "page": "https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG",
+    "what": "한국거래소"
+   },
+   "focus": "50% 20%"
+  },
+  {
+   "id": "kyobo",
+   "tag": "SAMSUNG",
+   "bin": 1,
+   "date": "12.29",
+   "stage": "memory",
+   "issue": "낸드 가격 하락 전망",
+   "title": "교보증권, 삼성전자 2027년 이익 전망 644조에서 591조 원으로",
+   "short": "목표주가 50만 원은 유지",
+   "facts": [
+    "교보증권 최보영은 <b>기업용 SSD</b> 주문 둔화와 2027년 하반기 낸드 가격 하락을 이유로 들었습니다.",
+    "낮춘 전망 <b>591.5조 원</b>도 올해보다 55.7% 많습니다. 4분기는 125.7조 원으로 봤습니다.",
+    "증권사 목표주가는 <b>27만 원</b>(키움·BNK)부터 <b>69만 원</b>(유안타)까지 벌어져 있습니다."
+   ],
+   "why": "D램은 버티고 낸드는 약해지는 모습입니다. 2028년에 메모리가 모자랄지 남을지에서 의견이 갈립니다.",
+   "src": [
+    [
+     "한국경제 12/29",
+     "https://www.hankyung.com/article/2026122987036"
+    ],
+    [
+     "아시아경제 12/29",
+     "https://view.asiae.co.kr/article/2026122810452795843"
+    ]
+   ],
+   "wiki": {
+    "file": "Samsung_MZ-V6P2T0_20170427.jpg",
+    "what": "삼성전자 SSD"
+   },
+   "img": "wm/kyobo-5b79fa.jpg",
+   "photo": {
+    "by": "Dmitry Nosachev",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Samsung_MZ-V6P2T0_20170427.jpg",
+    "what": "삼성전자 SSD"
+   }
+  },
+  {
+   "id": "chinafab",
+   "tag": "WAFER",
+   "bin": 4,
+   "date": "12.28",
+   "stage": "foundry",
+   "issue": "새 공장은 예외가 아님, 내년 허가는 미정",
+   "title": "수출통제법, 삼성·하이닉스 기존 중국 공장은 예외",
+   "short": "해마다 받는 장비 반입 허가는 그대로 필요",
+   "facts": [
+    "법 시행 전부터 있던 <b>시안·우시·다롄</b> 공장은 새 장비 통제에서 빠집니다.",
+    "법 시행 뒤 새로 짓는 공장은 예외가 아니라 <b>현지 증설이 사실상 막힙니다</b>.",
+    "연간 허가제와 반입 수량 제한은 유지됩니다. 올해분 허가는 <b>12월 31일</b> 끝나고, 연장 여부는 아직 확인되지 않았습니다.",
+    "미국 상무부는 지난달 SK하이닉스 <b>다롄 공장</b> 증설용 장비의 추가 반입을 허락하지 않았습니다."
+   ],
+   "why": "당장 멈추는 일은 피했지만 해마다 허가가 필요합니다. 중국 라인은 증설보다 있는 장비로 수율을 올리는 일이 중요해집니다.",
+   "src": [
+    [
+     "아주경제 12/28",
+     "https://www.ajunews.com/view/20261228151852213"
+    ],
+    [
+     "파이낸셜포스트 12/25",
+     "https://kr.investing.com/news/stock-market-news/article-2219002"
+    ]
+   ],
+   "wiki": {
+    "file": "A_semiconductor_wafer_being_removed_from_processing_equipment.jpg",
+    "what": "공정 장비에서 꺼내는 반도체 웨이퍼(자료 사진)"
+   },
+   "img": "wm/chinafab-b8bde2.jpg",
+   "photo": {
+    "by": "YouTube — Purdue Engineering",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_semiconductor_wafer_being_removed_from_processing_equipment.jpg",
+    "what": "공정 장비에서 꺼내는 반도체 웨이퍼(자료 사진)"
+   }
+  },
+  {
+   "id": "openai",
+   "tag": "MARKET",
+   "bin": 1,
+   "date": "12.28",
+   "stage": "design",
+   "issue": "AI 회사의 자금 사정",
+   "title": "오픈AI, 4분기 내부 목표 미달 보도… 분기 현금 135억 달러 사용",
+   "short": "파이낸셜타임스 보도",
+   "facts": [
+    "파이낸셜타임스는 오픈AI의 4분기 실적이 <b>내부 목표에 못 미쳤다</b>고 보도했습니다.",
+    "가장 최근 분기에 쓴 현금은 <b>135억 달러</b>입니다.",
+    "바클레이스는 앤트로픽의 분기 성장률도 약 47%에서 약 <b>14%</b>로 느려졌다고 추정했습니다."
+   ],
+   "why": "AI 회사는 GPU와 HBM의 큰 최종 고객입니다. 성장이 느려지면 칩 주문 계획도 바뀔 수 있습니다.",
+   "src": [
+    [
+     "Company Chronicle 12/28",
+     "https://thecompanychronicle.com/story/openai-q4-miss-13-5-billion-cash-burn-december-28-2026"
+    ],
+    [
+     "Kalkine 12/28",
+     "https://kalkine.com/news/artificial-intelligence/what-openais-reported-fourth-quarter-miss-means-for-the-ai-trade-as-the-year-winds-down"
+    ]
+   ],
+   "wiki": {
+    "file": "Sam_Altman_speaking_at_TED.jpg",
+    "what": "TED에서 말하는 샘 올트먼 오픈AI CEO"
+   },
+   "img": "wm/openai-06ee92.jpg",
+   "photo": {
+    "by": "Steve Jurvetson",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED.jpg",
+    "what": "TED에서 말하는 샘 올트먼 오픈AI CEO"
+   },
+   "focus": "50% 5%"
+  }
+ ],
+ "quotes": [
+  [
+   "S&P500",
+   "7,393.40",
+   -0.34,
+   "12/29"
+  ],
+  [
+   "나스닥",
+   "24,936.33",
+   -0.62,
+   "12/29"
+  ],
+  [
+   "필라델피아 반도체",
+   "9,634.80",
+   -1.94,
+   "12/29"
+  ],
+  [
+   "엔비디아",
+   "$140.11",
+   -1.23,
+   "12/29"
+  ],
+  [
+   "마이크론",
+   "$712.35",
+   -4.54,
+   "12/29"
+  ],
+  [
+   "AMD",
+   "$476.95",
+   -1.48,
+   "12/29"
+  ],
+  [
+   "브로드컴",
+   "$397.98",
+   -1.52,
+   "12/29"
+  ],
+  [
+   "코스피",
+   "5,238.44",
+   1.93,
+   "12/29"
+  ],
+  [
+   "삼성전자",
+   "181,100원",
+   1.34,
+   "12/29"
+  ],
+  [
+   "SK하이닉스",
+   "1,157,000원",
+   2.03,
+   "12/29"
+  ]
+ ],
+ "quoteNote": "미국과 한국 모두 12/29(화) 종가입니다. 한국 증시는 오늘(12/30)이 올해 마지막 거래일입니다.",
+ "quoteSrc": [
+  [
+   "미국 12/29 마감",
+   [
+    [
+     "파이낸셜뉴스",
+     "https://www.fnnews.com/news/202612300622137973"
+    ],
+    [
+     "서울신문",
+     "https://www.seoul.co.kr/news/economy/2026/12/30/20261230500006"
+    ]
+   ]
+  ],
+  [
+   "한국 12/29 마감",
+   [
+    [
+     "디지털타임스",
+     "https://www.dt.co.kr/article/12103020"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  {
+   "step": "S-020",
+   "title": "딥엑스 NPU 피지컬 AI 경진대회 2027",
+   "sub": "접수 중 12/28~1/8 18:00 · 학부생 가능, 1인 팀 가능 · 접수: challenge.deepx.ai/2027",
+   "when": "2027-01-08T18:00",
+   "label": "1/8 신청 마감"
+  },
+  {
+   "step": "S-030",
+   "title": "KAIST IDEC 15기 시스템반도체설계 교육",
+   "sub": "14기는 11.14 마감됨 · 공고 나오면 브리핑으로 알림",
+   "when": null,
+   "label": "공고 대기"
+  },
+  {
+   "step": "S-040",
+   "title": "KCS 2027 한국반도체학술대회 학생 참가",
+   "sub": "12/19까지 공고 없음 · 나오면 브리핑으로 알림",
+   "when": null,
+   "label": "공고 대기"
+  },
+  {
+   "step": "S-050",
+   "title": "제27회 대한민국 반도체설계대전",
+   "sub": "공고가 나오면 브리핑으로 바로 알려 드립니다",
+   "when": null,
+   "label": "공고 대기"
+  }
+ ],
+ "reticle": {
+  "quote": "메모리 전망은 증권사마다 크게 다르지만, 원가를 낮춘 회사가 하락기를 버틴다는 점은 같습니다. 저는 <mark>수율을 올려 원가를 낮추는</mark> 공정 엔지니어가 되겠습니다.",
+  "basis": "근거: 삼성전자 목표주가 27만~69만 원으로 엇갈림(아시아경제 12/29), 교보증권의 2027년 영업이익 전망 644.2조→591.5조 원(12/29). 숫자는 외워 두고, 문장은 자기 말로 바꿔 쓰세요."
+ },
+ "export": {
+  "asOf": "2026-12-21",
+  "period": "12월 1~20일",
+  "unit": "억 달러",
+  "now": {
+   "label": "2026.12",
+   "value": 393
+  },
+  "prev": {
+   "label": "2025.12",
+   "value": 116.5,
+   "est": true
+  },
+  "text": "1년 전 같은 기간보다 237.3% 늘었습니다. 관세청이 발표한 잠정치이고, 작년 값은 증가율로 거꾸로 계산한 추정치입니다. 같은 기간 전체 수출 789억 달러 가운데 49.8%가 반도체였습니다.",
+  "src": [
+   [
+    "뉴스핌 12/21",
+    "https://www.newspim.com/news/view/20261221000148"
+   ]
+  ]
+ }
+}
